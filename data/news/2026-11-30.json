@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T07:40:00-03:00",
+  "articles": [
+    {
+      "id": "2026-11-30-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Gemini Notebook flashcards gain images now, with spaced repetition announced inside the Studio panel next",
+      "excerpt": "Google is testing a Studio-panel banner for spaced-repetition flashcards after shipping image cards and study reminders.",
+      "summary": [
+        "TestingCatalog found an unreleased notice at the top of the Studio panel in Gemini Notebook, Google's renamed NotebookLM, that tells users their flashcards now use spaced repetition and offers a Try it button. Spaced repetition schedules each card for review at growing intervals, so cards a learner remembers come back less often. Google has not announced the change or given a date.",
+        "Other parts of the update are already live. The flashcard setup dialog has a new Include Images option, on by default, next to a text-only choice, plus controls for card count, difficulty, language and which sources to use. Google also added an optional stopwatch and, on mobile, study reminders. How the review intervals will appear in the interface is still unknown."
+      ],
+      "whyItMatters": "It is a clear example of an AI output that turns into an ongoing routine with its own schedule, and of announcing that change with a small dismissible banner in the panel where people create the output.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/google-prepares-spaced-repetition-for-gemini-notebook-flashcards/",
+      "publishedAt": "2026-11-30T08:42:44Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/11/TestingCatalog-Latest-AI-Model-Releases-and-Agent-News-Gemini-Notebook-11-28-2026_03_46_PM--1-.jpg",
+      "imageAlt": "Gemini Notebook with the Studio panel open and a red arrow pointing at a banner about spaced-repetition flashcards",
+      "tags": ["Google", "Gemini Notebook", "learning", "AI features"]
+    },
+    {
+      "id": "2026-11-30-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "What is a grant in your product? Modelling an agent's standing permission so it stays auditable long after the yes",
+      "excerpt": "Derek Niedringhaus makes the case for storing \"always allow\" as a grant record, with its own giver, limits, status and history.",
+      "summary": [
+        "Derek Niedringhaus uses a worked example from his OODS Foundry model. Ruth, the finance manager at Tidewater Co-op, approves a single payment resend by a Billing Agent. She then lets it resend returned transfers on its own within limits: same payee and amount, up to $12,000 per resend, $30,000 and three resends a month. That standing permission becomes a grant that records who gave it, whom the agent acts for, the terms, and when it ends.",
+        "The piece goes into the details products usually skip. A narrower grant sits inside a broader one and cannot outlast it. A user can narrow the agent sponsor's rules but not widen them. Actions taken under a grant are labelled Allowed in advance, not Approved by Ruth. Changing the terms creates a new grant and marks the old one Replaced, so past actions stay readable. Unused grants can expire, and the article cites Walmart's Agent Profiles and UK Open Banking consent rules as real-world parallels."
+      ],
+      "whyItMatters": "Treat \"always allow\" as a visible object with limits, usage counts, status and version history, and label each agent action with the grant it used, so people can see later what they agreed to and withdraw it.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/what-is-a-grant-in-your-product-7899fab003bf",
+      "author": "Derek Niedringhaus",
+      "publishedAt": "2026-11-30T07:56:59Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/0*FOe0UWpqGJ70U8X_.png",
+      "imageAlt": "Diagram of a grant card named \"Resend returned transfers\" with Ruth's terms, linked to three payments each marked Allowed in advance",
+      "tags": ["permissions", "autonomy", "audit trail", "human-in-the-loop"]
+    },
+    {
+      "id": "2026-11-30-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "When the boss vibe-codes the product: a design team's playbook for turning an AI-built prototype into a real one",
+      "excerpt": "A design team took over an executive's Claude-built app and handled it as a product recovery, not a redesign.",
+      "summary": [
+        "Kosala Liyanage describes what happened after their boss used a Claude agent to build a full working system on his own machine: six user types, a backend, databases, marketing sites and hundreds of screens, with no documentation, goals or flows. The team decided this was a product recovery, not a UI redesign, and split it into smaller problems with separate goals, owners and deliverables.",
+        "First they froze a baseline branch with a separate UX branch, sent new feature ideas to a backlog and named who approves product, design and technical decisions. Then they rebuilt the requirements from stakeholders, users, the app, the docs and engineering, keeping verified facts apart from assumptions. They used Claude to inventory routes, screens, components and permissions and to draft a first UX audit, then checked its findings and focused on the core workflows. This is part 1 of a series."
+      ],
+      "whyItMatters": "AI-generated prototypes are reaching design teams as finished products, and this gives a repeatable intake process: freeze, rebuild the requirements, then audit, with AI used for the inventory but not for the judgment.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/surviving-the-ai-built-prototype-part-1-how-to-triage-chaos-when-the-boss-vibe-codes-996a557352ca",
+      "author": "Kosala Liyanage",
+      "publishedAt": "2026-11-29T09:55:15Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*v-zVa7OkfoDAHaPgMYpy5A.png",
+      "imageAlt": "Illustration of tangled app screens and code on one side of a half-circuit, half-human head and an orderly wireframe flow on the other",
+      "tags": ["vibe coding", "UX audit", "requirements", "workflow"]
+    },
+    {
+      "id": "2026-11-30-competitors-01",
+      "topic": "competitors",
+      "headline": "AWS takes on Office with Quick Docs, Sheets and Slides, built for people and agents to edit together",
+      "excerpt": "At re:Invent, AWS added AI-native productivity apps to Quick, plus an always-on proactive mode and an HP PC deal.",
+      "summary": [
+        "AWS used re:Invent to announce Quick Docs, Quick Sheets and Quick Slides inside AWS Quick, its AI workspace for business. Agents draft and update the files while people approve every change. Quick Docs enters preview in December, built on technology AWS says more than 150,000 of its employees use each month. Sheets and Slides follow in January 2027, and files export to Word, Excel and PowerPoint formats.",
+        "Quick head Jigar Thakkar told The AI Economy that documents stay linked to live data and that Quick may ask whether to update a document when something changes in connected apps such as Atlassian, Notion, Slack or Salesforce. AWS also showed an always-on mode that watches connected apps and suggests next steps, a preview catalog of industry-specific agents and skills, and a deal to preinstall Quick on some HP AI PCs from January."
+      ],
+      "whyItMatters": "Another big platform is pitching a workspace where you state the goal and agents produce and maintain the files, which raises the bar for proactive suggestions, approval of changes and live-linked artifacts in work-management tools.",
+      "sourceName": "The AI Economy",
+      "sourceUrl": "https://theaieconomy.substack.com/p/aws-quick-docs-sheets-slides",
+      "author": "Ken Yeung",
+      "publishedAt": "2026-11-30T08:03:09Z",
+      "featured": true,
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!sTKS!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff426dbeb-e521-4de1-94d7-cc9513876bdd_960x540.jpeg",
+      "imageAlt": "AI-generated image of a laptop showing an assistant panel next to a document, a spreadsheet chart and a slide",
+      "tags": ["AWS", "re:Invent", "productivity suite", "proactive agents"]
+    },
+    {
+      "id": "2026-11-30-ai-news-01",
+      "topic": "ai-news",
+      "headline": "Stripe: Black Friday was AI shopping agents' biggest day yet, with some single purchases above $10,000",
+      "excerpt": "Agent transaction volume rose 36% over the previous record, and one in three agent shoppers was a first-timer.",
+      "summary": [
+        "Stripe economist Ernie Tedeschi, citing Stripe and Link data, says AI-agent transaction volume on Black Friday was 36% above the previous record. Spending through agents nearly doubled from the Friday before (up 95%), purchases rose 71% and the number of users rose 49%. A third of shoppers used an agent to buy something for the first time, with orders ranging from $1 to more than $10,000.",
+        "Retail made up the largest share, at twice the October average. Stripe gave no absolute revenue or share of e-commerce, so the total is probably still small. The numbers come as platforms argue over agent access: Amazon blocked Meta's Muse agent and is now negotiating its return, it sued Perplexity over Comet purchases, and Google is pushing its Universal Commerce Protocol."
+      ],
+      "whyItMatters": "Agents are now spending real money for first-time users, so spending limits, purchase confirmations and receipts that show what an agent bought for you have to work from day one.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-11-29T11:12:57Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
+      "imageAlt": "Large dark-blue letter S shapes repeated across a bright blue background",
+      "tags": ["Stripe", "agentic commerce", "Black Friday", "AI agents"]
+    },
+    {
+      "id": "2026-11-30-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Rocket, an Indian vibe-coding rival to Lovable and Replit, will shut down on December 31",
+      "excerpt": "Investors canceled a planned round after the CEO's medical emergency, and users have been told to export their code.",
+      "summary": [
+        "Rocket, a Gujarat-based startup that started in 2021 as DhiWise, emailed users that it will close on December 31 and asked them to download their code and data before then. It has stopped selling plans. A spokesperson said investors canceled a planned funding round after co-founder and CEO Vishal Virani had a serious medical emergency in late September, leaving the company with a couple of months of runway.",
+        "Rocket raised a $15 million seed round led by Salesforce Ventures and, at that point, said it had over 400,000 users and $4.5 million in annual recurring revenue. Moneycontrol had reported that due diligence found far lower revenue than the roughly $60 million Rocket showed investors. Rocket disputes that and says EY's financial review was never finished."
+      ],
+      "whyItMatters": "Teams that rely on AI app builders for prototypes or production code should make sure they can export everything, because even well-funded tools in this market can disappear within weeks.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "author": "Jagmeet Singh",
+      "publishedAt": "2026-11-29T15:36:00Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
+      "imageAlt": "Rocket logo over a painted landscape with a tall glowing portal and a rocket launching through the clouds",
+      "tags": ["vibe coding", "startups", "Rocket", "app builders"]
+    },
+    {
+      "id": "2026-11-30-must-watch-01",
+      "topic": "must-watch",
+      "headline": "The model is the experience: Paz Perez on data, context and evals as the AI-native designer's toolbox",
+      "excerpt": "A sharp 24-minute case for designers to work where AI product behaviour is decided: in prompts, context and evals.",
+      "summary": [
+        "In this Hatch Conference talk, Paz Perez, co-founder of the AI consultancy Nothing Fancy, looks at where design decisions in AI products are being made right now and argues that designers are mostly absent from them. Perez led the Gen AI for UX Teams program at Google and coined the job title Model Designer. The thumbnail sums up her point: the model is the experience.",
+        "The framework in the title matches the hands-on workshop she runs at Hatch. In it, system prompts count as UX writing, data choices as research decisions and evaluation frameworks as definitions of quality, and designers map where model behaviour is shaped inside their company and argue for a seat in that loop. This summary is based on the video page and her Hatch materials, not a full transcript."
+      ],
+      "whyItMatters": "If you design AI features and only shape the screens around the model, this talk shows the behaviour layer you are missing and the materials that let designers influence it.",
+      "sourceName": "Hatch Conference",
+      "sourceUrl": "https://www.youtube.com/watch?v=yuqH4fGAvG4",
+      "author": "Paz Perez",
+      "publishedAt": "2026-11-16T12:00:00Z",
+      "durationMinutes": 24,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/yuqH4fGAvG4/maxresdefault.jpg",
+      "imageAlt": "Paz Perez speaking on stage next to the words \"The model is the experience\" on an orange and grey background",
+      "tags": ["model design", "evals", "system prompts", "talk"]
+    }
+  ]
+}
