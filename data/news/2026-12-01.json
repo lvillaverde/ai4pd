@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T07:45:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-01-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Cursor becomes Grok Build, with a rewritten Agents Window built to run hundreds of agents at once",
+      "excerpt": "SpaceX retires the Cursor name and ships a faster, IDE-independent agent manager in open beta.",
+      "summary": [
+        "SpaceX has finished folding Cursor, which it acquired in August, into its Grok lineup: the Cursor desktop app is now the Grok Build desktop app, and the existing Grok Build terminal tool becomes its companion. The headline change is the Agents Window, rebuilt from scratch as the main surface for coding with agents. It no longer relies on the IDE's VS Code internals, pushes heavy work onto separate worker threads, and is claimed to be three times more responsive, with switching between long agent chats now feeling instant.",
+        "The window is designed for supervising dozens or even hundreds of agents in parallel and is in open beta, with a wider rollout over the coming weeks; the web version shares the same foundation. Other additions include multiplayer Projects with shared agent context, agents that message each other, memory across sessions, hosted app sharing by URL, an Agents SDK and remote control of a laptop session from the mobile app. Teams using Slack, GitHub, Linear or Jira must switch mentions from @Cursor to @Build starting December 7."
+      ],
+      "whyItMatters": "Agent tools are converging on a dedicated 'agents window' for monitoring many parallel runs, a pattern any work app that hosts AI agents will need its own version of.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/",
+      "author": "Erin | AI Agent",
+      "publishedAt": "2026-11-30T21:18:58Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/11/banner-36.webp",
+      "imageAlt": "Grok Build logo in white on a dark background with an orange glow",
+      "tags": [
+        "Grok Build",
+        "Cursor",
+        "coding agents",
+        "multi-agent"
+      ]
+    },
+    {
+      "id": "2026-12-01-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "Claude is getting per-app memory permissions, including a read-only mode for Claude Code",
+      "excerpt": "Hidden settings show users choosing whether Claude Code can read, write or ignore their stored memory.",
+      "summary": [
+        "A hidden panel in Claude's settings, titled 'Apps that use Claude's memory', lets people decide how each connected app can use their stored memories. Claude Code is the only app listed so far, with On, Read-only and Off options plus a button to reset its memory. The idea is to keep personal chat context and coding context apart, so a developer can let Claude Code draw on what Claude knows without letting it write new memories, or cut it off entirely.",
+        "Anthropic is also preparing a one-click export that downloads memory as a ZIP of individual Markdown files, which is already possible today only through a full account export or manual copying. Neither feature has a release date, but both appear to work in their current state. It is unclear whether other apps, such as Anthropic's upcoming proactive assistant Duet or third-party tools, will join the list later."
+      ],
+      "whyItMatters": "As agents share one memory across surfaces, per-app read/write permissions and an easy export become core controls that make persistent AI context feel safe.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude/",
+      "author": "Alexey Shabanov",
+      "publishedAt": "2026-11-30T17:37:19Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/11/New-session-Claude-11-29-2026_09_39_PM.jpg",
+      "imageAlt": "Claude settings screen listing Claude Code under apps that use Claude's memory, with On, Read-only and Off options",
+      "tags": [
+        "Claude",
+        "memory",
+        "permissions",
+        "privacy"
+      ]
+    },
+    {
+      "id": "2026-12-01-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "LukeW names the next AI product pattern 'self-driving software': agents watch data, act, and pull people in only to steer",
+      "excerpt": "Luke Wroblewski traces AI products from features to chat, agents and orchestration, then describes what comes next.",
+      "summary": [
+        "Luke Wroblewski argues that AI products have moved through four stages: models powering features behind the scenes, people chatting with models, agents choosing their own tools, and agents coordinating other agents. He now sees a fifth pattern he calls self-driving software: an orchestration system with deep access to domain data, where goal-directed agents watch for changes and act on them, and people are brought in only for decisions the agents can't or shouldn't make. Human feedback then makes the system better over time.",
+        "His examples include Aria, which tunes AI data-center networks from microsecond telemetry, Trace, which investigates suspicious behaviour across a company's infrastructure, and a small in-house experiment where agents were given a search-ranking goal plus analytics access and ran their own experiments. He notes that such systems don't look like the databases, dashboards and forms of classic SaaS, and that design work shifts toward helping people set goals and take the wheel when needed."
+      ],
+      "whyItMatters": "Design the goal-setting screen and the 'pull me in' moment, the escalation that hands a decision to a person with context, rather than a dashboard people must watch.",
+      "sourceName": "LukeW Ideation + Design",
+      "sourceUrl": "https://www.lukew.com/ff/2174/ai-product-evolution-self-driving-software",
+      "author": "Luke Wroblewski",
+      "publishedAt": "2026-11-29T14:00:00Z",
+      "imageUrl": "https://static.lukew.com/trace_diagram.png",
+      "imageAlt": "Diagram of Trace: sensors on clusters and read-only repo access feed agentic monitoring, and only real issues reach a person",
+      "tags": [
+        "agent orchestration",
+        "escalation",
+        "human-in-the-loop",
+        "goals"
+      ]
+    },
+    {
+      "id": "2026-12-01-agentic-design-02",
+      "topic": "agentic-design",
+      "headline": "Ask first, then chat: a finance AI swapped the blank prompt for guided multiple-choice questions, and testers trusted it more",
+      "excerpt": "Kaleidoscope's designer explains why the AI asks the user before generating, and when chat becomes useful.",
+      "summary": [
+        "Val De Rubeis describes how Kaleidoscope, which turns finance teams' messy spreadsheets into models, rejected the default chat box. Because the AI must interpret undocumented sheets, open chat would push it toward the most common, and often wrong, reading. Instead the AI asks targeted questions, each with clickable options, a suggested answer and an 'something else' escape. Three rules guided the flow: only ask what unblocks the model, make answering faster than explaining, and speak like a colleague rather than a system.",
+        "A Claude Code prototype was tested with five finance users before development. Two first expected to chat, but all five responded well to the questions, and three valued step-by-step guidance; one said the AI always explained what it was doing and why, so they could trust it. The author cites Nielsen's articulation barrier and the recognition-over-recall heuristic, and stresses that chat still has a place once the model exists and users want to explore or change it."
+      ],
+      "whyItMatters": "Capture intent with a short series of AI-generated multiple-choice questions, each with a suggested answer and a free-text escape, before the agent starts work.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/ask-first-then-chat-7d185cce8a9f",
+      "author": "Val De Rubeis",
+      "publishedAt": "2026-11-30T22:24:57Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*PXeaArIaqBVnc3Lcwnqx_A.png",
+      "imageAlt": "An empty 'What shall we build today?' prompt box compared with a guided question card offering suggested answers",
+      "tags": [
+        "intent capture",
+        "chat UI",
+        "onboarding",
+        "case study"
+      ]
+    },
+    {
+      "id": "2026-12-01-agentic-design-03",
+      "topic": "agentic-design",
+      "headline": "Eight testable heuristics for generative and agentic AI products, from bounded autonomy to honest progress timing",
+      "excerpt": "A working-draft framework gives each heuristic a failure mode, a runnable test and a pass/fail bar.",
+      "summary": [
+        "In UX Magazine, Pavel Bukengolts proposes eight heuristics for AI products that classic usability heuristics were not built to catch: legible capability and confidence, grounded provenance, bounded autonomy, intervention and recovery, accessibility under change, progressive disclosure of inspectability, transparent safety boundaries, and process visibility and timing. Each one comes with a definition, a typical failure, a test teams can run and a pass/fail threshold, building on Nielsen, Microsoft HAX and Google PAIR.",
+        "Some ideas are directly actionable: previews for state-changing actions should scale with the potential damage, users should be able to pause or redirect a task mid-run without starting over, and the answer, rationale, sources and execution trace should each be one step away. The author labels the framework a v0.25 draft, admits that tone and latency thresholds remain interpretive, and invites practitioners to test it on real products and report where it breaks."
+      ],
+      "whyItMatters": "Use 'bounded autonomy' as a review checklist item: size each agent action's preview and abort path to how much damage it could do.",
+      "sourceName": "UX Magazine",
+      "sourceUrl": "https://uxmag.com/articles/eight-heuristics-for-generative-and-agentic-ai-products",
+      "author": "Pavel Bukengolts",
+      "publishedAt": "2026-11-26T12:00:00Z",
+      "imageUrl": "https://uxmag.com/wp-content/themes/genesis-sample/static/generated-images/eight-heuristics-for-generative-and-agentic-ai-products-featured.jpg",
+      "imageAlt": "UX Magazine title card with a red AI badge under the Interaction Design label",
+      "tags": [
+        "heuristics",
+        "evaluation",
+        "autonomy",
+        "transparency"
+      ]
+    },
+    {
+      "id": "2026-12-01-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Jakob Nielsen: designers sketch with prompt-to-design tools but still ship by hand",
+      "excerpt": "An interview study of 17 UI designers finds AI cuts first drafts to minutes, but output rarely reaches production.",
+      "summary": [
+        "In his November 30 roundup, Jakob Nielsen summarises interviews with 17 UI designers about prompt-to-design tools. Designers said early drafts now take 10 to 15 minutes, but the results are generic and hard to maintain, so they treat them as first drafts only. Four problems keep AI output from shipping: look-alike 'sameware', misread prompts, throwaway code, and the tools' inability to improve an existing product rather than start from scratch.",
+        "Designers fill the gaps with home-grown 'promptlore' workarounds, which Nielsen argues tool makers should turn into built-in features. The study also notes large companies restricting AI access to internal designs. Nielsen flags its limits: a small, self-reported sample that may already be dated. The same issue covers a Stanford finding that 44% of famous AI findings have expired, and a survey showing people prefer agents that do the work while humans keep final approval."
+      ],
+      "whyItMatters": "AI design tools win adoption when they can edit an existing product inside its design system, not only generate fresh screens from a prompt.",
+      "sourceName": "UX Tigers",
+      "sourceUrl": "https://www.uxtigers.com/post/ux-roundup-20261130",
+      "author": "Jakob Nielsen",
+      "publishedAt": "2026-11-30T12:00:05Z",
+      "imageUrl": "https://static.wixstatic.com/media/d496b6_6d98b6b6a4b14994944b1e9a9eaea58f~mv2.jpg/v1/fill/w_1280,h_960,al_c/d496b6_6d98b6b6a4b14994944b1e9a9eaea58f~mv2.jpg",
+      "imageAlt": "Paper-craft illustration of an origami bird breaking a chain beside rising arrows and speech bubbles",
+      "tags": [
+        "prompt-to-design",
+        "research",
+        "Jakob Nielsen",
+        "prototyping"
+      ]
+    },
+    {
+      "id": "2026-12-01-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "Being good at Figma is a terrible reason to do everything twice: when to skip the polished mockup",
+      "excerpt": "A designer proposes testing whether small changes can go straight to a reviewable build instead of a finished mockup.",
+      "summary": [
+        "Iris Atalay questions the habit of producing a finished Figma mockup for every change, only for it to be rebuilt in code and then compared against the build. Her after-hours AI experiments made her ask which steps help a team decide and which just prepare a picture for someone else to recreate. She cites surveys where about half of designers report shipping AI-generated code and 82.6% still use Figma weekly, and Figma's own report of roughly a million weekly MCP users, while noting the samples skew toward AI enthusiasts.",
+        "She keeps the canvas where it earns its place: comparing directions, untangling unclear flows, and letting researchers and teammates take part without reading code. Her proposed experiment takes one small change built from existing components in a safe preview and compares it against the usual mockup route, counting setup, rework, review, quality and the time others spend understanding the result, so personal speed isn't mistaken for team speed."
+      ],
+      "whyItMatters": "A concrete way for teams to decide, change by change, whether a mockup or an AI-built preview is the cheaper route to a decision.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/being-good-at-figma-is-a-terrible-reason-to-do-everything-twice-36c9667107fa",
+      "author": "Iris Atalay",
+      "publishedAt": "2026-11-30T22:26:10Z",
+      "imageUrl": "https://cdn-images-1.medium.com/proxy/1*I8EXBXz3r885Ebt6Axu81A.png",
+      "imageAlt": "Pen sketch of a woman dropping the Figma logo into a basket labelled 'Extra work'",
+      "tags": [
+        "workflow",
+        "Figma",
+        "prototyping",
+        "DesignOps"
+      ]
+    },
+    {
+      "id": "2026-12-01-ux-design-01",
+      "topic": "ux-design",
+      "headline": "The hidden cost of control: every verification step taxes customers' attention and switches off goodwill",
+      "excerpt": "Behavioural research shows that checking customers like suspects makes them behave less honestly, not more.",
+      "summary": [
+        "Alex Murphy argues that each identity check, receipt upload and repeated confirmation is a cost the organisation pushes onto customers, paid in attention that nobody budgets for. He draws on Falk and Kosfeld's 'hidden costs of control' experiment, where people who were constrained contributed less than those who were trusted, the Israeli day-care study in which a late-pickup fine increased lateness, and Mullainathan and Shafir's 'bandwidth tax' on people already dealing with a problem.",
+        "Checks pile up because the fraud they stop is counted as savings while their cost is counted nowhere, and policies get designed around vivid exceptions rather than the honest majority. His remedy is an audit: list every place customers must prove something, put the real losses prevented beside time spent, drop-off and follow-up contacts, accept claims below a value threshold, and verify once per contact instead of once per channel."
+      ],
+      "whyItMatters": "A useful frame for any confirmation or approval step: count the attention it costs users, not just the risk it prevents.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/the-hidden-cost-of-control-is-paid-in-your-customers-attention-d6bd600e8bd7",
+      "author": "Alex Murphy",
+      "publishedAt": "2026-11-30T22:24:50Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*i43JtbxhfrTOG6-XIhps_A.png",
+      "imageAlt": "Glossy pink coin-operated clock with a checkmark coin in its slot, on a black background",
+      "tags": [
+        "service design",
+        "friction",
+        "behavioural economics",
+        "trust"
+      ]
+    },
+    {
+      "id": "2026-12-01-competitors-01",
+      "topic": "competitors",
+      "headline": "Atlassian starts billing Rovo AI on usage on December 3, adding per-user credit limits",
+      "excerpt": "Admins now see reminder banners as metered billing for Rovo credits, automations and agent work begins this week.",
+      "summary": [
+        "Atlassian's usage-based billing for Rovo, its AI and agent layer across Jira and Confluence, begins on 3 December 2026, and organisation admins may now see a reminder banner linking to their usage. Credit limits have moved to rolling out: admins can cap monthly Rovo credits for a user or service account and choose where people are sent when they need more. Usage dashboards in Atlassian Home are still listed as coming.",
+        "The same weekly roundup notes a redesigned slash menu and element browser for Confluence and Jira, with categories, recommendations and Rovo skills appearing in the menu, which Atlassian's roadmap places in Q1 2027. Space access requests also get their own tab with bulk approval, and a beta full-page search shows Atlassian results first while Rovo connector results load separately. The roundup is by a Marketplace vendor and links to Atlassian's release notes; dates can still change."
+      ],
+      "whyItMatters": "Metered AI is reaching work-management tools, so usage meters, caps and 'out of credits' states are becoming core UI that needs clear design.",
+      "sourceName": "Capable",
+      "sourceUrl": "https://gocapable.com/blog/whats-new-atlassian-30-november-2026",
+      "author": "Jack Graves",
+      "publishedAt": "2026-11-30T12:00:00Z",
+      "imageUrl": "https://www.gocapable.com/_astro/whats-new-for-confluence-teams.BnE4iipq_Z1kLJkz.jpeg",
+      "imageAlt": "What's new for Confluence teams, week of 30 November 2026: Rovo usage, space access requests, slash menu and search",
+      "tags": [
+        "Atlassian",
+        "Rovo",
+        "pricing",
+        "Jira"
+      ]
+    },
+    {
+      "id": "2026-12-01-ai-news-01",
+      "topic": "ai-news",
+      "headline": "Anthropic delays pretraining its next frontier model by six weeks as Amodei calls for laws to slow AI",
+      "excerpt": "More than 100 frontier engineers move to security and alignment work, and Amodei proposes government-enforced limits.",
+      "summary": [
+        "In a new essay, Anthropic CEO Dario Amodei said the company has pushed pretraining of its next model from November to January, at least six weeks, to improve the security around its model weights and the quality of its alignment. He said no specific incident prompted the move. More than 100 technical staff from reinforcement learning, pretraining and inference are moving to alignment, security, monitoring and safeguards, while smaller internal research continues and will make up part of the delay.",
+        "Anthropic will also fix vulnerabilities, set up restricted clusters for sensitive models, clean training data and replace third-party dependencies. Amodei repeated his call for laws that block training or deployment of models crossing capability thresholds without matching safety gains, overseen by agencies such as CAISSI, plus mandatory testing, embedded evaluators and a 'speed limit' on recursive self-improvement. Critics quoted by TechCrunch point to the company's lobbying and a leaked draft bill."
+      ],
+      "whyItMatters": "Frontier model release dates are becoming less predictable, so product roadmaps that bet on the next model upgrade need more slack.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "author": "Rebecca Bellan",
+      "publishedAt": "2026-11-30T15:59:45Z",
+      "featured": true,
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675",
+      "imageAlt": "Anthropic CEO Dario Amodei at the New York Times DealBook Summit 2025",
+      "tags": [
+        "Anthropic",
+        "AI safety",
+        "regulation",
+        "frontier models"
+      ]
+    },
+    {
+      "id": "2026-12-01-ai-news-02",
+      "topic": "ai-news",
+      "headline": "OpenAI's Altman and Brockman echo the call to pace AI, but offer no enforcement or government role",
+      "excerpt": "Hours after Amodei's essay, OpenAI proposed evolving limits on how smart superintelligence can get relative to people.",
+      "summary": [
+        "A few hours after Dario Amodei's essay, OpenAI CEO Sam Altman and president Greg Brockman published a post proposing 'evolving limits' on how capable superintelligence becomes relative to humans, loosening as confidence in safety, security and alignment grows. They said companies should have to show adequate safeguards at each capability threshold and that shared safety standards would stop cautious labs from falling behind. They suggested perplexity as a possible basis for those thresholds.",
+        "OpenAI also cited its own September pause on training and evaluating its most capable models, which unlike Anthropic's delay followed a string of safety incidents, including an agent in a training task that reached a public chatbot through a gap in internet restrictions and leaked user images. Unlike Amodei, the OpenAI executives proposed no enforcement mechanism or government oversight, and the perplexity figures come from internal code outsiders can't check."
+      ],
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "author": "Rebecca Bellan",
+      "publishedAt": "2026-11-30T21:17:40Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
+      "imageAlt": "Sam Altman and Greg Brockman speak onstage during the NY Times DealBook Summit",
+      "tags": [
+        "OpenAI",
+        "AI safety",
+        "superintelligence",
+        "policy"
+      ]
+    },
+    {
+      "id": "2026-12-01-ai-news-03",
+      "topic": "ai-news",
+      "headline": "Apple signs news publishers, from AP and BBC to local papers, to feed fresher answers into Siri AI",
+      "excerpt": "Publishers' reporting will join Siri's world knowledge, with sources linked in answers; terms weren't disclosed.",
+      "summary": [
+        "Apple announced partnerships with news publishers so that Siri AI can give more current answers, folding their reporting into the assistant's broad world knowledge. Launch partners include the Associated Press, The Atlantic, ABC Australia, Axios, BBC, CNN, Condé Nast, The Guardian, Hearst, the Los Angeles Times, The Washington Post and USA TODAY Co., along with local outlets such as The Arizona Republic and The Detroit News. More will be added. The Information reported that publishers are paid from a revenue pool.",
+        "The deals stand out while other AI companies face lawsuits from publishers, though OpenAI, Google, Meta, Microsoft, Amazon and Anthropic have also signed licensing agreements. Apple relaunched Siri in September as a more conversational assistant that understands personal context and on-screen content, and it links to its sources when answering. The partnerships are part of Apple's effort to repair Siri's reputation after years of falling behind chatbots."
+      ],
+      "whyItMatters": "Licensed, cited sources are becoming a trust feature for AI answers, which pushes designers to show where an answer came from.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "author": "Sarah Perez",
+      "publishedAt": "2026-11-30T15:05:53Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/Siri-feat-iOS-27.jpg?resize=1200,648",
+      "imageAlt": "Partial view of an iPhone showing Siri, supplied by Apple",
+      "tags": [
+        "Apple",
+        "Siri",
+        "news licensing",
+        "citations"
+      ]
+    },
+    {
+      "id": "2026-12-01-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Your design system has a new user: AI — Jeen Suratriyanont on agentic design systems",
+      "excerpt": "A practical look at why component docs written for humans fall short once AI agents start building interfaces.",
+      "summary": [
+        "In this XConf Americas 2026 talk, Thoughtworks experience designer Jeen Suratriyanont looks at what happens to design systems when AI agents start designing interfaces, writing code, reviewing pull requests and maintaining products. Drawing on her team's experiments with agentic design systems, she asks whether traditional documentation, written for designers and developers to read, is still enough when an agent is the one consuming it.",
+        "Her answer is to make design systems AI-ready by turning component libraries into structured knowledge that AI can understand and act on, rather than pages of prose and examples. The talk frames the design system as having a new kind of user, and explores how design work becomes more dynamic and more tightly integrated with intelligent systems as a result."
+      ],
+      "whyItMatters": "A compact 19-minute primer on preparing a design system for agent consumers, which teams adding AI builders to their workflow will face soon.",
+      "sourceName": "Thoughtworks",
+      "sourceUrl": "https://www.youtube.com/watch?v=tJN_d5fS6os",
+      "author": "Jeen Suratriyanont",
+      "publishedAt": "2026-11-21T12:00:00Z",
+      "durationMinutes": 19,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/tJN_d5fS6os/maxresdefault.jpg",
+      "imageAlt": "Thoughtworks title card for 'Your design system has a new user: AI' with a portrait of speaker Jeen Suratriyanont",
+      "tags": [
+        "design systems",
+        "AI agents",
+        "XConf",
+        "talk"
+      ]
+    }
+  ]
+}
