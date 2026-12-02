@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T07:45:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-02-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Codex can now drive a browser and desktop in the cloud, and you can watch it work or open the result from a preview link",
+      "excerpt": "OpenAI's coding agent now builds, runs and checks web apps on its own cloud machine, and the job keeps going after you close your laptop.",
+      "summary": [
+        "OpenAI has given Codex control of a browser and a desktop inside Codex Cloud, so the coding agent can build a feature, launch it and test it itself, or reproduce a bug from a customer's build and repro steps. The work runs on an OpenAI virtual machine and keeps going after the user closes their laptop. Users can follow the agent live, open the finished app through a private preview link, or SSH into the machine. In OpenAI's demo, Codex builds a 2D fighting game and plays it in a phone-sized browser window.",
+        "Plus, Pro and Business subscribers can also start a standard environment with no repository attached, from the web or the desktop app. OpenAI's documentation notes that browser and desktop access is not available for every cloud task. The update builds on reusable cloud environments shown at DevDay in September and on local computer use, which Codex has had since April; recent additions also include GitLab and GitHub Enterprise Cloud support, Tailscale access to internal databases and short-lived OIDC credentials."
+      ],
+      "whyItMatters": "Watch live, open a preview link or take over the machine: three levels of oversight for long-running agent work that any delegation UI can borrow.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "author": "Jonathan Kemper",
+      "publishedAt": "2026-12-01T12:28:12+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_3x.png",
+      "imageAlt": "OpenAI logo",
+      "tags": ["OpenAI", "Codex", "computer use", "coding agents"]
+    },
+    {
+      "id": "2026-12-02-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "Claude comes to the Apple Watch as a voice-only assistant that shows whether it is listening, thinking or talking",
+      "excerpt": "Anthropic launched a Claude app for Apple Watch on every plan, including free, with access to reminders, location and calendar.",
+      "summary": [
+        "Anthropic has released a dedicated Claude app for Apple Watch that people use by talking to it. The company says it is available on all plans, including the free tier. The watch face displays Claude's state, whether it is listening, thinking or speaking, and users can change the model's speed, the look of its animation, and its language and voice.",
+        "The app can read the wearer's reminders, location and calendar, and those permissions can be changed in the watch's settings. It needs watchOS 26 and an iPhone paired with the latest Claude app. The launch puts Claude on the wrist alongside Siri, which Apple has been upgrading with its own AI features and news partnerships."
+      ],
+      "whyItMatters": "With no room for text, the watch app relies on a clear listening, thinking and talking status, a minimal state model worth reusing for voice and background agents.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "author": "Lucas Ropek",
+      "publishedAt": "2026-12-01T23:25:16+00:00",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+      "imageAlt": "Photo illustration of the Claude app icon on a screen, seen through running water",
+      "tags": ["Anthropic", "Claude", "voice", "wearables"]
+    },
+    {
+      "id": "2026-12-02-ai-agents-ux-03",
+      "topic": "ai-agents-ux",
+      "headline": "Google reportedly plans to turn Search into a personal agent that sends email, shops and calls businesses",
+      "excerpt": "An internal strategy paper from Search chief Liz Reid describes Search giving advice, making plans and acting for users from 2027 on.",
+      "summary": [
+        "Google wants to turn classic Search into a personal AI agent, according to Business Insider, which saw an internal strategy document shared by Search head Liz Reid. The plan covers 2027 and beyond: instead of only returning results, Search could give advice, make plans, send emails, shop or phone businesses for the user, while the Discover feed would use AI to pick relevant content.",
+        "Getting there would mean tightly linking Search, Gemini, Chrome, Android, Workspace, Drive and Wallet, and, with consent, drawing on far more personal context such as interests, projects, preferred sources and subscriptions. Google declined to comment. Early pieces of AI search are already rolling out, but the company still has to show that an agentic search product can be roughly as profitable as today's ads business."
+      ],
+      "whyItMatters": "If the default search box becomes an agent that acts across apps, users will expect work tools to accept goals rather than queries, and to ask for consent before using personal context.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "author": "Manuel Uth",
+      "publishedAt": "2026-12-01T18:19:21+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/google_ai_agents.png",
+      "imageAlt": "Google 'G' logo beside a faint network-brain icon on a white background",
+      "tags": ["Google", "Search", "personal agents"]
+    },
+    {
+      "id": "2026-12-02-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "LukeW revisits first-person interfaces: Tesla's live scene lets you tap a parking spot and the car drives there",
+      "excerpt": "Luke Wroblewski argues that interfaces built around where you are in the world are finally maturing, with Tesla's self-driving UI as the example.",
+      "summary": [
+        "Luke Wroblewski returns to an idea he first wrote about more than 17 years ago: first-person interfaces, which use a person's real position in the physical world as the interface and layer information over what they see. He traces navigation from top-down GPS dots, to TomTom's driver's-eye 3D view, to Google Maps placing turns on Street View photos in 2009, and notes that none of them showed the world as it actually was at that moment.",
+        "Tesla's latest Full Self-Driving release changes that, he writes. It swaps grey blocks and lane lines for a live generated rendering of everything the cameras see, draws navigation cues on the real road ahead, highlights free parking spots that the driver can tap to tell the car where to park, and, reportedly, will soon let people tap any spot in the scene to send the car there."
+      ],
+      "whyItMatters": "Show the agent's live model of the world and let people delegate by pointing at it: the user corrects what the agent perceives and gives the goal in one gesture, with no typed prompt.",
+      "sourceName": "LukeW",
+      "sourceUrl": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+      "author": "Luke Wroblewski",
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "imageUrl": "https://static.lukew.com/firstperson_nav1.png",
+      "imageAlt": "Two TomTom navigation screens: a top-down map and a 3D driver's-eye route view",
+      "tags": ["first-person UI", "autonomy", "direct manipulation", "Tesla"]
+    },
+    {
+      "id": "2026-12-02-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Six AI models, 483 mockups: naming the platform gets you Android 2021 and the iPhone before iOS 26",
+      "excerpt": "A designer's study finds AI-generated app mockups follow native conventions that are several years out of date.",
+      "summary": [
+        "Designer Mathieu Poli asked six models, Claude Opus 5.5 and Sonnet 5.5, GPT-6.1 Sol and GPT-6 Luna, and Gemini 4 Argon and 3.8 Flash, to design the same three apps in three ways: with no platform, with 'iPhone app' or 'Android app', and with an extra line asking them to follow current platform conventions. The study produced 483 screens. With no platform named, the results were generic hybrids between an app and a mobile website. Naming Android brought the 2021 Material 3 style, with its active-tab pill on nearly four mockups in five, but no trace of Material 3 Expressive.",
+        "Naming the iPhone changed little: no mockup used iOS 26's floating tab bar or inset sheets, and system dialogs looked like pre-Liquid Glass iOS. The 'current conventions' sentence mostly restored platform defaults, such as the system green on iOS switches, which jumped from almost none to nearly three in four. The rules were fixed before counting and the dataset is public on Kaggle, though each cell holds at most 18 to 33 screens, so the figures are indicative."
+      ],
+      "whyItMatters": "Generated UI reflects whatever conventions fill the training data, so teams need explicit specs or design-system context to get current patterns, not just a platform name in the prompt.",
+      "sourceName": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a",
+      "author": "Mathieu Poli",
+      "publishedAt": "2026-12-01T11:49:27Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+      "imageAlt": "Grid of AI-generated mobile app mockups for a winery, a festival and a daycare on a purple background",
+      "tags": ["generative UI", "prompting", "iOS", "Material Design", "study"]
+    },
+    {
+      "id": "2026-12-02-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "Designers adopted AI almost universally, but enterprises still pay for the gap between demo and redesigned workflow",
+      "excerpt": "An essay weighs survey data on design teams' AI use against how slowly companies turn it into new ways of working.",
+      "summary": [
+        "Vlad Milyavsky contrasts fast individual adoption with slow organisational change. Weekly AI use for design tasks rose from 54% to 91% in a year in the Designer Fund and Foundation Capital survey, and 89% of designers in Figma's 2026 survey said AI makes them faster. Yet Stanford's AI Index finds agent deployment in the single digits in most business functions, and in McKinsey's survey 80% report personal productivity gains while only 37% attribute any EBIT impact to AI.",
+        "He argues the missing pieces are clean data, system integration, security, monitoring, ownership and the money to run old and new processes side by side, with security and risk cited as the top barrier to scaling agents. Much of that lands on design: setting an agent's limits, showing evidence for each result, routing exceptions and giving people ways to challenge outcomes. He sketches emerging roles such as system curator and agentic-system architect, while stressing these are possibilities, not predictions."
+      ],
+      "whyItMatters": "It lists the design work enterprises still need before agents scale: limits, evidence, exception routing, traceability and a way to appeal.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/designers-adopted-ai-the-enterprise-is-still-paying-to-catch-up-1f7fb59e4745",
+      "author": "Vlad Milyavsky",
+      "publishedAt": "2026-12-01T22:48:12Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*kqbP2DIGwqWZBpwLppFyUQ.png",
+      "imageAlt": "Illustration of a person laying a plank across a gap between two cliffs toward a building",
+      "tags": ["DesignOps", "AI adoption", "enterprise", "design roles"]
+    },
+    {
+      "id": "2026-12-02-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Before redesigning a checkout, separate what you observed from how you interpret it and what you can test",
+      "excerpt": "A product designer shows how session recordings and support feedback turned a planned checkout redesign into a payment-clarity fix.",
+      "summary": [
+        "Fatma Ismail, a product designer at the e-commerce platform Qumra, started a subscription checkout project with three assumptions: too many steps, unclear plans and confusing payment options. Instead of opening Figma, she wrote them down and reviewed Microsoft Clarity session recordings, where users retried payments, used discount codes and switched to wallet payment without completing a purchase. She then combined these with recurring issues heard by the customer-care team.",
+        "Her key tool is a three-step ladder: observation (a user clicked pay more than once), interpretation (they may have been unsure it worked) and hypothesis (clearer feedback after tapping pay could reduce retries), while keeping technical causes such as provider delays open. Her questions moved from screen polish to whether people understand plan, total, discount and payment status, which led her to explore a clearer payment summary."
+      ],
+      "whyItMatters": "The observation, interpretation and hypothesis split is a simple guard against confirmation bias in any analytics-driven redesign.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/i-thought-the-checkout-needed-a-redesign-then-i-watched-users-99a603e398ff",
+      "author": "Fatma Ismail",
+      "publishedAt": "2026-12-01T11:47:36Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*SV3y5e_6IPsT2uBCKWvh0A.png",
+      "imageAlt": "Stylised landscape illustration with a moonlit sky, clouds and a path through a pink valley",
+      "tags": ["research methods", "session recordings", "checkout", "confirmation bias"]
+    },
+    {
+      "id": "2026-12-02-competitors-01",
+      "topic": "competitors",
+      "headline": "Notion gives every team member a built-in AI notetaker whose transcripts feed connected agents",
+      "excerpt": "Notion Notetaker transcribes calls in any video tool, writes summaries with action items and turns notes into plans or follow-ups.",
+      "summary": [
+        "Notion has launched Notion Notetaker, a meeting notetaker built into the workspace for every team member. It transcribes calls on any video-conferencing tool, can join automatically through calendar sync, and produces summaries with action items. On Zoom and Google Meet, speaker labels record who said what, which Notion says improves summaries and the routing of action items.",
+        "Notes can be turned into a shared doc for comments, a project plan with owners and dates, or a follow-up draft. Users choose who can see each note, and workspace owners set defaults for where notes are saved, how consent notices are shared and how long transcripts are kept. Notion also pitches the organised transcripts as cheaper, more useful context for connected agents."
+      ],
+      "whyItMatters": "Meetings are becoming a primary input for work-management agents, and consent, access and retention controls now ship as part of the core feature.",
+      "sourceName": "Notion",
+      "sourceUrl": "https://www.notion.com/releases/2026-12-01",
+      "publishedAt": "2026-12-01T12:00:00Z",
+      "imageUrl": "https://images.ctfassets.net/spoqsaf9291f/3wNRUmGRh9xD3HObxhdzm8/46d008bcda23e063a2ec90560c1064b5/Releases_Page_Cover_Notetaker.png",
+      "imageAlt": "Notion Notetaker panel with a live transcript beside a video call, above icons for Zoom, Meet, Teams and Slack",
+      "tags": ["Notion", "meeting notes", "transcription", "agents"]
+    },
+    {
+      "id": "2026-12-02-ai-news-01",
+      "topic": "ai-news",
+      "headline": "AWS re:Invent puts agent trust first: Greenlight guardrails, IAM for agents and a new open coding model",
+      "excerpt": "Matt Garman's keynote framed AI agents as a new class of AWS customer and launched tools to bound what they can do.",
+      "summary": [
+        "At re:Invent in Las Vegas, AWS CEO Matt Garman said the company needs a better way to trust agents with complex work, and announced infrastructure built around them. AWS Greenlight, in preview, uses automated reasoning to turn natural-language rules into deterministic limits that sit outside the agent, finding gaps and conflicts in its rules. IAM for Agents gives agents verifiable identities, and AWS Continuum now covers agents and the software supply chain.",
+        "AWS also released Ergo, an open-weight model for agentic coding, put OpenAI's GPT-6 on Bedrock and showed Project C2, which combines agents with formal reasoning to hunt bugs. Amazon's briefing adds Bedrock Gateway spending caps per user or role, and Kiro Crew, a shared agent workspace where one person's corrections become team-wide skills. As AWS's Neha Rungta put it, an agent should pick its plan but not its permissions. Several pieces remain in preview with no GA dates."
+      ],
+      "whyItMatters": "Enterprise buyers will expect agent identity, external policy limits and spend caps, and products need settings and audit views that make those controls visible.",
+      "sourceName": "SiliconANGLE",
+      "sourceUrl": "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/",
+      "author": "Mark Albertson",
+      "publishedAt": "2026-12-01T22:23:00+00:00",
+      "featured": true,
+      "imageUrl": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/aws26-garman1.png",
+      "imageAlt": "AWS CEO Matt Garman speaking on stage at re:Invent 2026",
+      "tags": ["AWS", "re:Invent", "agent governance", "guardrails"]
+    },
+    {
+      "id": "2026-12-02-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Amazon's open-weight Ergo rivals top coding models but needs a separate deal for resellers above $20 million",
+      "excerpt": "Ergo has 1.1 trillion parameters and a 1-million-token context window and is built for software work and autonomous agents.",
+      "summary": [
+        "Amazon is positioning Ergo as an open US alternative to China's leading models. It is a mixture-of-experts model with 1.1 trillion parameters, 55 billion active per token and a 1-million-token context window. Amazon reports 74.2% on the DeepSWE agentic coding benchmark and 70.0 on AutomationBench-AA, just behind Kimi K3.1 Pro but ahead of closed models such as Opus 5.5 and GPT-6 Astra, and says an internal coding task takes 14.3 minutes and $1.41 on average.",
+        "In Amazon's internal real-world tests, though, the newest closed models remain clearly ahead. The weights can be downloaded and run locally, and Ergo is on Bedrock and in Kiro. The license allows free commercial use, but AI resellers with more than $20 million in gross revenue over 12 months need a separate written agreement with Amazon."
+      ],
+      "whyItMatters": "A capable open-weight agent model gives product teams more options for self-hosted or cost-sensitive agent features, within its licence limits.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-01T20:34:41+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
+      "imageAlt": "Amazon logo",
+      "tags": ["Amazon", "Ergo", "open weights", "coding agents"]
+    },
+    {
+      "id": "2026-12-02-ai-news-03",
+      "topic": "ai-news",
+      "headline": "OpenAI struggles to close a reduced $20 billion round as investors question its valuation and losses",
+      "excerpt": "Per the FT, OpenAI cut its raise from $30 billion to $20 billion at a $1.25 trillion valuation and extended the deadline.",
+      "summary": [
+        "OpenAI is having trouble closing a planned $20 billion funding round, the Financial Times reports. It first aimed for $30 billion at a valuation of at least $1.4 trillion, then lowered the target to up to $20 billion at $1.25 trillion and extended the deadline. Including stock-based compensation, it reportedly lost about $13.5 billion last quarter, versus $567 million at Anthropic, which recently raised more than $100 billion in its IPO.",
+        "OpenAI told the FT that its annualised revenue run rate grew more than 70% in the third quarter, that its enterprise run rate doubled, and that it has 1.2 billion weekly users and nearly 100 million paying users. It projects $105 billion in revenue for 2027, up from $35 billion in 2026, which would require growth to speed up again."
+      ],
+      "whyItMatters": "Investor pressure on AI providers' costs helps explain recent usage limits and price changes, which product teams pass on to their own users.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-01T13:29:36+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/10/openai_anthropic.png",
+      "imageAlt": "OpenAI and Anthropic logos side by side",
+      "tags": ["OpenAI", "funding", "industry"]
+    },
+    {
+      "id": "2026-12-02-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Prototyping for the unknown: Adobe's Nate Baldwin on using AI to explore a design token system before building it",
+      "excerpt": "A practical talk on using AI prototypes to discover requirements, with two methods you can apply to your own system work.",
+      "summary": [
+        "Nate Baldwin, senior staff experience designer at Adobe, faced thousands of mostly component-specific design tokens and a two-person team. Rather than design a new token system blind, he spent about eight weeks prototyping a token authoring ecosystem with Claude, Copilot and Cursor: a JSON schema for the token data model, a taxonomy system that generates token names, GitHub-based extensibility, and multi-dimensional token values that map to Figma variables.",
+        "The session, recorded at the Into Design Systems AI Conference 2026, explains why complex systems need discovery before validation and how he learned requirements from AI slop when a vibe-coded app stalled. He shares two methods: 'branch and burn', which lets AI explorations fail safely in throwaway Git branches, and four-step structured prompting (context priming, detailed planning, plan refinement and implementation) for near-production code, plus the idea that a prototype can be wrong but should never be fragile."
+      ],
+      "whyItMatters": "It shows a repeatable way to use AI prototyping for discovery on systems-level design problems, not just screens.",
+      "sourceName": "Into Design Systems",
+      "sourceUrl": "https://www.youtube.com/watch?v=lxzZ2Gbbg6k",
+      "author": "Nate Baldwin",
+      "publishedAt": "2026-11-24T12:00:00Z",
+      "durationMinutes": 39,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/lxzZ2Gbbg6k/maxresdefault.jpg",
+      "imageAlt": "Smiling speaker in glasses beside a 'Prototyping for the unknown' title and slide thumbnails",
+      "tags": ["design tokens", "AI prototyping", "design systems", "talk"]
+    }
+  ]
+}
