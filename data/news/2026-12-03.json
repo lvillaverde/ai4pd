@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T07:08:45-03:00",
+  "articles": [
+    {
+      "id": "2026-12-03-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "OpenAI opens dots to every Plus user and adds an activity view to watch, stop or redirect what your agent is doing",
+      "excerpt": "ChatGPT's proactive agents now reach Plus users worldwide, with approval steps, a Wallet and a redesigned mobile app.",
+      "summary": [
+        "OpenAI is widening access to dots, the proactive assistants that take on ongoing jobs, learn preferences and act for the user between conversations. Dots now come with Plus, Pro and Business plans worldwide, including the EEA, the UK and Switzerland. They are switched on by default for ChatGPT Enterprise, where teams can use them free until January 13, 2027, with billing starting the next day.",
+        "The launch leans on control surfaces. Tapping a dot's profile opens an activity view of what it is monitoring and working on across ChatGPT, Slack and text, where people can review results or delete tasks. Dots ask before important steps such as sending an email or starting a refund, every Wallet purchase needs approval, and a new Privacy Center manages access. A dedicated email address and meeting note-taking are listed as coming soon."
+      ],
+      "whyItMatters": "It is a mainstream reference for an always-on agent: a profile page that shows ongoing work, per-action approvals for anything irreversible, and one place to manage what the agent can touch.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "publishedAt": "2026-12-02T12:00:00Z",
+      "featured": true,
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+      "imageAlt": "Five colorful fuzzy dot characters on a pastel background",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "dots",
+        "proactive agents",
+        "approvals"
+      ]
+    },
+    {
+      "id": "2026-12-03-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Figma's agent security playbook: each collaborator gets a sandbox, and opening a shared file never triggers someone else's agent",
+      "excerpt": "Figma's security team explains how agents in shared files act only with the permissions and credits of the person driving them.",
+      "summary": [
+        "Three Figma security engineers, Griffin Choe, Nick Frost and Max Serrano, describe how they lock down agents in Figma Make and the Figma agent, which run generated code, call MCP tools and edit assets inside shared files. They plan for two threats: an agent that drifts from its user's intent through bugs or prompt injection, and a malicious collaborator who plants content to reach another editor's credentials or tools.",
+        "Every editor gets their own sandbox per file. Requests use the driving user's permissions, credit budget and OAuth connections, and changes are attributed to that user. Credentials arrive only with each prompt, so merely opening a collaborator's file cannot start inference or tool calls. Short-lived tokens are scoped to a single file, outbound traffic goes through an allowlisting proxy, and admins can turn internet access off. The team's lesson: prompt instructions alone did not stop risky behaviour, so limits must be enforced outside the agent."
+      ],
+      "whyItMatters": "In multiplayer products, tie every agent action to the person who asked for it, in attribution, permissions and cost, and make sure shared content alone can never set an agent in motion.",
+      "sourceName": "Figma Blog",
+      "sourceUrl": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+      "author": "Griffin Choe, Nick Frost, Max Serrano",
+      "publishedAt": "2026-12-02T22:45:00Z",
+      "imageUrl": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+      "imageAlt": "Illustration of three people in glass pods steering robotic arms that paint green, blue and red marks on a canvas",
+      "tags": [
+        "Figma",
+        "agent security",
+        "permissions",
+        "multiplayer",
+        "guardrails"
+      ]
+    },
+    {
+      "id": "2026-12-03-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Framer's agent now acts on comments: click 'Apply with agent' and a review note becomes an edit",
+      "excerpt": "Comments in Framer can be handed to its agent, and they also work from Automations, the Slack agent and MCP clients.",
+      "summary": [
+        "Framer has connected its comments to the Framer Agent. A reviewer leaves a note on the canvas, and anyone can press 'Apply with agent' to have the change made. The same comments are reachable from Framer's Automations, its Slack agent and external MCP clients, so feedback can flow into the agent from outside the editor.",
+        "The update also adds images in comments, branch filtering in the Comments panel and finer email notification controls, plus real-time sync and comments that follow a branch when it is merged. A separate release the same day added localization to the Framer MCP, so sites can be translated from external AI tools as well as the built-in agent."
+      ],
+      "whyItMatters": "Turning a review comment directly into an agent task is a compact pattern for closing the loop between feedback and change without a separate prompt box.",
+      "sourceName": "Framer",
+      "sourceUrl": "https://www.framer.com/updates/agent-friendly-comments",
+      "publishedAt": "2026-12-02T12:00:00Z",
+      "imageUrl": "https://framerusercontent.com/images/IduwDUyd0IZN8mWMa7IjPDcEOY.png?width=1600&height=900",
+      "imageAlt": "Sample Framer site hero reading 'Investing simplified.' beside dark blue bar shapes",
+      "tags": [
+        "Framer",
+        "comments",
+        "design agents",
+        "MCP"
+      ]
+    },
+    {
+      "id": "2026-12-03-ai-design-tools-02",
+      "topic": "ai-design-tools",
+      "headline": "Ask Framer's agent for a visual change and it answers with sliders and inputs inside the chat",
+      "excerpt": "Framer's agent now replies to design requests with interactive controls for spacing, colour, type and more.",
+      "summary": [
+        "Since November 30, the Framer Agent can respond to a request for a visual change with interactive controls placed right in the chat thread. Users can tune spacing, colours, fonts, shadows, transitions and other properties with inputs similar to Framer's Properties panel instead of writing another prompt.",
+        "People can also ask the agent to build custom controls that adjust several layers on a page at once, which helps keep repeated elements consistent. The release image shows a 'Card Gallery' control group with spacing, rounding and height sliders under the agent's summary of what it created."
+      ],
+      "whyItMatters": "Generated, task-specific controls let people fine-tune an agent's output directly rather than through repeated prompting, a pattern that suits any product where AI makes visual or numeric changes.",
+      "sourceName": "Framer",
+      "sourceUrl": "https://www.framer.com/updates/agents-design-controls",
+      "publishedAt": "2026-11-30T12:00:00Z",
+      "imageUrl": "https://framerusercontent.com/images/HdU9n56zhBEIUXFdTprwfuDYXAE.png?width=1600&height=900",
+      "imageAlt": "Agent chat reply with a Card Gallery panel holding spacing, rounding and height sliders",
+      "tags": [
+        "Framer",
+        "generative UI",
+        "design agents",
+        "controls"
+      ]
+    },
+    {
+      "id": "2026-12-03-ai-design-tools-03",
+      "topic": "ai-design-tools",
+      "headline": "Who looks after the files your design-system agent reads? An audit found most had one owner and three silent failures",
+      "excerpt": "A design-system lead mapped everything his page-building agent depends on and found who keeps it all in step.",
+      "summary": [
+        "Matt Bailey asked Claude Code to list everything his agent, which turns plain-language briefs into pages built from real design-system components, depends on. About a dozen items in five places came back: code and examples, design files and docs, each with a team behind them, plus machine-read files such as component descriptions, schemas, checkers, agent instructions, brand themes and coding-tool rules, which mostly had only him.",
+        "A second pass found three cases where files drifted apart. A rebuilt component left a stale schema that passed every check for about three weeks, two instruction files contradicted each other for over a month, and a new instruction file was nearly left out of a release. His rule: any two files that must stay in step get either an automated check on the real thing or a named owner, and he suggests teams make the same four-column list."
+      ],
+      "whyItMatters": "As design systems gain agent-facing files, teams need explicit checks and owners for keeping them in sync, or agents will confidently follow stale rules.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/who-looks-after-the-files-your-design-system-agent-reads-cab4b2e60943",
+      "author": "Matt Bailey",
+      "publishedAt": "2026-12-02T11:08:30Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*TVagkyvd6GDm_fcleRnu-w.png",
+      "imageAlt": "Small robot on a ladder adjusting one glowing orange clock among a wall of grey clocks",
+      "tags": [
+        "design systems",
+        "AI agents",
+        "governance",
+        "DesignOps"
+      ]
+    },
+    {
+      "id": "2026-12-03-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "Coding agents writing UX copy promised a Trash folder that didn't exist in 9 of 9 runs, a five-week study finds",
+      "excerpt": "A content designer tested how agents write microcopy and built a tool that makes them cite code for every promise.",
+      "summary": [
+        "Adedayo Agarau, a staff content designer at PayPal, spent five weeks testing how coding agents write in-app copy. He labelled 12,390 lines from 2,070 screens in 756 shipped apps, had Haiku, Sonnet and Fable write 24,211 lines across 46 experiments, and built 30 cases from ten open-source products. Given a ticket that wrongly said deleted polls go to Trash, the agent promised a restore path every time when it had no tools.",
+        "Other findings: asked for reassuring copy, the smallest model overpromised in 41.7% of drafts; models used 'No X yet' in 53-87% of empty states versus 11.9% in shipped apps; and trimming often cut the outcome, such as 'You can't undo this.' Reading the product's code halved missed facts, and a check that demands a file and line behind every promise stopped false briefs in the runs that read the code. He released the approach as content.md."
+      ],
+      "whyItMatters": "AI-written microcopy should be checked against what the product actually does, especially for deletion, refunds and anything irreversible.",
+      "sourceName": "Medium",
+      "sourceUrl": "https://medium.com/@adedayoagarau/what-coding-agents-get-wrong-when-they-write-your-ux-copy-527916217972",
+      "author": "Adedayo Agarau",
+      "publishedAt": "2026-11-30T19:45:16Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*xEdzGNbhfFWvDjwjkrU8lQ.png",
+      "imageAlt": "Code showing a poll is deleted for good next to a dialog wrongly promising restore from Trash within 30 days",
+      "tags": [
+        "UX writing",
+        "content design",
+        "coding agents",
+        "research"
+      ]
+    },
+    {
+      "id": "2026-12-03-ai-ux-process-02",
+      "topic": "ai-ux-process",
+      "headline": "PEX: an open-source agent clicks through your site or Android app like a user, then a second AI challenges its findings",
+      "excerpt": "A designer released a local testing agent that records evidence for each issue and lets a critic model reject false ones.",
+      "summary": [
+        "Parhum Khoshbakht has released PEX (Product Excellence), an Apache 2.0 tool that runs on a Mac and uses an existing Claude Code or Codex subscription. You write a mission in plain words, such as finding a book and starting to read, and an AI worker carries it out in a real browser or Android emulator, saving screenshots, load times, layout shift, accessibility violations and a video of the run.",
+        "A reviewer model writes findings across UX, accessibility, SEO, conversion and performance, and a separate critic can mark the top AI findings probable, unconfirmed or rejected, but never confirmed; only measured rules count as confirmed. Runs are read-only by default and refuse payments, deletions or messages. The author stresses it does not replace usability testing with people or a full accessibility audit."
+      ],
+      "whyItMatters": "It shows a practical way to use agents for pre-release walkthroughs while keeping AI findings honest with evidence and an adversarial second check.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/i-built-an-open-source-ai-testing-agent-that-uses-your-product-like-a-real-user-4f21d8d838d2",
+      "author": "Parhum Khoshbakht",
+      "publishedAt": "2026-12-02T22:12:07Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*Z81hQfVigYr9ADbUaI_Xkw.png",
+      "imageAlt": "PEX promo with the line 'Describe a task. PEX does it like a user.' beside a run report on desktop and phone",
+      "tags": [
+        "usability testing",
+        "QA",
+        "open source",
+        "AI agents"
+      ]
+    },
+    {
+      "id": "2026-12-03-ai-ux-process-03",
+      "topic": "ai-ux-process",
+      "headline": "From Figma Make to a merged pull request and back to the canvas: how a Manychat designer reworked their process with AI",
+      "excerpt": "A staff designer describes coded prototypes, a team prototype hub and doing design QA directly in production code.",
+      "summary": [
+        "Patryk Szaflarski, staff product designer at Manychat, moved from Figma Make prototypes to Claude Code, learning Git along the way. One prototype runs a live AI model in the product's chat so the team can explore odd answers and edge cases instead of drawing every conversation. As prototypes multiplied, he built a hosted hub where each has a card and a link, with separate playgrounds for designers, researchers and PMs.",
+        "The hub became the team's source of truth after several simplifications; extras like a feedback form and handoff pages were dropped. Four designers built a 17-feature prototype in one day. He then did design QA in a branch of the production repo and got his first pull request merged, yet he is back on the canvas for exploration, choosing the tool per task."
+      ],
+      "whyItMatters": "It offers a realistic, step-by-step path for designers to prototype AI conversations in code and take part in production QA without abandoning the canvas.",
+      "sourceName": "Manychat Tech Blog",
+      "sourceUrl": "https://medium.com/manychat-engineering/from-figma-make-to-my-first-merged-pr-and-back-to-the-canvas-my-design-process-with-ai-8b0e3c987414",
+      "author": "Patryk Szaflarski",
+      "publishedAt": "2026-12-01T09:20:35Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*UFzms2nbC0w2E3AD8fIjFw.png",
+      "imageAlt": "Group of people standing around a table, smiling and reviewing printed sheets",
+      "tags": [
+        "prototyping",
+        "Figma Make",
+        "Claude Code",
+        "design workflow"
+      ]
+    },
+    {
+      "id": "2026-12-03-ux-design-01",
+      "topic": "ux-design",
+      "headline": "One switch, two decisions: Google's AI-training reversal is a lesson in bundled consent",
+      "excerpt": "Google is splitting search history from AI training, and a designer turns the episode into a consent checklist.",
+      "summary": [
+        "On November 30, Google said a new control will let people keep Search Services History on while opting out of having future activity used to train generative AI models. Until now, the only way to keep search history out of training was to turn history off entirely. The article traces how the setting launched in June, inherited earlier Web and App Activity choices, and drew criticism from privacy advocates.",
+        "The author points to the fine print: 'off' applies only to future activity, excludes feedback and safety cases, still allows traditional models such as ranking and spell check, and does not cover Gemini Apps or YouTube. The takeaway is a checklist: one control per purpose, never inherit consent for a new use, make opting out free, explain both sides equally and put retention and exceptions next to the toggle."
+      ],
+      "whyItMatters": "Any product that wants to reuse user data for AI needs separate, honestly labelled controls instead of folding training into a setting people turned on for another reason.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/google-made-you-turn-off-search-history-to-keep-it-out-of-ai-training-2fe67bd2e327",
+      "author": "Amajuoyi Udochukwu Deborah",
+      "publishedAt": "2026-12-03T06:59:11Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*94sXOHfpZdkpy-FND4bauA.jpeg",
+      "imageAlt": "Close-up of three metal slider faders on a dark mixing console",
+      "tags": [
+        "consent",
+        "privacy",
+        "settings design",
+        "dark patterns"
+      ]
+    },
+    {
+      "id": "2026-12-03-ux-design-02",
+      "topic": "ux-design",
+      "headline": "Jakob Nielsen's 50 tough lessons for UX: no average user, flattering AI and the limits of mockups",
+      "excerpt": "A long essay lists 50 uncomfortable truths about users, research, influence and AI that teams tend to ignore.",
+      "summary": [
+        "Jakob Nielsen has published a 50-point list of hard truths that UX teams agree with in principle but often ignore in practice. The lessons are grouped into six themes: users won't meet you halfway, design costs more and decides less than designers think, research sees less than assumed, confidence is not evidence, good work doesn't speak for itself inside a company, and AI changes the user, the product and the job.",
+        "Examples include that there is no average user, that people take the first acceptable option, that every feature taxes every user, that attractive designs get unearned usability credit and that feedback comes mostly from users who stayed. On AI, he notes people prefer flattering assistants even when they are less accurate, struggle with blank prompt boxes, and that a single polished mockup hides how often probabilistic output fails."
+      ],
+      "whyItMatters": "It is a useful checklist for challenging design assumptions, and its AI lessons argue for measuring correct outcomes and offering prompt suggestions rather than an empty box.",
+      "sourceName": "UX Tigers",
+      "sourceUrl": "https://www.uxtigers.com/post/tough-lessons-ux",
+      "author": "Jakob Nielsen",
+      "publishedAt": "2026-12-02T12:00:14Z",
+      "imageUrl": "https://static.wixstatic.com/media/d496b6_3f5fbb65c28a4144aff5903c0f15add1~mv2.jpg/v1/fill/w_1280,h_720,al_c/d496b6_3f5fbb65c28a4144aff5903c0f15add1~mv2.jpg",
+      "imageAlt": "Wireframe card on the left and storm clouds under the words 'UX, meet reality' on the right",
+      "tags": [
+        "UX practice",
+        "usability",
+        "research",
+        "Jakob Nielsen"
+      ]
+    },
+    {
+      "id": "2026-12-03-competitors-01",
+      "topic": "competitors",
+      "headline": "Smartsheet adopts Claude auto-connect: admins switch it on once and approved teams get Smartsheet in Claude without signing in",
+      "excerpt": "Smartsheet's Claude connector can now be rolled out by admins to chosen roles, with no per-user consent screens.",
+      "summary": [
+        "Smartsheet announced support for Claude auto-connect, now generally available for organizations on Claude Team and Enterprise plans. An admin authorizes the Smartsheet connector once, and approved teammates with matching email addresses get it at first login, instead of each person signing in and re-authenticating when connections lapse. Admins can pilot with one team via custom roles, limit what Claude can request and enforce Okta or managed authentication.",
+        "Inside Claude, people can ask about blockers, owners and recent changes using live data and Smartsheet's Execution Graph, flag overloaded teams, update plans, build trackers and run Smartsheet AI agents for data-quality checks or weekly summaries, all within existing permissions and audit logs. Smartsheet says AI actions through its platform have grown more than 700% since its MCP server launched in March 2026."
+      ],
+      "whyItMatters": "Work-management data is increasingly used from inside general AI assistants, so admin-level rollout, permission limits and auditability become part of the product experience.",
+      "sourceName": "Smartsheet",
+      "sourceUrl": "https://www.smartsheet.com/content-center/news/smartsheet-supports-claude-auto-connect-giving-teams-instant-access-smartsheet",
+      "publishedAt": "2026-12-01T12:00:00Z",
+      "imageUrl": "https://www.smartsheet.com/sites/default/files/2026-11/Claude-autoconnect-screenshot-1.jpg",
+      "imageAlt": "Claude's connectors menu with Smartsheet, Slack, Google Drive and Zoom toggled on",
+      "tags": [
+        "Smartsheet",
+        "Claude",
+        "connectors",
+        "enterprise admin"
+      ]
+    },
+    {
+      "id": "2026-12-03-competitors-02",
+      "topic": "competitors",
+      "headline": "Salesforce and OpenAI bring sales workflows into ChatGPT, dots into Slack channels and voice chats to Slackbot",
+      "excerpt": "An expanded partnership adds a Salesforce plugin in ChatGPT, a Tableau plugin and Slack Voice powered by OpenAI models.",
+      "summary": [
+        "OpenAI and Salesforce expanded their partnership on December 2. A beta Salesforce plugin in ChatGPT adds Sales, Marketing and Revenue Cloud workflows, from pipeline risk reviews and meeting prep to drafting quotes routed through Salesforce approvals. Teams can assign OpenAI's dots work in ChatGPT or in Slack, including shared channels, and a Tableau plugin lets people explore data and publish visualizations back to Tableau.",
+        "Slack Voice, powered by OpenAI's GPT-Live models, lets users talk with Slackbot, and voice also powers Fin and Qualified agents. ChatGPT admins decide whether plugins can write, Salesforce applies the account's permissions and required approvals, and users approve proposed record updates on screen. Salesforce will also roll out ChatGPT Enterprise and Codex to its own staff."
+      ],
+      "whyItMatters": "Collaboration tools are becoming places where third-party agents take assignments, so channel-level delegation and on-screen approval of record changes are emerging as shared patterns.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "publishedAt": "2026-12-02T12:00:00Z",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
+      "imageAlt": "OpenAI and Salesforce logos in white on a blue and pink textured background",
+      "tags": [
+        "Slack",
+        "Salesforce",
+        "OpenAI",
+        "voice",
+        "agents"
+      ]
+    },
+    {
+      "id": "2026-12-03-ai-news-01",
+      "topic": "ai-news",
+      "headline": "Google launches Gemini 4 Live: first audio in 0.39 seconds, and it keeps talking while tools run in the background",
+      "excerpt": "Google's new real-time voice models cut latency, add optional thinking and can speak up when a camera feed changes.",
+      "summary": [
+        "Google released Gemini 4 Live and Gemini 4 Live Translate. Gemini 4 Live reaches first audio in 0.39 seconds, more than three times faster than Gemini 3.8 Live, and adds an optional high thinking level that lifts its Tau Voice v2 score to 79.6% from 65.1%. When a request needs several tool calls, it acknowledges the user and keeps the conversation going while the work runs in parallel. Live Translate roughly halves the delay before translation starts across more than 70 languages.",
+        "A preview proactive video mode watches a camera or screen and speaks when the scene changes; Aira is piloting it for blind and low-vision users. The models are rolling out in the Gemini app, Search Live, Antigravity voice mode, AI Studio and the Live API, with Translate in Google Translate and Meet, at the same prices as the previous versions. Both offer over 2,000 preset voices, and every stream carries a SynthID watermark."
+      ],
+      "whyItMatters": "Fast voice agents that acknowledge a request and keep talking while tools work change how designers handle waiting, progress and interruptions in spoken interfaces.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/google-launches-gemini-4-live-and-gemini-4-live-translate/",
+      "author": "Erin",
+      "publishedAt": "2026-12-03T00:55:58Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Google-AI-Studio-12-03-2026_01_58_AM.jpg",
+      "imageAlt": "Google AI Studio model picker with Gemini 4 Live and Gemini 4 Live Translate marked as new",
+      "tags": [
+        "Google",
+        "Gemini",
+        "voice AI",
+        "real-time"
+      ]
+    }
+  ]
+}
