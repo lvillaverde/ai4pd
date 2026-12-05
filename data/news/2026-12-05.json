@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T07:20:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-05-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Claude's web app tests a new look: pinned items, custom sections, a short Recents list and a Library",
+      "excerpt": "Anthropic is offering an opt-in beta of a reorganised Claude sidebar, with a one-click way back to the old layout.",
+      "summary": [
+        "Anthropic has started showing some Claude web users a 'Welcome to the new look' prompt that lets them try a redesigned interface or keep the old one. Most of the change is in the sidebar: pinned items stay at the top, Recents now shows only the last day or the last three chats, and older chats and artifacts move into a new Library. Users can also group conversations into custom sections, with suggestions such as Work, Saved for later, Ideas and Personal.",
+        "The sidebar order changes too: chat and code mode icons and a New button sit at the top, Projects moves down next to Library, and plugins and connectors now live under Explore. Scheduled tasks get their own pin. TestingCatalog notes the layout choice is saved per account and can be reverted from the account menu, that the beta follows a refreshed mobile app, and that Anthropic has not published an official announcement or a timeline for a wider rollout."
+      ],
+      "whyItMatters": "As AI apps pile up chats, artifacts, projects and scheduled agent runs, this is a useful reference for taming history with short recents, user-defined sections and a separate library.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/",
+      "author": "Alexey Shabanov",
+      "publishedAt": "2026-12-04T13:54:24Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/New-session-Claude-12-04-2026_02_34_PM.jpg",
+      "imageAlt": "Claude web app with a 'Welcome to the new look' beta dialog offering 'Try it out' or 'Revert to old experience' beside a preview of the new sidebar",
+      "tags": ["Anthropic", "Claude", "navigation", "sidebar", "beta"]
+    },
+    {
+      "id": "2026-12-05-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "Emergent's Ads Agent, built with Google, plans and runs ad campaigns but can't spend a cent without the owner's approval",
+      "excerpt": "The agent reads a live site, drafts a Google Ads plan with creative, and waits for a budget and sign-off before launching.",
+      "summary": [
+        "Emergent, a vibe-coding platform, launched an Ads Agent developed with Google for sites and web apps built on its service. The agent reads the live site, proposes a goal, targeting and a plan, generates copy, images and video for Search, YouTube, Gmail, Maps and Discover, creates the Google Ads account and tracks conversions such as bookings and sign-ups. Owners can ask for changes in chat, set a daily budget and must approve the campaign before anything is sent to Google.",
+        "Once ads run, the agent monitors results, pauses weak ads and suggests plain-language changes that can be applied with one tap; owners can stop campaigns at any time and later move the account to their own Google login. At launch it is limited to first-time advertisers in India, North America, the UK and Europe with a site on a custom domain, and eligible users who spend $500 get $500 in Google Ads credit. Unite.AI flags the article as AI-written and editor-reviewed."
+      ],
+      "whyItMatters": "A clear model for agents that touch money: draft in chat, require an explicit budget and approval gate, then offer one-tap recommendations and an always-available stop.",
+      "sourceName": "Unite.AI",
+      "sourceUrl": "https://www.unite.ai/emergent-launches-ai-agent-to-automate-google-ads-campaigns/",
+      "author": "Tara Wynn",
+      "publishedAt": "2026-12-03T06:45:04-05:00",
+      "imageUrl": "https://www.unite.ai/wp-content/uploads/2026/12/emergent-launches-ai-agent-to-automate-google-ads-campaigns.jpg",
+      "imageAlt": "Emergent landing page for its Google Ads AI agent, surrounded by sample ads for Google Search, Gmail, YouTube and Discover",
+      "tags": ["Emergent", "Google Ads", "approvals", "agents"]
+    },
+    {
+      "id": "2026-12-05-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Give AI suggestions an edit button and a way back: a design-system pattern for applying changes safely",
+      "excerpt": "A suggestion component that names where a change will land, lets people edit it first and offers recovery that fits the scope.",
+      "summary": [
+        "Writing in Design Systems Collective, Daniil Shakhovskiy starts from an inconsistency: in one part of a product an AI 'Apply' button overwrites live text, while elsewhere the same label only adds words to a draft. He argues the design system should define what applying a suggestion means, and proposes a three-part pattern: the suggestion with its destination and real action labels such as 'Apply to draft' or 'Queue for review', a review step with an editable draft and before-and-after comparison, and a result that confirms what happened.",
+        "Recovery should match the blast radius. Undo suits a single title change, but a shared live article may need version history or explicit restore, and irreversible actions should show consequences before confirmation. Bulk changes such as tags for 20 articles should show scope and unselected items clearly. The author suggests lighter inline editing for private scratch work, testing with keyboard and screen readers, and seeding the documentation with a deliberately wrong suggestion. He notes ChatGPT helped draft the piece."
+      ],
+      "whyItMatters": "Label every agent action by its destination and scope, and scale the review and recovery path (undo, restore or version history) to how many people and items the change affects.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/give-ai-suggestions-an-edit-button-and-a-way-back-eb9d6ae99a52",
+      "author": "Daniil Shakhovskiy",
+      "publishedAt": "2026-11-30T16:03:58Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*vWdKQs1LGMzI0P8EPwfWGw.jpeg",
+      "imageAlt": "AI-generated illustration of an office worker at a cluttered desk sliding a sheet of paper forward, with a small toy robot nearby",
+      "tags": ["design systems", "undo", "human-in-the-loop", "suggestions", "accessibility"]
+    },
+    {
+      "id": "2026-12-05-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Figma Design now opens as a live, multiplayer canvas inside ChatGPT, with the Figma agent built in",
+      "excerpt": "An updated Figma plugin lets teams edit the same file together inside a chat and point ChatGPT at selected elements.",
+      "summary": [
+        "Figma's updated plugin for ChatGPT, released on December 3, opens an editable Figma Design canvas right inside a chat. After installing it, users paste a file link and ask ChatGPT to open Figma Design; teammates can then see each other's edits live, make precise changes to text, shapes and layouts, and select any element to give ChatGPT specific context. ChatGPT can also write to the canvas, working with frames, components, variants, variables and auto layout, and the full Figma agent is available.",
+        "Some things still require Figma in the browser or desktop app, including the code editor for code layers and file access settings, and sharing a link does not change existing permissions. Most actions count against OpenAI usage, but prompts to the Figma agent, background removal and plugin or shader generation still consume Figma AI credits. Figma recommends pinning the plugin and working in ChatGPT's side-by-side view; it has not said which plans include the integration."
+      ],
+      "whyItMatters": "It shows design tools turning into embeddable canvases inside general-purpose assistants, where element selection becomes the main way to give an agent context.",
+      "sourceName": "Figma Help Center",
+      "sourceUrl": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "featured": true,
+      "imageUrl": "https://help.figma.com/hc/article_attachments/45493151971351",
+      "imageAlt": "ChatGPT desktop app with a chat on the left and a live Figma canvas on the right showing 24 generated icon components selected",
+      "tags": ["Figma", "ChatGPT", "multiplayer", "plugins", "agents"]
+    },
+    {
+      "id": "2026-12-05-ai-design-tools-02",
+      "topic": "ai-design-tools",
+      "headline": "Making a design system agent-ready: semantic variables, every state, code-matched names and component descriptions",
+      "excerpt": "A design-system lead lists the Figma library practices that stop agents guessing when they read your components.",
+      "summary": [
+        "Tarun Ottur, who has built and governed design systems for more than three years, argues that agents are now a primary user of the Figma library and only know what it tells them. His checklist starts with variables: hide raw primitives from publishing, never skip the semantic layer agents use to understand meaning, and add component tokens only for complex or multi-brand systems, with names agreed with developers so only the separator differs between design and code.",
+        "For components he recommends including every state that exists in code (otherwise the agent invents one), matching component and property names and values to code, using auto layout with spacing tokens and proper resizing, giving layers and pages semantic names because Figma MCP reads them, writing descriptions that cover when and when not to use a component, and linking components with Code Connect. He closes by noting that structure only carries decisions a team has already made."
+      ],
+      "whyItMatters": "A concrete audit list for teams whose libraries will feed AI agents, where missing states or vague names turn directly into wrong output.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/making-your-design-system-agent-ready-c35765d745ef",
+      "author": "Tarun Ottur",
+      "publishedAt": "2026-12-03T11:07:36Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*lvBEcGoSyUXDYIW8J165YA.png",
+      "imageAlt": "Diagram of black labels linked by arrows: Primitives to Primitives to Component, with a dashed line looping back",
+      "tags": ["design systems", "Figma MCP", "design tokens", "Code Connect"]
+    },
+    {
+      "id": "2026-12-05-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "A copywriting agent that rejects its own first draft: an 11-habit 'human filter' and quality gates for A/B test copy",
+      "excerpt": "A CRO practitioner built an agent that strips machine-sounding habits from test copy before anyone reads it.",
+      "summary": [
+        "Shirley Patrick writes a lot of A/B test copy with AI and found that generic drafts make tests come back flat, because both variants say the same nothing. She turned her copywriting rules into an agent whose first job is a filter for eleven machine-made habits, led by empty enthusiasm words, openers that can be deleted, copy aimed at everyone, identical bullet rhythms and the em dash. It also demands one line per section a competitor would disagree with.",
+        "Drafts then pass quality gates: swap in a competitor's name, a seven-second hero read, replacing adjectives with numbers or names, and a smell test asking whether the line implies a testable variant. She admits she has not run a clean test of filtered against raw copy, that the agent can over-correct into quirky, and that it invents specifics, so every claim is checked against what the product really does. A manual version is offered for teams without an agent."
+      ],
+      "whyItMatters": "Encoding a team's content rules as an automatic review step is a practical way to keep AI-drafted UX and marketing copy specific enough to test and learn from.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/copy-that-sounds-like-ai-loses-before-the-test-even-starts-a82d3fe1f04c",
+      "author": "Shirley Patrick",
+      "publishedAt": "2026-12-04T10:09:34Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*32LBy9w-EkFyv5OfFNeZ3g.png",
+      "imageAlt": "Side-by-side landing pages for a fictional brand: an AI draft marked 'Fails' with five annotated habits and a filtered version marked 'Ready'",
+      "tags": ["UX writing", "A/B testing", "AI agents", "content design"]
+    },
+    {
+      "id": "2026-12-05-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Google Play shows phone users only phone reviews by default, and that quietly skews desk research",
+      "excerpt": "A researcher compares the web and phone review pages and finds the mobile view pre-filters by device behind one line of text.",
+      "summary": [
+        "Meghana Gautam noticed that the web version of Google Play lets readers pick Phone, Desktop or Tablet reviews with chips, while the phone app has no chips and instead says in a single line that ratings come from people on the same device type. The phone view also adds an AI summary and topic chips such as Customer Support and User Interface. Citing Google's developer blog, she explains the device-specific default is intentional, because aggregate ratings can hide different experiences.",
+        "For researchers the risk is reading 'reliability on phones' as what everyone thinks, missing tablet or foldable complaints, and accepting compressed AI summaries of feedback that has little to do with devices. She recommends reading the web view too, checking review counts, treating the AI summary as a hypothesis, searching deliberately for form-factor words and using the Play Console device breakdown when available. She is careful to label her diagrams as illustrative and her reasoning as her own reading."
+      ],
+      "whyItMatters": "A reminder that review platforms and AI summaries pre-filter what researchers see, so every source of user feedback needs its default slice made explicit.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/a-tiny-google-play-ui-difference-that-changes-how-ux-researchers-read-user-feedback-e6570959b665",
+      "author": "Meghana Gautam",
+      "publishedAt": "2026-12-04T10:09:49Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*OEdlljQIcsTTM4gVf14T8Q.png",
+      "imageAlt": "Google Play web page with the Ratings and reviews section's Phone, Desktop and Tablet chips circled in red above a 4.0 rating",
+      "tags": ["user research", "desk research", "app reviews", "Google Play"]
+    },
+    {
+      "id": "2026-12-05-competitors-01",
+      "topic": "competitors",
+      "headline": "ClickUp 4.11 launches Artifacts: Brain builds live apps, dashboards and decks from a prompt, kept in sync with workspace data",
+      "excerpt": "Artifacts turn a prompt, file or brief into a working app or deck that reads and writes live ClickUp data.",
+      "summary": [
+        "ClickUp's Release Notes 4.11 centre on Artifacts, custom apps that its Brain AI builds from a prompt, a file or a brief in the workspace: working apps, dashboards, landing pages or decks that can be presented full screen. Live Artifacts pull current data from ClickUp and connected apps in real time and work in both directions, so updating a task in a custom tracker and approving the change updates ClickUp, with connected apps updated via MCP.",
+        "Artifacts can be edited by describing changes to Brain, optionally after selecting a single element, or by hand by double-clicking text. Teammates can comment on any element or highlighted words, every change is saved as a version that can be restored, and an Artifact can be added as a view in a List, Folder or Space, published to the web with an optional Remix copy, or saved as a reusable template."
+      ],
+      "whyItMatters": "Work-management tools are moving from fixed views to AI-generated mini-apps over live project data, which raises new design questions about approval, versioning and where generated views live.",
+      "sourceName": "ClickUp Changelog",
+      "sourceUrl": "https://clickup.canny.io/changelog/release-notes-411",
+      "publishedAt": "2026-12-04T15:35:21Z",
+      "imageUrl": "https://canny-assets.io/images/14d991555a8b01394f2ac217da98acf6.png",
+      "imageAlt": "ClickUp 4.11 banner reading 'Artifacts: build custom apps, prototypes, dashboards, and more' beside a generated pitch page with a prompt bar",
+      "tags": ["ClickUp", "Artifacts", "generative UI", "dashboards", "MCP"]
+    },
+    {
+      "id": "2026-12-05-ai-news-01",
+      "topic": "ai-news",
+      "headline": "OpenAI is running nearly 20% behind its internal revenue forecast as GPT-6.2's muted launch stalls growth",
+      "excerpt": "Annualised revenue sat at about $50 billion at the end of November, roughly flat for two months, the WSJ reports.",
+      "summary": [
+        "Citing the Wall Street Journal, The Decoder reports that OpenAI's annualised revenue was about $50 billion at the end of November, nearly 20 percent below the company's internal quarterly forecast and roughly unchanged from two months earlier. Sources attribute the stall mainly to a lukewarm reception for GPT-6.2, after GPT-6 had been well received in September.",
+        "The shortfall comes as OpenAI weighs a possible IPO, has committed around $750 billion to compute through the end of the decade and recently scaled back a funding round. Anthropic, meanwhile, has pulled ahead in coding and productivity tools and raised $81.3 billion in its IPO. OpenAI says its ChatGPT ads business has reached $3 billion in annualised revenue, and it is preparing specialised models and expanding its Dots agent in the EU."
+      ],
+      "whyItMatters": "Vendor momentum is shifting quickly, so teams building on a single model provider should design and contract for the ability to switch.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "author": "Maximilian Schreiner",
+      "publishedAt": "2026-12-04T11:23:35Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png",
+      "imageAlt": "OpenAI logo in dark grey overlapping a larger green version on a light background",
+      "tags": ["OpenAI", "revenue", "IPO", "GPT-6.2"]
+    },
+    {
+      "id": "2026-12-05-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Unpublished OpenAI and Anthropic research reportedly triggered the US push to move to post-quantum encryption",
+      "excerpt": "The FT says confidential findings show AI could threaten some current encryption sooner than expected, though RSA-2048 holds.",
+      "summary": [
+        "According to the Financial Times, as summarised by The Decoder, confidential research from OpenAI and Anthropic prompted the recent warnings from US agencies and tech companies urging a move to post-quantum cryptography. The findings suggest AI could undermine existing encryption standards sooner than expected. People familiar with the matter said RSA-2048, widely used for websites, banking and email, has not been affected so far, while the UK NCSC's CTO said other algorithms in use are.",
+        "Anthropic's recently published studies on theoretical quantum attacks were not the trigger, the sources said. The New York Times reported that the NSA had asked both labs to pause cryptography research and keep future work to small teams coordinated with the agency. Details remain secret to avoid helping attackers; agencies see no immediate danger, but companies are pressing for clarity, and Cloudflare has already pulled its quantum-safe rollout forward to 2027."
+      ],
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+      "author": "Maximilian Schreiner",
+      "publishedAt": "2026-12-04T11:27:36Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/Anthropic-Kryptographie.png",
+      "imageAlt": "Illustration of a red and blue keyhole overlapping a head outline with a starburst inside, on a cream background",
+      "tags": ["security", "cryptography", "OpenAI", "Anthropic"]
+    }
+  ]
+}
