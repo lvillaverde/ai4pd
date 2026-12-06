@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T07:10:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-06-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Google Flow tests a stronger agent that swaps the sidebar for full-screen chat and makes longer videos",
+      "excerpt": "A hint in Google's AI video tool promises a more powerful Flow agent, a centered prompt bar and long video creation.",
+      "summary": [
+        "Google Labs is testing an upgraded agent inside Flow, its AI filmmaking tool, according to TestingCatalog. An in-app hint describes 'a more powerful Flow agent, full-screen chat, and long video creation.' When the new mode is switched on, the layout drops the agent sidebar in favor of a centered prompt bar, and the conversation with the agent takes over the whole screen. The original Flow Agent, launched in May, already planned tasks, generated variations in parallel, batch-edited assets and sorted them into collections.",
+        "No length is given for the longer videos; today's Omni Flash 1.2 model makes clips of 3 to 15 seconds for subscribers. The report links the test to rumored models, including a possible Gemini Omni Pro with 4K output and a new Nano Banana image model built on Gemini 4, but Google has confirmed none of them and has not set a release date for the new agent."
+      ],
+      "whyItMatters": "It shows a creative tool promoting its agent from a side panel to the main canvas, a layout choice every product adding an agent has to make once the agent does most of the work.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/google-tests-new-flow-agent-with-long-video-creation-support/",
+      "author": "Alexey Shabanov",
+      "publishedAt": "2026-12-05T15:17:10Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Google-Flow-----Sept-24-00-52-12-05-2026_12_26_AM.jpg",
+      "imageAlt": "Dark Google Flow workspace with a sci-fi character image and an agent panel, where a red arrow points to a 'Try the new Flow Agent' prompt",
+      "tags": ["Google", "Flow", "video generation", "agent UI", "full-screen chat"]
+    },
+    {
+      "id": "2026-12-06-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Designing the harness: a consent grid that decides when an AI agent acts, previews or stops",
+      "excerpt": "Plot every agent action by how far damage could spread and whether it can be undone, then give each quadrant its own interface.",
+      "summary": [
+        "In Bootcamp, Sachendra Yadav argues that the real design question for agents is not an autonomy slider but what the agent may do before anyone agrees, and how fast people learn when it gets that wrong. Borrowing the engineering idea of the harness, the software that checks each action a model requests before running it, he calls the design side 'consent design': for every action the harness answers go ahead, ask a human first, or stop.",
+        "His consent grid sorts actions by reach and reversibility. Contained, reversible actions such as drafting an email simply run and are logged in a history pane. Wide but reversible ones get a preview plus a real undo, as with Replit's checkpoints. Contained, irreversible ones get a light one-tap confirm, and wide, irreversible ones such as purchases or permanent deletions always stop for a human, whatever the setting. He adds that reversibility expires: an email can only be undone until it is opened."
+      ],
+      "whyItMatters": "Instead of one global autonomy setting, classify each agent action by reach and reversibility, keep three quadrants nearly silent, and reserve hard stops for the wide, irreversible corner so confirmations keep their weight.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/designing-the-harness-when-should-your-ai-agent-ask-first-9c2c7cf95680",
+      "author": "Sachendra Yadav",
+      "publishedAt": "2026-12-05T20:17:49Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*SBftzrAqq4Hx5B4e9GB1TQ.png",
+      "imageAlt": "Dark blue diagram of a starting point passing through a gear-like checkpoint, then branching to an approved interface card or a red stop sign",
+      "tags": ["consent", "human-in-the-loop", "autonomy", "undo", "guardrails"]
+    },
+    {
+      "id": "2026-12-06-agentic-design-02",
+      "topic": "agentic-design",
+      "headline": "An Allow button is not consent: what an AI agent's permission screen should spell out",
+      "excerpt": "A PayPal engineer proposes consent screens that name the agent, its limits and its expiry, with plain-language logs and one-tap revoke.",
+      "summary": [
+        "Padam Sandhu, a software engineer working on AI, design systems and payments at PayPal, writes in Bootcamp that a single Allow button bundles many permissions an agent might use, such as reading past orders, placing new ones or charging a stored card, so people cannot tell what they agreed to. His test: could the user confidently describe everything they have allowed the agent to do? Standards like OAuth Rich Authorization Requests and Google's Agent Payments Protocol can carry the detail, but only the screen makes it understood.",
+        "He suggests five practices: identify the agent, its provider and the account involved; tie the request to the user's own goal; state limits such as amount, payee, frequency and expiry; offer a page listing every active grant with revoke or pause; and keep a readable activity log that separates attempted actions from completed ones. In his grocery example, 'Pantry' may spend up to $50 a week at one store for 30 days, and anything else needs fresh approval."
+      ],
+      "whyItMatters": "Write agent permission requests as who, what, how much, how often and for how long, and pair them with a standing-permissions page and a plain-language log so people can monitor and revoke what they granted.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948",
+      "author": "Padam Sandhu",
+      "publishedAt": "2026-12-05T10:25:18Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*XNtSE-4PgV0ZqRuBoY64eA.png",
+      "imageAlt": "Illustration of a phone with a green shield and checklist, surrounded by icons of a shopping basket, a calendar, a bank card and a list",
+      "tags": ["consent", "permissions", "agent payments", "activity log", "trust"]
+    },
+    {
+      "id": "2026-12-06-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Penpot 2.20 lets AI agents work from the dashboard and across several files at once",
+      "excerpt": "The open-source design tool's MCP server no longer needs an open file, connects through OAuth and can span a whole design system.",
+      "summary": [
+        "Penpot's 2.20 release is built largely around AI agents. Its MCP server now connects from the dashboard, so an agent can find, create, duplicate and organize projects and files without a design file being open, always within the user's own permissions. Agents can also work across several connected files at once, such as a design system library and the product files that use it, and MCP clients now sign in through an OAuth approval screen in Penpot instead of tokens pasted into config files.",
+        "Agents also get a channel to send feedback to the Penpot team, and a new API method reads a file's design tokens for use in CI pipelines. Beyond AI, WebGL rendering becomes the default for new accounts, saves on large files are faster and retry automatically, and a file switches to read-only when it cannot be saved. Penpot's roadmap still lists headless agents that work without a browser tab as coming soon."
+      ],
+      "whyItMatters": "Agents that act at the workspace level, not just inside one open document, need the same permission model as their human user and an approval-based sign-in, which is a useful reference for any tool opening itself to outside agents.",
+      "sourceName": "Penpot Community",
+      "sourceUrl": "https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301",
+      "author": "claragv",
+      "publishedAt": "2026-12-03T14:57:12Z",
+      "featured": true,
+      "imageUrl": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg",
+      "imageAlt": "Purple release banner reading 'Release penpot 2.20' with a 'New' tag and a cursor arrow",
+      "tags": ["Penpot", "MCP", "open source", "design tokens", "agents"]
+    },
+    {
+      "id": "2026-12-06-ai-design-tools-02",
+      "topic": "ai-design-tools",
+      "headline": "A designer moves the source of truth to code: building a personal design system that AI builds from",
+      "excerpt": "Taesik Choi swapped Figma-to-HTML handoffs for token spreadsheets, Markdown style rules and a headless component library.",
+      "summary": [
+        "Product designer Taesik Choi describes in Design Systems Collective why handing Figma exports as HTML or PDF to a coding AI stopped working for his side projects. Applying an initial UI could use nearly half his monthly token allowance, details such as semi-transparent colors were lost or flattened, and every project ended up with its own improvised CSS and token structure that he had to decode before making changes.",
+        "His fix was a code-based design system the AI references directly: Base UI as a headless component library, tokens moved from Figma variables into a spreadsheet exported as CSV, a 'Style master' Markdown file describing component styles in CSS syntax, and a 'Rule master' telling a generator how to turn both into CSS. He defines structure and reviews preview pages; the AI checks the specs for gaps, runs the generator and builds React components. He still inspects state combinations by hand, since correctly applied CSS is not always the intended style."
+      ],
+      "whyItMatters": "Giving AI a structured, machine-readable design system (tokens, style rules and conversion rules) rather than screenshots or exports cuts cost and drift, and makes the designer's job defining rules and reviewing results.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/building-my-own-design-system-with-ai-as-a-designer-f710627daf2b",
+      "author": "Taesik Choi",
+      "publishedAt": "2026-12-05T11:08:09Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*IH3qvEpp1wdeEnMvwsfphA.png",
+      "imageAlt": "Preview page for a FilterChip component showing property dropdowns and single- and multiple-selection chip groups",
+      "tags": ["design systems", "design tokens", "design-to-code", "headless components"]
+    },
+    {
+      "id": "2026-12-06-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "A year of AI in design, checked: tool sprawl, design systems as guardrails, and insight no one acts on",
+      "excerpt": "Ryan Marfone revisits his predictions: AI moved into the core loop, but measurement, governance and junior paths lag behind.",
+      "summary": [
+        "Ryan Marfone looks back in Bootcamp on a year of writing about design in the age of AI. What came faster than he expected: AI moved from the edges to the middle of the workflow, with designers now using about seven AI tools on average against roughly three a year earlier, generated UI became usable because better tools build from a team's own components and tokens, and agents reached production in most enterprises, putting the rules behind the screen in designers' hands.",
+        "Some changes arrived in a different form. Design systems became governance that keeps AI output on brand and accessible, design engineering became a common job requirement, and research turned continuous, though teams now drown in daily summaries without clear ways to decide. Still missing: business measures of design impact, rules for approving AI work, and a path for juniors as entry-level hiring falls. His advice is to consolidate tools, treat the design system as infrastructure and measure outcomes."
+      ],
+      "whyItMatters": "The bottleneck has moved from gathering insight to deciding what to do with it, so teams adding AI to research and design should invest in prioritization and approval rules, not more tools.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/one-year-later-what-actually-changed-in-design-since-i-started-this-series-af11c84294b7",
+      "author": "Ryan Marfone",
+      "publishedAt": "2026-12-05T23:10:56Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*qxFPb-kjXS8hBWfFFnaC1g.png",
+      "imageAlt": "Dark title card for the 'Design in the Age of AI' series with four rising colored bars",
+      "tags": ["design leadership", "AI adoption", "design systems", "research ops"]
+    },
+    {
+      "id": "2026-12-06-ai-news-01",
+      "topic": "ai-news",
+      "headline": "OpenAI says one of its models disproved the smooth 4D Poincaré conjecture; part of the proof checks out in Lean",
+      "excerpt": "Six manuscripts claim to settle the last open case of the generalized conjecture, but independent review is still pending.",
+      "summary": [
+        "OpenAI says one of its AI models has disproved the smooth four-dimensional Poincaré conjecture, described as the last open case of the generalized form of the century-old topology problem whose original version Grigori Perelman solved in the early 2000s. The company laid out the work in six manuscripts dated December 4 and published on GitHub, along with a preprint on alphaXiv. The article does not name the model involved.",
+        "Speaking to Nature, mathematician Paul Wedrich said one of the team's two arguments appears to have been verified in the Lean proof assistant, and Stanford's Ciprian Manolescu said the work builds partly on his research but adds new ideas. Full independent review has not finished, so the result remains a claim. Nature also reports that Anthropic researcher Levent Alpöge has similar, as yet unpublished results."
+      ],
+      "whyItMatters": "Pairing a model's output with machine-checkable verification, as with the Lean check here, is a pattern worth copying wherever AI results need to be trusted before people act on them.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-06T09:57:43Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof-1200x670.png",
+      "imageAlt": "Collage of a glowing, crumpled purple-and-blue sphere over a neon grid and torn pages of old mathematical manuscripts",
+      "tags": ["OpenAI", "mathematics", "Lean", "AI research", "verification"]
+    },
+    {
+      "id": "2026-12-06-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Anthropic's next Claude models resurface in stealth tests as Opus Next and Sonnet Next",
+      "excerpt": "Testers report newer, more token-efficient checkpoints, while an Anthropic chart puts an internal model ahead of Fable 5.2.",
+      "summary": [
+        "Testers on X are again seeing unannounced Claude models they call Opus Next and Sonnet Next, often labelled 5.6, TestingCatalog reports. After stealth testing paused on December 2, new checkpoints returned the same day. The latest Opus Next reportedly uses an effort value of 25 at its highest setting, against 40 for Opus 5.5, making it the most token-efficient checkpoint so far, and testers say Sonnet Next is a big step up in 3D and vision tasks and more efficient than both Sonnet 5.5 and Opus 5.5.",
+        "Separately, chief science officer Jared Kaplan published Anthropic's pretraining loss curve for three internal models. On the company's capability index, the November model scores 186.3 against 179.4 for Fable 5.2. If Anthropic keeps Fable 5.2's seven-week gap between internal and public release, a launch could come around late December or January. The tester outputs are cherry-picked, and linking the internal models to Opus Next or Sonnet Next is speculation."
+      ],
+      "whyItMatters": "Cheaper reasoning at the same or higher quality changes what agent features cost to run, so roadmaps built on today's per-task pricing may get more room soon.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints/",
+      "author": "Alexey Shabanov",
+      "publishedAt": "2026-12-05T14:30:25Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/HYt8flGa8AAaHvI.jpeg",
+      "imageAlt": "Two line charts of pretraining loss over time for Anthropic and OpenAI models, with unreleased internal models plotted below the released ones",
+      "tags": ["Anthropic", "Claude", "model release", "leaks"]
+    }
+  ]
+}
