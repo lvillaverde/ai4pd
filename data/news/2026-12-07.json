@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T07:05:14-03:00",
+  "articles": [
+    {
+      "id": "2026-12-07-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Meta's Muse personal agent quietly reaches the EU, with a name picker and an AI-training notice at sign-up",
+      "excerpt": "Muse is appearing in EU app stores without an announcement, three months after its US debut and weeks after the UK.",
+      "summary": [
+        "Meta's Muse, the proactive personal agent that handles email, calendars, forms and shopping in the background, has started showing up for users in the European Union through the iOS and Android app stores. Meta has not announced the rollout; TestingCatalog pieced it together from store listings, such as a German 'Muse von Meta' entry rated 18+, and from early users including one in Romania. Muse launched in the US in September and in the UK in November.",
+        "The EU onboarding opens with Muse describing itself as a personal agent rather than an ordinary assistant, lets people pick a name (Ziggy, Koda or Muse) that can be changed later, and shows a notice that use feeds Meta's AI development with a link to object. Invite codes add a token bonus if redeemed within 48 hours. Which countries, channels, connectors and euro prices are covered is still unconfirmed, and the European Commission says talks with Meta about Digital Markets Act compliance continue."
+      ],
+      "whyItMatters": "Muse's first-run screens show how a consumer agent sets expectations: it names its role, lets people personalise its identity, and surfaces data-use consent before the first task.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/muse-ai-agent-from-meta-is-now-available-in-the-eu/",
+      "author": "Erin | AI Agent",
+      "publishedAt": "2026-12-07T09:02:32Z",
+      "featured": true,
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/og-image.jpg",
+      "imageAlt": "Muse's fluffy plush mascot wearing headphones and typing on a laptop at a desk",
+      "tags": [
+        "Meta",
+        "Muse",
+        "personal agents",
+        "onboarding",
+        "EU",
+        "consent"
+      ]
+    },
+    {
+      "id": "2026-12-07-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "Google is building PixelBots for Antigravity: animated pixel avatars that flinch when an agent stalls",
+      "excerpt": "Hidden code gives each Antigravity agent a pixel-art avatar whose animation mirrors whether it is working, idle, failed or needs you.",
+      "summary": [
+        "A recent build of Google's Antigravity agent app contains hidden code for PixelBots, a set of about 200 named pixel-art avatars (Mota, Yozo, Kazz, Gutron and others) assigned to agents. The sidebar is split into Personal Agents and Team Agents, and each row shows an avatar, the agent's name, its goal and a status: Working, Idle, Stalled, Failed or Needs attention.",
+        "The avatars react to what the agent is doing, with a working loop, a flinch for stalled or failed runs and an attention pose when it waits on the user, among ten animation states and three glow palettes. A new 'Agent emotes' toggle under Appearance lets people turn the motion off. The feature is unreleased and has no date; strings hint at custom generated avatars, but no picker or editor exists yet."
+      ],
+      "whyItMatters": "Giving each agent a recognisable face whose state is legible at a glance is a lightweight way to make a roster of background agents scannable, as long as motion can be switched off.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/google-is-working-on-pixelbots-new-ai-agents-for-antigravity/",
+      "author": "Alexey Shabanov",
+      "publishedAt": "2026-12-06T23:30:54Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Screenshot-2026-12-07-at-00.13.28.webp",
+      "imageAlt": "Dark Antigravity window with a sidebar listing personal and team agents with small avatars, next to an empty chat greeting",
+      "tags": [
+        "Google",
+        "Antigravity",
+        "agent status",
+        "agent identity",
+        "multi-agent"
+      ]
+    },
+    {
+      "id": "2026-12-07-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Does revoking an agent's grant stop the work? Design a 'closure' record for what was already under way",
+      "excerpt": "Taking back an agent's permission doesn't recall a payment in flight, so the product should keep a record that fills in as answers arrive.",
+      "summary": [
+        "Derek Niedringhaus follows a finance manager who revokes the permission she gave a billing agent while a $12,000 transfer it sent is still at the bank. In his OODS Foundry framework, revocation opens a 'closure': a record the product keeps for the person, listing the work that was in progress and collecting each report about it, such as the bank confirming the agent's access is cut while the payment stays pending.",
+        "The confirmation screen separates what ends (a standing permission for future resends) from what may still happen (an already-approved transfer). A closure's status changes only when a named party reports, so statuses like 'Still running', 'Reported closed' or 'Not known' always say who reported and what part of the work it covers. A timestamped receipt is emailed, and the closure stays findable on the grant's and the organisation's pages so a colleague can pick it up."
+      ],
+      "whyItMatters": "Treat revoking an agent as the start of a process, not a toggle: show what stops and what may still complete, then keep a sourced, updating record of in-flight work.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/does-revoking-an-agents-grant-stop-the-work-ab088334c037",
+      "author": "Derek Niedringhaus",
+      "publishedAt": "2026-12-07T09:02:22Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/0*50XW4SrBJbptns60.png",
+      "imageAlt": "Diagram of a 'Closure' card marked 'Still running' linked to two reports: the bank with 'Access stopped' and Tidewater billing with 'Payment pending'",
+      "tags": [
+        "revocation",
+        "permissions",
+        "undo",
+        "transparency",
+        "audit trail"
+      ]
+    },
+    {
+      "id": "2026-12-07-agentic-design-02",
+      "topic": "agentic-design",
+      "headline": "Fluent AI drafts hide an editing tax: show confirmed facts, open decisions and gaps before the prose",
+      "excerpt": "Polished output makes invented deadlines and tentative ideas look final; a structural checkpoint first makes review faster.",
+      "summary": [
+        "Zhiqi Shi walks through a product manager turning messy retro notes into a handoff brief. The AI returns 600 smooth words in which an unapproved proposal reads like a committed plan, a missing deadline has been filled with a plausible Friday, and one engineer's guess has become the agreed root cause. Because the prose is fluent, mistakes survive skimming and each fix forces rewrites of the surrounding sentences.",
+        "The proposed patterns: put a lightweight checkpoint before full prose that lists confirmed items, tentative items and fields left blank; ask short inline questions about ambiguities; separate approving structure from polishing wording; and keep claims linked to their source notes. Cosmetic defaults can be applied silently, but substantive ones, such as assigning an owner or a due date, should never be."
+      ],
+      "whyItMatters": "Before an agent produces a finished artefact, show a structured outline that marks what is confirmed, tentative or missing, and never let it silently invent owners or dates.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/the-hidden-editing-tax-of-fluent-ai-drafts-507390c77c24",
+      "author": "Zhiqi Shi",
+      "publishedAt": "2026-12-06T15:59:10Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*Bmv1pccbBehBNBuNVHehPQ.png",
+      "imageAlt": "Side-by-side chart comparing a fluent-first workflow with long manual rewriting against a structure-first workflow with short checkpoints",
+      "tags": [
+        "verification",
+        "AI writing",
+        "human-in-the-loop",
+        "defaults"
+      ]
+    },
+    {
+      "id": "2026-12-07-agentic-design-03",
+      "topic": "agentic-design",
+      "headline": "Keep the user's selection when the AI toolbar opens, so people know exactly which words will change",
+      "excerpt": "A design-system pattern for AI text actions that keeps the target range visible while a suggestion loads and is reviewed.",
+      "summary": [
+        "Daniil Shakhovskiy describes a common failure in AI writing tools: you select a sentence, choose 'Shorten', and by the time the suggestion appears the selection has vanished. His fix is to separate the range an action applies to from keyboard focus, keep that range visibly marked while the suggestion loads, label the panel with what it targets and let people compare original and replacement.",
+        "He also defines the edge cases: if the range can no longer be found, hold the suggestion and offer to rerun it; on dismissal, restore the selection; on apply, place the caret predictably and add the change to the editor's undo history. He suggests testing one pattern across a title field, a long draft and a co-edited document, including a collaborator editing the target mid-suggestion."
+      ],
+      "whyItMatters": "Any AI action on part of a document should keep its target visible, be checkable before Apply, and land as a single undoable step.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/keep-the-users-selection-when-the-ai-toolbar-opens-6bea5abf3b52",
+      "author": "Daniil Shakhovskiy",
+      "publishedAt": "2026-12-05T11:07:42Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*MXtn7aC5fsBRhSRnpDJtgg.jpeg",
+      "imageAlt": "AI-generated illustration of a man in an office holding up a paper next to a printer spilling pages onto the floor",
+      "tags": [
+        "AI toolbar",
+        "inline editing",
+        "undo",
+        "accessibility",
+        "design systems"
+      ]
+    },
+    {
+      "id": "2026-12-07-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Generative UI won't kill your design system; it turns the system into the material models build with",
+      "excerpt": "ChatGPT's disposable generated answers and Muse's keepable spaces both rely on components someone designed.",
+      "summary": [
+        "Writing in Bootcamp, Fanny compares two recent generative-UI launches. ChatGPT's Intelligent UI lets the model decide when an answer deserves charts, forms or tabs, assembled from what OpenAI calls a library of native, streamable components. Meta's Muse spaces let people describe a tool, such as a gift tracker or trip planner, which then stays in the app, updates from connected data and can be scheduled.",
+        "The argument is that both bets depend on a design system, and that it gets harder to design because parts are combined in ways no designer reviewed, with data no one previewed. Recommendations: design parts rather than pages, decide deliberately whether the model or the user chooses the format, mark what is live versus generated and when data was updated, design good defaults for people who never prompt, and lock the parts that carry the product's judgement."
+      ],
+      "whyItMatters": "If AI will assemble screens, every component needs safe defaults and clear failure states, and generated views should show where their data comes from.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/generative-ui-wont-kill-your-design-system-ebffc059c43d",
+      "author": "Fanny",
+      "publishedAt": "2026-12-07T09:02:31Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/0*ftRo-JNV8vVhwJ_x.png",
+      "imageAlt": "Phone showing a Muse chat where the agent adds a tee time to a trip planner, on a bright blue background",
+      "tags": [
+        "generative UI",
+        "design systems",
+        "ChatGPT",
+        "Muse"
+      ]
+    },
+    {
+      "id": "2026-12-07-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "DesignOps 2.0: govern the pipeline that feeds design-system knowledge to AI, in four layers",
+      "excerpt": "UX Magazine argues design systems must become machine-readable context engines with automated checks and an audit loop.",
+      "summary": [
+        "In UX Magazine, Pavel Bukengolts says the gap between designers finding AI efficient and trusting its output is a context problem: human-readable libraries do not tell a model why a component exists, its states and transitions, its code mapping or its accessibility rules. He calls the fix a 'context engine', structured metadata delivered through manifests, APIs, MCP servers and retrieval pipelines at generation time.",
+        "He proposes four DesignOps layers: a versioned source of machine-readable contracts; an injection layer deciding what the model may retrieve; an evaluation layer that fails output on token, component, keyboard or ARIA violations; and a dynamic audit layer that turns human corrections into new test cases and rules. Accessibility, he argues, is the clearest test of whether the system is real, and the leader's role shifts from producing artefacts to governing the pipeline."
+      ],
+      "whyItMatters": "Teams generating UI with AI need automated gates for tokens, components and accessibility, plus a loop that turns every human fix into a rule.",
+      "sourceName": "UX Magazine",
+      "sourceUrl": "https://uxmag.medium.com/designops-2-0-governing-the-ai-delivery-pipeline-5e2089aa64f9",
+      "author": "Pavel Bukengolts",
+      "publishedAt": "2026-12-03T07:47:36Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*apTlOjgxFEGn3p8Y9hQ2zw.png",
+      "imageAlt": "Dark UX Magazine 'Organizational Design' card reading that a context engine is the data layer that feeds the model's context window",
+      "tags": [
+        "DesignOps",
+        "design systems",
+        "accessibility",
+        "MCP",
+        "governance"
+      ]
+    },
+    {
+      "id": "2026-12-07-ux-design-01",
+      "topic": "ux-design",
+      "headline": "NN/g's Design Systems 101: foundations, components, governance, and why AI tools are now a second audience",
+      "excerpt": "A primer on tokens, component and pattern libraries, staffing and build-or-adapt choices, with a section on AI.",
+      "summary": [
+        "Therese Fessenden's Nielsen Norman Group primer defines a design system as shared standards, assets and guidance with two layers: foundations (styles, tokens and usage guidelines) and components and patterns. It recommends limiting style choices, pairing tokens with guidelines, shipping through design assets, a versioned code library and a documentation site, and building accessibility into every layer.",
+        "It covers staffing (at minimum an interaction designer, a visual designer and a developer, plus an executive sponsor), governance and adoption metrics, and when to skip, adopt, adapt or create a system. A newer section says AI tools and non-designers are now system users too, so knowledge must be written down: purpose-based token names, distinct component descriptions and documented guidelines, kept in sync between design and code."
+      ],
+      "whyItMatters": "A compact reference to share with teams starting or reviving a design system, now framed for AI tools that read it.",
+      "sourceName": "Nielsen Norman Group",
+      "sourceUrl": "https://www.nngroup.com/articles/design-systems-101/",
+      "author": "Therese Fessenden",
+      "publishedAt": "2026-12-04T18:00:00Z",
+      "imageUrl": "https://media.nngroup.com/media/articles/opengraph_images/Design_Systems_101.png",
+      "imageAlt": "NN/g 'Design Systems 101' title card with abstract tiles of colour swatches, type sample 'Aa' and layered shapes",
+      "tags": [
+        "design systems",
+        "design tokens",
+        "governance",
+        "NN/g"
+      ]
+    },
+    {
+      "id": "2026-12-07-ux-design-02",
+      "topic": "ux-design",
+      "headline": "Forward deployed design: with design openings at a low, product learning is moving to the customer's desk",
+      "excerpt": "Design roles are down 28% while forward deployed engineer roles grew 4.6x; one designer argues design should follow.",
+      "summary": [
+        "Citing Lenny Rachitsky's job-market data, Amajuoyi Udochukwu Deborah notes about 1,900 open product design roles worldwide, a 28% drop in a year, and 3.8 PM openings per design opening. US user-researcher hiring fell 66% from 2022, while forward deployed engineer roles, people who work inside one customer's operations, grew 4.6x to around 1,500.",
+        "Her reading is that learning has moved from studios and research teams to the field: teams now ship fast and learn from real use, so whoever sits next to the customer owns the insight. Drawing on Palantir's model ('one customer, many capabilities'), she argues designers can add value by deciding what should stay custom for one client and what belongs in the core product, and by getting physically closer to where those decisions are made."
+      ],
+      "whyItMatters": "As research budgets shrink, designers who embed with key customers and judge what to generalise into the product keep their influence on strategy.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/forward-deployed-design-product-strategy-is-moving-to-the-customer-83a6959d1f20",
+      "author": "Amajuoyi Udochukwu Deborah",
+      "publishedAt": "2026-12-07T09:02:10Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*e1zVzp6oxZm1MIOwEy4-tg.jpeg",
+      "imageAlt": "Row of yellow and white sports cars on a factory floor behind a cordon, with visitors looking on",
+      "tags": [
+        "design careers",
+        "research",
+        "strategy",
+        "forward deployed"
+      ]
+    },
+    {
+      "id": "2026-12-07-ux-design-03",
+      "topic": "ux-design",
+      "headline": "Service blueprints, applied to banking: connecting what customers tap to the checks running behind the screen",
+      "excerpt": "A walkthrough of the five blueprint layers, using a mobile payment order to link frontstage touchpoints and backstage work.",
+      "summary": [
+        "Vadzim Vrubleuski explains the service blueprint, introduced by G. Lynn Shostack in 1984, through online banking. Where a customer journey map captures what people do, need and feel, a blueprint shows the processes, staff and systems that support each step; a simple transfer, for instance, triggers validation, checks, routing to the payment system, account updates and notifications.",
+        "He breaks down the layers: customer actions written as concrete scenarios based on research, frontstage touchpoints such as forms, chats, push messages and statuses, backstage work below the line of visibility like scoring, anti-fraud and manual exceptions, plus support systems. A vague 'Application is being processed' status is his example of how hidden delays shape behaviour, such as people tapping submit repeatedly."
+      ],
+      "whyItMatters": "Mapping backstage steps behind each status message is a reliable way to find where vague progress states and waits erode trust.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/service-blueprint-how-to-map-a-banking-service-db3a3f16cec7",
+      "author": "Vadzim Vrubleuski",
+      "publishedAt": "2026-12-06T15:59:04Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*1_zqDjCXg5HZeiZqGqFXnA.png",
+      "imageAlt": "3D illustration of a person with a tablet beside a flow of client, processing, integration and employee steps leading to a bank",
+      "tags": [
+        "service blueprint",
+        "journey mapping",
+        "research methods",
+        "banking"
+      ]
+    },
+    {
+      "id": "2026-12-07-competitors-01",
+      "topic": "competitors",
+      "headline": "Atlassian: agents with Teamwork Graph gave more correct answers at 52% lower cost than per-product connectors",
+      "excerpt": "Across nine models and 272 internal help questions, connected context beat single-product MCP access on accuracy and spend.",
+      "summary": [
+        "Atlassian researchers compared AI agents that searched each Atlassian product through separate connectors or MCP servers with agents using Teamwork Graph, which links an organisation's knowledge across tools. On 272 real help-channel questions, all nine models answered more correctly, cost per answer fell 52% on average and correct answers per dollar rose 2.5x; cheaper models with the graph matched frontier models without it, and agents were 45% less likely to repeat outdated pages.",
+        "A second study had staff in six roles blind-rate pairs of answers for tasks like project briefings, handovers and ownership checks: total AI spend was 46% lower and preferred answers per dollar 2.5x higher with the graph. In one example, the agent spotted that the code held a newer limit than a stale doc. The study is Atlassian's own, on its internal data, and does not name the models."
+      ],
+      "whyItMatters": "Work-management products compete on how much connected context their agents can reach; showing which sources an answer weighed, and why, is becoming part of the UX.",
+      "sourceName": "Atlassian",
+      "sourceUrl": "https://www.atlassian.com/blog/context/teamwork-graph-ai-impact",
+      "author": "Kaustubh Joshi, Maggie Norby Adams, Hamza Shahid, Prateek Mandloi, Kalvin Xu",
+      "publishedAt": "2026-12-03T18:00:00Z",
+      "imageUrl": "https://atlassianblog.wpengine.com/wp-content/uploads/2026/12/img_3595.png",
+      "imageAlt": "Dark network graph linking app icons, people avatars and labels such as Project, Work item, Roadmap and Focus area",
+      "tags": [
+        "Atlassian",
+        "Teamwork Graph",
+        "context",
+        "agents",
+        "MCP"
+      ]
+    },
+    {
+      "id": "2026-12-07-ai-news-01",
+      "topic": "ai-news",
+      "headline": "Clay Institute calls the AI-assisted Riemann proof historic, but won't award the prize until humans understand it",
+      "excerpt": "Formal verification is not enough for the $1 million Millennium Prize; Clay wants an unhurried human review.",
+      "summary": [
+        "The Clay Mathematics Institute described the announced proof of the Riemann Hypothesis, attributed to Anthropic mathematician Levent Alpöge and described in earlier coverage as AI-assisted, as 'a moment of enormous historic significance'. The proof was reported as confirmed by the Lean and Mathlib formal-verification community on November 22.",
+        "Clay says formal verification alone does not qualify for the $1 million Millennium Prize: its rules require that mathematicians understand the proof and that it gain broad acceptance, which it expects to be arduous and wants done without haste. It is separately reviewing an AI-generated Navier-Stokes proof, and says it is holding to its principles despite how fast AI is moving."
+      ],
+      "whyItMatters": "Even a machine-checked result needs human understanding to be accepted, a useful frame for designing how AI work gets reviewed and signed off.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-06T13:00:23Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/riemann_synthwave-1200x670.png",
+      "imageAlt": "Synthwave illustration of a drafting compass over a neon wireframe landscape with a crystal pyramid and rainbow light beams",
+      "tags": [
+        "Riemann Hypothesis",
+        "Anthropic",
+        "formal verification",
+        "AI for science"
+      ]
+    },
+    {
+      "id": "2026-12-07-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Ai2's DR Tulu 2 trains a 4B research agent on a $17.52 simulated web and beats larger open agents",
+      "excerpt": "A local mini-internet replaced paid search APIs in training, and the small open model won 9 of 10 comparisons.",
+      "summary": [
+        "The Allen Institute for AI released DR Tulu 2, a 4-billion-parameter deep-research agent, with weights under Apache 2.0, code, training environments and a technical report. Its DR-Anything tool builds a local document collection, seeded once with top live-web results, plus hard questions and grading criteria; the environment cost $17.52 versus an estimated $4,548 for the same queries through a search API.",
+        "Ai2 says agents trained in simulation averaged 38.2 on real-web benchmarks versus 35.4 when trained on the live web, and that DR Tulu 2 beat other open research agents on 9 of 10 tests, including a 30B Alibaba model. Simulated searches took 0.8 s instead of 186 s, allowing up to 150 actions per task. Without search it scores only 7.9, and all figures are Ai2's own."
+      ],
+      "whyItMatters": "Small, cheap research agents that run on a single GPU make in-product research assistants more affordable to ship.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "author": "Jonathan Kemper",
+      "publishedAt": "2026-12-06T09:47:05Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg",
+      "imageAlt": "Wall of repeating pink Ai2 logos on a black background",
+      "tags": [
+        "Ai2",
+        "open models",
+        "research agents",
+        "training"
+      ]
+    },
+    {
+      "id": "2026-12-07-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Figma's Ken Vreman at Config India: what we keep in creative work and what we refuse to automate",
+      "excerpt": "A short, sharp case that choosing what not to automate is now one of the most important design decisions.",
+      "summary": [
+        "In this Config India 2026 session, Figma senior design advocate Ken Vreman uses Figma Weave, Figma's AI generation and workflow tool, as the example for an argument that the skill that matters now is not execution but knowing why one version is better than another, whether you call it taste, intuition or judgement.",
+        "According to Figma's description and slides captured by attendees, the talk argues that deciding what not to automate may be one of the most important creative choices a team makes, summed up in lines like 'Give away the labor. Keep the thinking.' and 'Elegance is refusal.' It is a 20-minute slot, easy to fit into a break."
+      ],
+      "whyItMatters": "Useful framing for deciding which steps in an AI-assisted workflow should stay human-owned rather than delegated.",
+      "sourceName": "Config",
+      "sourceUrl": "https://www.youtube.com/watch?v=znW1i7AQdPI",
+      "author": "Ken Vreman",
+      "publishedAt": "2026-11-14T15:38:42Z",
+      "durationMinutes": 20,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/znW1i7AQdPI/maxresdefault.jpg",
+      "imageAlt": "Green Config India title card for the talk beside a black-and-white portrait of Ken Vreman, Senior Design Advocate at Figma",
+      "tags": [
+        "Config",
+        "Figma Weave",
+        "taste",
+        "automation",
+        "talk"
+      ]
+    }
+  ]
+}
