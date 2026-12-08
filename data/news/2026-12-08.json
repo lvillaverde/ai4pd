@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:20:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-08-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Claude's model picker gains 'Auto', which chooses the model and effort level for Enterprise chats",
+      "excerpt": "Anthropic is privately testing a router that reads a chat's first message and sends it to Opus, Sonnet or Haiku.",
+      "summary": [
+        "Anthropic is running a private beta of an Auto option for selected Claude Enterprise organisations, TestingCatalog reports. Auto sits at the top of the model menu, reads the first message of a new chat and routes it to Opus 5.5, Sonnet 5.5 or Haiku 5.5, also picking an effort level. Multi-step or high-stakes work such as coding, data analysis or visual design goes to Opus, everyday writing and documents to Sonnet, and short extraction or summary tasks to Haiku.",
+        "A chat normally stays on the routed model to preserve the prompt cache, and members can switch manually at any time, even mid-chat; a tooltip tells them their admin turned Auto on and that they can still choose. Admins enable it org-wide or per role, and get an Auto analytics page. There is no router fee. It works only in the main Claude app, not Claude Code, and Anthropic notes the routing guide may change and the feature may not roll out more widely."
+      ],
+      "whyItMatters": "Turning model choice into a smart default only works if the product shows what was picked and keeps a one-click manual override, as this tooltip pattern does.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/",
+      "author": "Alexey Shabanov",
+      "publishedAt": "2026-12-07T12:21:37Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/222.jpg",
+      "imageAlt": "Claude chat composer with the model menu open, Auto checked above Opus 5.5, Sonnet 5.5 and Haiku 5.5, and a blue admin tooltip",
+      "tags": ["Anthropic", "Claude", "model routing", "enterprise"]
+    },
+    {
+      "id": "2026-12-08-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "Instinct's agent now orders DoorDash deliveries by text message, no app required",
+      "excerpt": "Users link a DoorDash account once, then text the agent what they need from restaurants, grocers or shops.",
+      "summary": [
+        "Instinct, an invite-only AI agent startup valued in the billions, announced a partnership with DoorDash on December 7. After connecting their DoorDash account once, users simply text the agent what they want delivered from restaurants, grocery stores or retail shops. The agent can pull details from other apps, such as a party's date and address from an invitation, and can build a cart from a screenshot of a grocery list or a recipe.",
+        "TechCrunch notes that demand for agent-placed orders is still tiny: Uber has said only about 500 customers ordered through an agent out of hundreds of millions of trips, and DoorDash said in October that third-party agents had placed only several hundred orders. The deal also lands weeks after DoorDash disclosed a breach affecting more than 273 million customers, which it said involved attackers using AI tools."
+      ],
+      "whyItMatters": "When an agent replaces the app UI entirely, the design work moves to account-linking consent, cart review and order confirmation in a text thread.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "author": "Lucas Ropek",
+      "publishedAt": "2026-12-07T23:21:34Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg",
+      "imageAlt": "A hand holding a phone with the DoorDash logo in front of a large red DoorDash logo",
+      "tags": ["Instinct", "DoorDash", "commerce agents", "messaging"]
+    },
+    {
+      "id": "2026-12-08-ai-agents-ux-03",
+      "topic": "ai-agents-ux",
+      "headline": "Meta's Muse agent arrives in CarPlay with two tiles: talk, or start a new chat",
+      "excerpt": "Muse's CarPlay app offers voice conversations that sync with the phone, but needs a tap because there is no wake word.",
+      "summary": [
+        "Meta's Muse personal agent now has a CarPlay app, announced by chief AI officer Alexandr Wang on December 7. The interface is just two tiles: Call Muse starts a voice conversation and New Chat opens a fresh thread. Conversations sync with the iPhone app, so a thread started on the phone can continue in the car and vice versa.",
+        "Because CarPlay does not allow third-party wake words, drivers must tap Muse on screen before each conversation. It answers questions hands-free but cannot control the car or phone, leaving music, climate and navigation to Siri. Meta has not said which agent tasks work from the car or whether a paid plan is needed. Apple opened CarPlay to voice chatbots in iOS 26.4, and Muse recently expanded to the EU and Apple Watch."
+      ],
+      "whyItMatters": "On constrained surfaces, an agent can shrink to two clear entry points plus thread continuity across devices, which is a useful model for compact agent panels.",
+      "sourceName": "iGeeksBlog",
+      "sourceUrl": "https://igeeksblog.com/meta-muse-carplay",
+      "author": "Ravi Teja KNTS",
+      "publishedAt": "2026-12-08T09:29:02Z",
+      "imageUrl": "https://www.igeeksblog.com/wp-content/uploads/2026/12/meta-muse-carplay-featured.jpg",
+      "imageAlt": "Car dashboard screen showing the CarPlay home grid, with a plush beige Muse mascot leaning on the screen's edge",
+      "tags": ["Meta", "Muse", "CarPlay", "voice"]
+    },
+    {
+      "id": "2026-12-08-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Design the approval screen before the AI acts: show what changes, who is affected, and what voids the preview",
+      "excerpt": "An essay proposes agent approval as a reusable design-system component with effect-named buttons and checkable scope.",
+      "summary": [
+        "Daniil Shakhovskiy starts with an assistant that offers to reschedule a delivery: the screen says 'Apply changes' and shows the new date, but hides that it will also notify the recipient. He argues approval should be a reusable design-system component that always shows what changes, who is affected and whether it can be undone, with old and new values side by side and a button named for the effect, such as 'Reschedule and notify recipient'.",
+        "Scope must be verifiable ('update 12 records and email 8 recipients'), with a way to inspect which records will trigger email. If data changes while the screen is open, the preview is stale and must be re-approved; teams should document which fields invalidate approval, starting with record, destination, amount and external recipients. He adds focus guidance from the W3C modal pattern and a review method where testers predict the effect before clicking."
+      ],
+      "whyItMatters": "Build one approval component for every agent action: effect-named button, before/after values, explicit scope counts, and re-approval when the underlying data changes.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/design-the-approval-screen-before-ai-takes-action-8c411268de8b",
+      "author": "Daniil Shakhovskiy",
+      "publishedAt": "2026-12-07T12:16:01Z",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*fDKhky7eJLRMH3An45H50g.jpeg",
+      "imageAlt": "Illustration of a man in a purple cardigan holding an unplugged cord and folders beside a copier spilling paper onto the floor",
+      "tags": ["human-in-the-loop", "approvals", "design systems", "trust"]
+    },
+    {
+      "id": "2026-12-08-agentic-design-02",
+      "topic": "agentic-design",
+      "headline": "Which pull requests should AI never approve? Three 'lanes of trust' for agent autonomy",
+      "excerpt": "Using Claude Ship as a case, a designer sorts agent approvals by the cost of a mistake, not the model's skill.",
+      "summary": [
+        "Ryan Marfone uses Anthropic's Claude Ship, which pairs code review with an approvals agent that reads a team-written policy file, to argue that every team already has an unwritten approval policy. Once an agent can approve work, those rules must be written down, which he calls a design problem rather than a tooling one. He proposes three lanes: AI-only for low-risk, reversible, easy-to-check changes; AI plus one human for most product work; and two humans always for money, security, privacy and anything customers cannot undo.",
+        "The lanes reflect how costly a mistake is and how quickly it would be noticed, not how capable the model is. His rollout: write the policy in plain language, run it in observe-only mode for weeks, review disagreements, then enable only the lowest lane and log every reversal. He also highlights the steward agent leaving a comment after each push explaining what changed and how to undo it."
+      ],
+      "whyItMatters": "Set agent autonomy per risk lane in a readable policy, start in observe-only mode, and widen autonomy only when logged evidence supports it.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/which-pull-requests-should-ai-never-approve-9a1e0ffb70de",
+      "author": "Ryan Marfone",
+      "publishedAt": "2026-12-07T20:03:05Z",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*MrTbRrE9RGvOsYMSkryBKQ.png",
+      "imageAlt": "Beige title card with a document, a question-mark sticky note, a pencil and a rubber stamp beside a stack stamped APPROVED",
+      "tags": ["autonomy levels", "approvals", "policy", "trust"]
+    },
+    {
+      "id": "2026-12-08-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "A startup moved its design work from Figma into Claude, with a rulebook that re-themes every customer brand",
+      "excerpt": "Jobful spent five months shifting design to HTML in Claude Design, keeping Figma as a read-only copy.",
+      "summary": [
+        "Jobful, a white-label recruitment platform, says design was falling behind AI-accelerated specs and engineering, so over about five months it moved design out of Figma. Scripting changes into a huge Figma file through MCP proved slow and error-prone, so in August the team reversed the flow: each Figma page became a Claude Design project built from real HTML, with Figma updated last as a read-only copy. The library now holds 172 components, built through 22 prompts.",
+        "A one-day session settled a numbered rulebook; 40 of its 51 tokens differed from or were missing in the old system. Customers supply one brand colour and the system generates shades and chart ramps checked for 4.5:1 contrast, while error, success and link colours never follow the brand. An AI comparison with 18 public systems found three of the team's own choices failed WCAG 2.2 AA. The author says the bottleneck moved from making designs to deciding them."
+      ],
+      "whyItMatters": "Moving design into code-based AI tools only scales once the rules are written down and the AI is required to show evidence, not just conclusions.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/how-we-moved-our-design-work-from-figma-to-claude-a547af73eb01",
+      "author": "Daniel Amariei",
+      "publishedAt": "2026-12-07T11:07:26Z",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*eu2KhYov7XDHbn7GTa4LMQ.png",
+      "imageAlt": "Dark navy title card with four stat cards: 5 months, 13 live deployments, 172 components, 22 prompts",
+      "tags": ["Claude Design", "Figma", "design systems", "white-label"]
+    },
+    {
+      "id": "2026-12-08-ai-design-tools-02",
+      "topic": "ai-design-tools",
+      "headline": "A component is what you agree on: JSON contracts generate Figma, React and Angular, and agents build and review",
+      "excerpt": "One designer rebuilt a design system around machine-readable contracts that six Markdown-defined agents work from.",
+      "summary": [
+        "Patrick Federi describes a design system where every component is two files: a JSON contract with the facts (Figma key, API, anatomy, states and which token each part uses per state) and a Markdown file with the reasoning, from when not to use it to keyboard behaviour and dated decisions. The button alone runs to 59 token rows and 877 lines of JSON. Scripts generate the Figma component set, React and Angular code, Storybook stories and Confluence pages from these contracts.",
+        "A differ compares contract, code and Figma and fails the build on any new deviation. Six agents are defined in Markdown: one builds, five only review tokens, prose, accessibility, patterns and Figma, and they may ask but never change values. Rules ship inside the npm package so coding agents can read them. Federi's previous system died after 21 months of drift; app teams have since filed 42 component requests with draft contracts."
+      ],
+      "whyItMatters": "Making a machine-readable spec the source of truth lets agents build and check against it while people keep ownership of named, dated decisions.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/a-component-is-what-you-agree-on-6b574d900d85",
+      "author": "Patrick Federi",
+      "publishedAt": "2026-12-07T20:04:10Z",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*w1cmWHZ-B3359cNz-Ip7SA.png",
+      "imageAlt": "A button.contract.json snippet linked by dashed lines to a Figma Save button, a React code card and a docs card",
+      "tags": ["design systems", "design-to-code", "agents", "tokens"]
+    },
+    {
+      "id": "2026-12-08-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "SAP's design chief: designers should write AI eval criteria, audit test sets and rank failures by severity",
+      "excerpt": "Arin Bhowmick argues an AI system can pass every technical eval and still fail the people using it.",
+      "summary": [
+        "Arin Bhowmick, writing personally, says designers usually join after AI evaluation criteria are already set, yet a system can pass every technical check and still let users down, such as a review assistant that sounds confident on thin evidence. He points to Figma's process for Make, where designers and PMs scored about 1,000 real project prompts on two four-point scales: does it work, and does it look good and feel desirable.",
+        "He names three places designers add value: writing criteria like 'when information is missing, say what is missing instead of guessing'; auditing test sets to avoid a 'golden path illusion' of clean prompts; and ranking failures with Nielsen's 1994 0–4 severity scale, since pass rates treat every failure as equal. PMs decide which failures the business can accept; designers explain what each one did to the user."
+      ],
+      "whyItMatters": "Adding messy real-world test inputs and a usability severity rating to AI eval rubrics catches failures that pass rates hide.",
+      "sourceName": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+      "author": "Arin Bhowmick",
+      "publishedAt": "2026-12-08T05:16:33Z",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*Hn_-B54k_9BdM_iVxCUrqA.png",
+      "imageAlt": "Line illustration of three people and a small robot at a table with laptops, titled Why AI evals need designers' unique POV",
+      "tags": ["AI evals", "severity", "research", "quality"]
+    },
+    {
+      "id": "2026-12-08-ai-ux-process-02",
+      "topic": "ai-ux-process",
+      "headline": "Jakob Nielsen: until AI can run heuristic evaluations, use it to coach novices — inspect first, then challenge",
+      "excerpt": "Nielsen reviews a study of an AI mentor for heuristic evaluation and sets three rules for AI coaching tools.",
+      "summary": [
+        "In his latest roundup, Jakob Nielsen reviews PANDA, a research tool by Gabriel Meira and colleagues with a side-panel AI acting as a senior usability specialist that pushes novices to reason through issues. Twelve graduate students inspected a university website for 40 minutes, half with the AI; both groups rated the tool highly and the AI made no significant difference. A separate study found GPT-5.4 agreed with experts' diagnoses at a Cohen's kappa of just 0.19.",
+        "Nielsen faults the tiny sample, the focus on self-reported attitudes rather than problems found, and an AI that only answered when asked. His rules for AI mentors: let novices inspect before revealing the AI's findings, make them defend every finding and severity, and retest skills solo a month later. He predicts AI will handle guideline reviews in 2027 and full heuristic evaluation in late 2027 or 2028."
+      ],
+      "whyItMatters": "In AI-assisted review tools, holding back the AI's answer until the person commits to their own builds skill instead of dependence.",
+      "sourceName": "UX Tigers",
+      "sourceUrl": "https://www.uxtigers.com/post/ux-roundup-20261207",
+      "author": "Jakob Nielsen",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "imageUrl": "https://static.wixstatic.com/media/d496b6_b8a6e14b6edb4eca97809d6dd466cc56~mv2.jpg",
+      "imageAlt": "Impressionist painting of a rehearsal room where a young man at a laptop talks with a grey robot holding a cane",
+      "tags": ["heuristic evaluation", "Jakob Nielsen", "training", "research"]
+    },
+    {
+      "id": "2026-12-08-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Designing for the FAA: a certification portal organised by user intent instead of by regulation",
+      "excerpt": "A redesign replaced rule-by-rule pages with three paths, Learn, Gather and Apply, plus a five-phase progress tracker.",
+      "summary": [
+        "Sampada Phadnis walks through the redesign of the FAA Safety Assurance System external portal, where businesses such as air charter companies begin certification. The old page was a login button and three long legal notices, while the real guidance was scattered across pages, PDFs and policy documents organised by regulation number, useful only to people who already knew which rules applied. A per-page brief with the FAA team defined four users: newcomer, expert, returner and browser.",
+        "Early drafts copied the familiar government layout of a side menu and long rule pages. The breakthrough came from asking what people are trying to do, which produced three paths, each with colour, icon and label and AAA-contrast text. A five-phase tracker breaks the first phase into six tasks, turning 'ready' into a checklist. The redesign is live, with legal notices moved into accordions."
+      ],
+      "whyItMatters": "Structuring navigation around what people come to do, not the internal taxonomy, and showing readiness as a checklist helps any complex workflow product.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/designing-for-the-faa-your-users-dont-know-the-rulebook-and-that-s-okay-d3f86973a86f",
+      "author": "Sampada Phadnis",
+      "publishedAt": "2026-12-08T05:14:12Z",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*qUKOHElb6eoXcG3wfE_dag.png",
+      "imageAlt": "A tangled black scribble resolving into three clean green, blue and gold paths ending in dots",
+      "tags": ["information architecture", "government", "case study", "navigation"]
+    },
+    {
+      "id": "2026-12-08-competitors-01",
+      "topic": "competitors",
+      "headline": "Atlassian's Rovo agents can now run on a schedule or when an event fires",
+      "excerpt": "Scheduled and event-triggered Rovo agents roll out from December, spending credits under the new usage billing.",
+      "summary": [
+        "Atlassian is rolling out triggers for Rovo agents, letting them run on a schedule or when a supported event happens instead of only on request. In Studio, builders open an agent, add a trigger, choose a schedule or event, write instructions and publish. The Triggers tab is being renamed Automation, so both names may appear for a while. The change is summarised in a weekly Confluence roundup by Marketplace vendor Capable.",
+        "Agents running on their own consume Rovo credits under the usage-based billing that began on December 3; allowances reset monthly, and when an Automation allowance runs out, new runs stop and missed events are not caught up. The same week brings refreshed Confluence whiteboards with a minimap and Cards renamed Notes but no visible undo buttons, plus @mention previews that show a person or an agent before selection."
+      ],
+      "whyItMatters": "As agents become background jobs, setup flows need schedules, triggers and visible credit costs, and agents start appearing beside people in mentions.",
+      "sourceName": "Capable",
+      "sourceUrl": "https://www.gocapable.com/blog/whats-new-atlassian-7-december-2026",
+      "author": "Jack Graves",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "imageUrl": "https://www.gocapable.com/_astro/whats-new-for-confluence-teams.w6akK9Pp_Z25bBnl.jpeg",
+      "imageAlt": "Blue card for Confluence teams, week of 7 December 2026, with chips for usage billing, whiteboards, vertical tabs and scheduled Rovo agents",
+      "tags": ["Atlassian", "Rovo", "Confluence", "automation"]
+    },
+    {
+      "id": "2026-12-08-ai-news-01",
+      "topic": "ai-news",
+      "headline": "OpenAI, Microsoft, Nvidia and Notion pledge to make agent skills, instructions and documents portable — but not memories",
+      "excerpt": "Four companies formed an Interoperable Context working group building on MCP, AGENTS.md and Agent Skills.",
+      "summary": [
+        "OpenAI, Microsoft, Nvidia and Notion published an open letter on December 7 and formed a working group called Interoperable Context. They define it as three things: a shared knowledge base, plugins, skills and instructions that can be reused from one source, and documents or artifacts made by one agent that another can use. The group will adopt and extend existing standards such as MCP, AGENTS.md, Agent Skills and Agent Plugins, and write new ones together where gaps exist.",
+        "The letter explicitly leaves out conversation histories, memories, personalisation and other internal state, which can stay private to each platform. In practice users could take their documents and skills to another agent, but not what an assistant has learned about them. Anthropic, which created MCP and Agent Skills, is not a signatory. There is no timeline, spec or governance yet, and other companies are invited to join."
+      ],
+      "whyItMatters": "Agent skills, instructions and outputs are heading toward portability, so products should make agent configuration exportable while being clear about what memory stays inside.",
+      "sourceName": "The Next Web",
+      "sourceUrl": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private",
+      "author": "Ana Maria Constantin",
+      "publishedAt": "2026-12-07T20:03:09Z",
+      "featured": true,
+      "imageUrl": "https://interoperable-context.org/opengraph-image.png",
+      "imageAlt": "Interoperable Context title in black serif on off-white, above the OpenAI, Notion, Microsoft and NVIDIA logos",
+      "tags": ["interoperability", "MCP", "Agent Skills", "OpenAI", "Notion", "Microsoft"]
+    },
+    {
+      "id": "2026-12-08-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Anthropic's Dario Amodei says an investor used 'mafia-style threats' over California's AI safety bill",
+      "excerpt": "Amodei described 2024 pressure over SB 1047 and listed five safety measures Anthropic will now back.",
+      "summary": [
+        "In posts on X, Anthropic CEO Dario Amodei said an unnamed investor made 'mafia-style threats' in 2024 to push the company into opposing California's SB 1047 outright. The bill targeted models costing over $100 million to train and would have required safety protocols, pre-release testing, a shutdown mechanism and audits before Governor Newsom vetoed it. Amodei also blamed safety advocates for a bill he considered too strict, saying it polarised the debate.",
+        "He listed five measures Anthropic will support: internal risk assessments, mandatory testing and audits, embedded evaluators, a waiting period to slow recursive self-improvement, and safety blocks to pace development. Critics such as Charlie Bullock noted Anthropic has backed only one federal bill and urged clearer public positions. The investor was not named, and the claim has not been independently verified."
+      ],
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-07T16:09:36Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_lobby-1-1200x670.png",
+      "imageAlt": "Illustration of large orange AI letters on a dark background flanked by orange silhouettes of people whispering",
+      "tags": ["Anthropic", "policy", "SB 1047", "regulation"]
+    },
+    {
+      "id": "2026-12-08-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Paul Jun on Ramp's 'Michelin star brand vending machine': AI systems for brand design",
+      "excerpt": "A one-hour blueprint for systems thinking with AI, useful well beyond brand design.",
+      "summary": [
+        "On Dive Club, Ramp creative director Paul Jun follows up his essays 'Brand as Software' and 'Brand as Infrastructure' with a deep dive into the AI systems Ramp built for brand work. He explains the idea of a Michelin-star vending machine that produces high-quality brand assets on demand, walks through how Ramp's version works, and describes a brand system that behaves like jazz: firm rules that still leave room to improvise.",
+        "Chapters cover treating brand as software, framing the brand team as a kind of security team, an agent skill that rebuilds the Figma library, how designers are staffed around the system, the cost of not automating brand assets, and why taste starts with a point of view. The host calls it one of his favourite episodes of 2026 and pitches it as a blueprint for AI systems thinking."
+      ],
+      "whyItMatters": "Watch it for a concrete example of turning design rules into an AI-run system, including agent skills that maintain a Figma library.",
+      "sourceName": "Dive Club",
+      "sourceUrl": "https://www.youtube.com/watch?v=P5yPMQXzXSE",
+      "author": "Paul Jun",
+      "publishedAt": "2026-11-17T14:01:45Z",
+      "durationMinutes": 59,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/P5yPMQXzXSE/maxresdefault.jpg",
+      "imageAlt": "Dive Club thumbnail with the text AI systems for brand design and Paul Jun in a black t-shirt inside an orange frame",
+      "tags": ["brand systems", "Figma", "agent skills", "Ramp"]
+    }
+  ]
+}
