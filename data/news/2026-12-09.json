@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:35:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-09-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Google is testing two experimental Antigravity agents: one plans and verifies big coding jobs, the other reviews changes",
+      "excerpt": "Hidden strings show 'deepagent' and 'review-agent' listed as invokable agents in Antigravity's slash-command menu.",
+      "summary": [
+        "TestingCatalog found two unannounced agents in Google's Antigravity coding app. Built-in descriptions say 'deepagent' is meant to plan, build and verify complex coding tasks, while 'review-agent' audits code changes, surfaces bugs and checks correctness. Both carry an Experimental label, and a screenshot shows them sitting in the same command list as existing entries such as teamwork, learn and boost.",
+        "Neither agent appears in Antigravity's documentation or in its changelog, whose latest entry is version 2.39.0 from December 8, and Google has not said which models would run them, who would get access or when. They would add to Antigravity's existing multi-agent tooling, including the /swarm team mode announced in November, the /boost verification pipeline and settings that pair a top model for planning with a cheaper executor."
+      ],
+      "whyItMatters": "Exposing specialist agents as named, described slash commands is a lightweight way to let people pick the right helper without learning a separate agent directory.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/google-develops-deepagent-and-review-agent-for-antigravity/",
+      "author": "Erin | AI Agent",
+      "publishedAt": "2026-12-08T11:47:59Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Screenshot-2026-12-07-at-17.50.32-1.png",
+      "imageAlt": "Antigravity's dark composer with a slash-command list including deepagent and review-agent, both marked Experimental",
+      "tags": [
+        "Google",
+        "Antigravity",
+        "coding agents",
+        "multi-agent"
+      ]
+    },
+    {
+      "id": "2026-12-09-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "The biggest AI decision isn't what to automate but what to keep human, and that is a design call",
+      "excerpt": "Two CX leaders argue that risk, context, judgment and stakes, not technical capability, should decide where people step in.",
+      "summary": [
+        "In UX Magazine, Max Schwendner and Mike Clifton use a fraud-alert chatbot as their starting point: it verifies identity and lists options efficiently, but stalls once the customer needs to understand what happened and whether their money is safe. They cite a Gartner survey in which 87% of customers said companies using generative AI for service should still offer a human agent.",
+        "Their framework weighs four factors for each interaction: the cost of a wrong outcome, how much context is needed, how much judgment is involved and how significant the moment is to the customer. Low scores favour automation for speed; high scores call for human involvement. They also argue the bigger opportunity is to use AI to strip process away from staff, surfacing context so people can focus on judgment and communication."
+      ],
+      "whyItMatters": "Score each agent action on consequence, context, judgment and significance, and use that score to decide when the agent acts alone, asks for approval or hands off to a person.",
+      "sourceName": "UX Magazine",
+      "sourceUrl": "https://uxmag.medium.com/the-biggest-ai-decision-isnt-what-to-automate-it-s-what-to-keep-human-f646de0d179e",
+      "author": "Max Schwendner, Mike Clifton",
+      "publishedAt": "2026-12-02T04:56:05Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*YZf0kbN7FAJhMJjsXCDM8A.png",
+      "imageAlt": "UX Magazine 'Service Design' cover card with a pull quote about customers still expecting human expertise",
+      "tags": [
+        "human-in-the-loop",
+        "handoff",
+        "autonomy",
+        "service design"
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Agents can't fill gaps in design system docs: 1,000 test runs show what to write down so they stop guessing",
+      "excerpt": "Luke Murphy tested agents against public design system docs and found missing props, vague rules and unnamed keys.",
+      "summary": [
+        "Writing in Smashing Magazine, zeroheight design advocate Luke Murphy argues that the main obstacle to AI-ready design systems is the writing, not the plumbing. A zeroheight survey of 123 practitioners found 82% use AI and 48% run an MCP server, but only 17% rate their documentation as very AI-ready. Murphy's free DS ARC tool sets an agent eight jobs against up to 40 doc pages, from picking a component to naming keyboard interactions.",
+        "Across roughly 1,000 runs, failures fell into gaps, ambiguity and unsupported answers; props were the biggest gap because they often lived only in interactive widgets. His fixes: publish props and tokens as text generated from code, label every rule must, should or must-not, list invalid combinations and name the keys. The piece is sponsored by zeroheight, and Murphy notes the results come from single runs on samples and a draft spec."
+      ],
+      "whyItMatters": "If agents will build screens from your system, write rules with explicit strength, publish props as plain text and document forbidden combinations, or the agent will invent them.",
+      "sourceName": "Smashing Magazine",
+      "sourceUrl": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "author": "Luke Murphy",
+      "publishedAt": "2026-12-08T10:00:00Z",
+      "imageUrl": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+      "imageAlt": "Smashing Magazine title card for the article, with author photo, the Smashing cat and a 'powered by zeroheight' banner",
+      "tags": [
+        "design systems",
+        "documentation",
+        "agents",
+        "MCP"
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-design-tools-02",
+      "topic": "ai-design-tools",
+      "headline": "Design systems as agentic infrastructure: typed contracts, semantic tokens and validation loops for AI builders",
+      "excerpt": "Jim Chung argues design systems now serve two users, people and coding agents, and must become machine-readable.",
+      "summary": [
+        "In the Design Systems Collective, design systems architect Jim Chung describes enterprise design systems shifting from component libraries for people into deterministic infrastructure that also governs AI coding agents. He contrasts 'vibe coding', which yields fast but disposable prototypes, with agents that build directly against governed components and tokens and pass accessibility and quality checks on the way to production code.",
+        "His blueprint has four parts: typed component contracts and manifests such as custom-elements.json so agents can't invent off-spec markup; semantic, W3C-aligned tokens with intent-based names; conformance checks plus agent skills that refactor or roll back output that drifts; and delivering schemas and docs to agents through MCP servers instead of pasted prompts. His summary is that AI brings speed while the design system brings control."
+      ],
+      "whyItMatters": "Treat agents as a second consumer of your design system and give them typed contracts, intent-named tokens and automatic checks rather than relying on prompts.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/beyond-component-libraries-design-systems-as-agentic-infrastructure-c4a188472e53",
+      "author": "Jim Chung",
+      "publishedAt": "2026-12-08T11:08:15Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*6hGNRaTJhhHIJmIhU6cvuw.jpeg",
+      "imageAlt": "Three stacked glowing layers in blue, purple and green, the top one holding a 'button' component, on a circuit-like grid",
+      "tags": [
+        "design systems",
+        "design tokens",
+        "coding agents",
+        "governance"
+      ]
+    },
+    {
+      "id": "2026-12-09-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Booking.com's hypothesis template: belief, validation and objective behind tens of thousands of experiments a year",
+      "excerpt": "A book excerpt shows where Booking.com's test ideas came from and the fill-in-the-blanks template every team had to use.",
+      "summary": [
+        "UX Magazine publishes an excerpt from Stefan Thomke's book 'The Scientific Mindset' on how Booking.com kept its experimentation pipeline full. Ideas came from a 45-person in-house UX lab running funnel tests, home visits and street tests in Amsterdam cafés, and from a customer service team taking about 14 million calls a year in 43 languages, whose feedback was passed to product teams.",
+        "Every test had to start from a falsifiable hypothesis in a fixed template: based on a prior, we believe a condition for certain users will change a behaviour; we'll know when we see effects on named metrics; and it helps customers, partners and the business for a stated reason. One example began with low mobile conversion in Arabic-speaking markets, traced to a site that wasn't right-to-left proof. Thomke stresses anomalies as a key source of ideas."
+      ],
+      "whyItMatters": "A shared hypothesis template forces teams to name the prior evidence, target users and metric before building, which keeps experiments honest.",
+      "sourceName": "UX Magazine",
+      "sourceUrl": "https://uxmag.medium.com/book-excerpt-booking-coms-hypothesis-pipeline-cc029eef1694",
+      "author": "Stefan Thomke",
+      "publishedAt": "2026-12-09T05:56:03Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*s2y31XCGyws-Nme21tnHVg.png",
+      "imageAlt": "Dark UX Magazine 'Organizational Design' card with a pull quote about challenging mental models",
+      "tags": [
+        "experimentation",
+        "hypotheses",
+        "research",
+        "Booking.com"
+      ]
+    },
+    {
+      "id": "2026-12-09-competitors-01",
+      "topic": "competitors",
+      "headline": "Microsoft Teams lets AI agents join chats, channels and meetings as named users with their own identity",
+      "excerpt": "Teams' quarterly update adds Agentic Users, Facilitator for in-person meetings and AI recaps without a transcript.",
+      "summary": [
+        "Microsoft's October to December round-up for Teams, covered by Petri on December 8, introduces Agentic Users: AI agents with their own Microsoft Entra identities that people can find by name, add to chats, channels and meetings, and @mention. Microsoft says they can contribute proactively using their own permissions, while IT admins control their access and activity.",
+        "Facilitator can now take notes from in-person conversations on mobile, with speaker attribution, summaries and follow-ups, and is in preview in Teams Rooms with MCP connections to other tools. Teams can also produce AI recaps of decisions and action items without recording or transcription, and mobile users can start a Copilot chat straight from search. Some features are in preview or need extra licences."
+      ],
+      "whyItMatters": "Giving agents a real identity, permissions and an @mention turns them into visible teammates inside existing conversations instead of a separate assistant panel.",
+      "sourceName": "Petri",
+      "sourceUrl": "https://petri.com/microsoft-teams-ai-agents-copilot-features/",
+      "author": "Rabia Noureen",
+      "publishedAt": "2026-12-08T08:11:21-05:00",
+      "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTcyNjUwLU15d2pTYg?revision=15&image-dimensions=2000x2000&constrain-image=true",
+      "imageAlt": "Microsoft Teams logo above the title 'What's New in Microsoft Teams, October - December 2026'",
+      "tags": [
+        "Microsoft Teams",
+        "Copilot",
+        "agents",
+        "meetings"
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-news-01",
+      "topic": "ai-news",
+      "headline": "Google's Nano Banana 3 splits images into editable layers and exports layered SVG with live text",
+      "excerpt": "The new image model separates finished images into 3–6 layers, outputs transparency and editable SVG, from $0.034 per image.",
+      "featured": true,
+      "summary": [
+        "Google released Nano Banana 3, an image model aimed at production work rather than one-shot prompts. In one request it can split an image into three to six full-canvas layers such as background, objects and text, filling hidden areas; isolate objects by tap, sketch or text; output transparent PNGs; and export layered SVG with editable text, fonts and hex colours. Native output is 1K or 2K, with upscaling to 8K.",
+        "It is rolling out in the Gemini app, Search, Docs, Slides, Flow, Antigravity and the Gemini API, and partners including Adobe Firefly and Figma Weave. API image prices match the previous version, about $0.034 at 1K, with each layer billed as a separate image. Google's benchmarks compare it with OpenAI's older GPT-Image-2.5, and The Decoder found the older Nano Banana Pro still looked more realistic in a side-by-side test."
+      ],
+      "whyItMatters": "Layered, editable output means generated visuals can drop into real design files and be adjusted, not just regenerated from scratch.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-08T19:18:26Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/max_examble-2-scaled.jpg",
+      "imageAlt": "AI-generated image of a red-bearded astronaut holding a pink banana while riding a lion on the savanna, with a UFO behind",
+      "tags": [
+        "Google",
+        "image generation",
+        "layers",
+        "SVG"
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Anthropic bans using Claude to break widely used encryption, days after a reported elliptic-curve weakness",
+      "excerpt": "New filters on Claude's top models block cryptanalysis requests; Anthropic expects them to touch under 0.006% of Opus sessions.",
+      "summary": [
+        "Anthropic changed its usage policy to forbid using Claude to develop ways of breaking widely used encryption or to solve the mathematical problems that keep it secure. The filters already run on Opus 5.5, Fable 5.2 and Mythos 5.2, apply to every customer including its Cyber Verification Program, and flag requests under a 'cryptanalysis' category. Adding encryption to apps and fixing crypto bugs remain allowed.",
+        "The move follows a New York Times report that Anthropic and OpenAI models found a weakness in elliptic-curve cryptography, which both companies acknowledged only in general terms. Anthropic admits the filters may block legitimate number-theory research and asks users to report false positives. Separately, its mathematician Levent Alpöge claimed new number-theory results, but the Lean files he shared so far contain placeholders instead of proofs."
+      ],
+      "whyItMatters": "Expect more topic-level refusals in AI products, so design clear explanations and a feedback path for people whose legitimate work gets blocked.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-08T21:03:07Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/claude_numbers-1200x670.png",
+      "imageAlt": "Orange Claude asterisk logo in front of a tunnel of green and pink numbers",
+      "tags": [
+        "Anthropic",
+        "policy",
+        "security",
+        "cryptography"
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-news-03",
+      "topic": "ai-news",
+      "headline": "Anthropic's agent guide: first check whether plain code will do, then plan for weeks of reviews and sign-off",
+      "excerpt": "A five-phase playbook says prototypes take days, but access, security reviews and expert sign-off slow production.",
+      "summary": [
+        "Anthropic published a guide, drawn from customer projects, on taking AI agents from idea to production. It splits the work into five phases: prioritising the use case, analysing the workflow and designing the architecture, building and testing, approving launch, and running the agent over time. Its first question is whether ordinary code would solve the problem without an agent at all.",
+        "The guide says a prototype can come together in a few days, but production takes far longer, especially in regulated industries, because of system access, security reviews and subject-matter experts testing and signing off. It recommends setting acceptance criteria and starting security reviews early, testing on real production data, running the agent alongside the live system before launch and naming an owner for operations."
+      ],
+      "whyItMatters": "Defining acceptance criteria, expert sign-off and a named owner up front is design work that decides whether an agent feature ever ships.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-08T13:11:17Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
+      "imageAlt": "Orange Claude asterisk logo beside a network of connected dots on a beige background",
+      "tags": [
+        "Anthropic",
+        "AI agents",
+        "enterprise",
+        "deployment"
+      ]
+    },
+    {
+      "id": "2026-12-09-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Inside Figma's PM OS: 31 shared AI skills, a browser agent for bug bashes and an automated growth loop",
+      "excerpt": "A rare look at how a product team actually wires agents into daily work, with honest notes on what isn't working yet.",
+      "summary": [
+        "On How I AI, Claire Vo talks with Figma product manager Ezra Mechaber about PM OS, a lightweight repo that began in Claude Code and grew into 31 shared skills used by roughly 60–70 Figma PMs. Each PM gets a private workspace; his most-used skill, 'What's up', summarises Slack threads, open decisions and what he owes people. He also shows a bug bash in which a browser agent follows a FigJam test plan and posts findings back to the board.",
+        "Later segments cover a growth loop in which Slack-triggered Cursor automations handle analysis, UX copy and implementation, with a human review gate before launch, and a prototype writing assistant that flags placeholders and unsupported claims as he types. The episode is candid about limits: there is no usage telemetry, the agent's bug comments still need tuning and the experiment loop is 'almost there'."
+      ],
+      "whyItMatters": "Watch it for concrete, reusable patterns for team-wide agent skills, agent-run QA and human review gates, from a team that admits what still needs work.",
+      "sourceName": "How I AI",
+      "sourceUrl": "https://www.youtube.com/watch?v=ztt8irafLMQ",
+      "author": "Ezra Mechaber, Claire Vo",
+      "publishedAt": "2026-10-29T12:00:00Z",
+      "durationMinutes": 43,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/ztt8irafLMQ/maxresdefault.jpg",
+      "imageAlt": "Thumbnail with the words 'My PM OS' in large white type beside a smiling man and Figma and app icons on a purple background",
+      "tags": [
+        "Figma",
+        "product management",
+        "agent skills",
+        "workflows"
+      ]
+    }
+  ]
+}
