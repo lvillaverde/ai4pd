@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T08:15:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-10-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Perplexity's multiplayer Teammates put several agents and coworkers in one Project, with sign-off reserved for the owner",
+      "excerpt": "Colleagues and several specialised agents can now share one Project's files, chat and deliverables, and hand work to each other.",
+      "summary": [
+        "Perplexity has added multiplayer to Teammates, the agents for ongoing work it introduced last month inside Perplexity Computer. People can now invite colleagues into a shared Project, or add a Teammate to a Slack channel, and a single Project can hold several Teammates, each with its own instructions and tool permissions. Agents share context, pass tasks to one another and review each other's output while humans add goals and requirements in the same thread.",
+        "Control is deliberately asymmetric: only invited people can instruct the agents, everyone sees drafts, progress and status updates, but approval requests go only to the Project owner. Teammates are meant to tag the right person when a decision is needed, and for hard jobs a lead agent can split work across agents on different models and merge the results. It is live on the web for Max subscribers, and Enterprise Pro and Max admins can switch it on."
+      ],
+      "whyItMatters": "It shows a concrete permission model for mixed human-agent teams: anyone invited can steer, everyone can watch, but one named owner approves.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/perplexity-launches-multiplayer-teammates-for-projects/",
+      "author": "Erin | AI Agent",
+      "publishedAt": "2026-12-10T09:23:09Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-27.webp",
+      "imageAlt": "Group of colleagues leaning over a glowing round table covered with blueprints",
+      "tags": [
+        "Perplexity",
+        "multi-agent",
+        "collaboration",
+        "permissions"
+      ]
+    },
+    {
+      "id": "2026-12-10-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "OpenAI's Dotmail gives each ChatGPT dot its own email address you can forward, CC or assign work to",
+      "excerpt": "Pro and Business users can now email tasks to their dot, which does the work and replies from a dotmail.com address.",
+      "summary": [
+        "OpenAI has launched Dotmail, which lets every ChatGPT dot claim a single, permanent email address ending in dotmail.com (or a workspace subdomain). Users can email it a task, forward a document or CC it on a thread, for example to check a redlined contract, find a meeting time or file receipts as an expense report. It is rolling out gradually to Pro and Business, is in preview for Enterprise, and Plus comes next.",
+        "Only mail from the owner's account address can instruct a dot; it ignores replies from others, reads only what is forwarded to it and cannot start new threads with third parties. An Auto-review step checks each planned reply and its recipients, so the dot may send without asking, though owners can request drafts instead. Every message carries an AI-assistant disclosure line, and owners get a recent-emails view, sender blocking and an off switch. On Enterprise it is off by default during the preview."
+      ],
+      "whyItMatters": "Giving an agent its own address turns email into a delegation surface, but it raises design questions about who may instruct it, disclosure and when it sends unasked.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/openai-gives-chatgpt-dots-their-own-email-with-dotmail/",
+      "author": "Erin | AI Agent",
+      "publishedAt": "2026-12-09T10:21:23Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-23.webp",
+      "imageAlt": "Phone chat where a dot named Felipe sets up a dotmail address, next to an email thread where Felipe replies about an invoice",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "dots",
+        "email agents"
+      ]
+    },
+    {
+      "id": "2026-12-10-ai-agents-ux-03",
+      "topic": "ai-agents-ux",
+      "headline": "Claude's new Explore page lets teams browse shared artifacts and press 'Make your own' to remix them",
+      "excerpt": "Team and Enterprise plans get a company Explore page of shared artifacts; a curated public page is open to everyone.",
+      "summary": [
+        "Anthropic has launched Explore in beta on web and desktop: a page in Claude for finding artifacts other people have shared, such as dashboards, calculators and task trackers built by describing them to Claude. Companies on Team and Enterprise get their own Explore page where admins can pin the most useful artifacts, and a separate public page curated by Anthropic can be browsed without logging in. Klaviyo says its teams built more than 7,000 artifacts this year.",
+        "Choosing 'Make your own' creates a private copy that the user can then change by telling Claude what differs, for instance adding stages or approvals to a coworker's tracker. Anthropic's rationale is that useful work tends to stay with its creator, so other teams rebuild the same thing. A company page only shows artifacts the viewer can already open, profiles let builders feature their work, and the public page is not available in the EU or UK."
+      ],
+      "whyItMatters": "A gallery with one-click remix is a pattern for spreading proven AI-built tools inside an organisation instead of every team prompting from scratch.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/claude-launches-explore-for-sharing-and-remixing-artifacts/",
+      "author": "Erin | AI Agent",
+      "publishedAt": "2026-12-10T09:29:42Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-28.webp",
+      "imageAlt": "Laptop showing Claude's Explore page with a 'I'm in the mood for' picker and cards for team tools and personal tools",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "artifacts",
+        "sharing"
+      ]
+    },
+    {
+      "id": "2026-12-10-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "An AI's Undo can't recall a sent email: design three states for actions that leave your product",
+      "excerpt": "A design-system proposal separates 'Cancel send', an uncertain 'Checking delivery' state and 'Draft a correction' once it's out.",
+      "summary": [
+        "Daniil Shakhovskiy argues that once an assistant's action reaches an outside service or another person, a generic Undo button becomes misleading. Using a scheduled customer email as the example, he proposes three distinct states: 'Cancel send' while the message still sits in a queue the product controls, 'Checking delivery status' while the hand-off outcome is uncertain, and, once the provider has accepted it, a new action such as 'Draft a correction' instead of a pretend undo.",
+        "He asks teams to design the button and its receipt together so 'Cancelled before sending' and 'Correction drafted' are never confused, and to test the click that lands a second too late, including from another tab or the history screen, letting the server's state drive the UI. Final status should persist in the message history after the toast disappears and be announced to screen readers. The author notes he drafted the essay with ChatGPT."
+      ],
+      "whyItMatters": "Replace a single Undo on agent actions with state-specific options — cancel while queued, show uncertainty during hand-off, offer a correction once it is out — each with its own receipt.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/your-ais-undo-button-can-t-take-back-an-email-626d1bd2decb",
+      "author": "Daniil Shakhovskiy",
+      "publishedAt": "2026-12-09T11:06:51Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*bRYNExTuRVhAyROyQ4NY7g.jpeg",
+      "imageAlt": "Illustration of a man in glasses and a tie at an office desk with a clipboard, between old monitors showing a check mark and a red X",
+      "tags": [
+        "undo",
+        "error recovery",
+        "agent actions",
+        "design systems"
+      ]
+    },
+    {
+      "id": "2026-12-10-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Canva replaces its dozen AI agents with Cora, one assistant that builds whole projects at a fraction of the cost",
+      "excerpt": "Cora starts rolling out to free and paid users after Canva paused its earlier AI rollout over runaway costs.",
+      "summary": [
+        "Canva has launched Cora, a single AI assistant that works across its suite to create posters, websites, presentations, spreadsheets and charts from loose, conversational requests. It brings together AI experiences that were previously split across separate agents and, according to Canva, follows design guidelines more closely. Cora runs on Canva's own image-generation and design-editing models, which the company says cut the cost of delivering AI by about 90%.",
+        "The relaunch follows a difficult year: an April update that let the assistant pull data from Slack, Gmail, Calendar and Drive drove usage and costs up so sharply that Canva paused some features, and the company has since laid off 22% of staff. In the new interface the assistant sits to the side while templates get more prominence, a choice meant to keep AI output from looking alike. Model selection is limited to higher tiers; Canva says 80 million people have used its AI features."
+      ],
+      "whyItMatters": "Canva consolidated many specialist agents into one assistant and kept templates prominent, a useful counterpoint to agent sprawl in design tools.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "author": "Ivan Mehta",
+      "publishedAt": "2026-12-08T18:00:00Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+      "imageAlt": "'Cora by Canva' wordmark surrounded by design tiles and a prompt box reading 'Your imagination has a new assistant'",
+      "tags": [
+        "Canva",
+        "Cora",
+        "design agents",
+        "pricing"
+      ]
+    },
+    {
+      "id": "2026-12-10-ai-design-tools-02",
+      "topic": "ai-design-tools",
+      "headline": "A design system built by a team of Claude agents: the running app is the source of truth, Figma follows",
+      "excerpt": "Joe Richardson details how CDO, CTO and specialist agents built a Figma library and HTML style guide that agree.",
+      "summary": [
+        "Designer Joe Richardson, who leads design for ServiceNow's support workspace agents on contract, describes building the Sole Freelance design system with a single Claude project staffed like a studio: leadership agents (a CDO modelled on himself, a CTO and a CEO), plus seats for frontend engineering, accessibility, QA, content design and an AI specialist. A 'war room' skill loads the leaders into one conversation to argue a decision before he rules on it.",
+        "He started from shadcn/ui and Phosphor, declared the running app the source of truth, and set strict rules such as violet meaning AI and only AI. Two audits reconciled Figma with code: the first found five app patterns with no Figma source, the second found 19 of 54 components with hand-typed colours, and about 265 colours were relinked to variables. Claude works in the library through Figma's MCP server, under eight non-negotiable build standards."
+      ],
+      "whyItMatters": "Two-way audits between Figma and code, run by agents that own opposite sides, are a practical check on AI output that looks finished but isn't wired to the system.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/creating-a-design-system-with-ai-f935f7e116ca",
+      "author": "Joe Richardson",
+      "publishedAt": "2026-12-09T21:52:26Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*3nKpoQBm4xtLG6_0obxpdQ.png",
+      "imageAlt": "Illustration of a bearded designer studying colour swatches on a glowing board at night while small robots watch",
+      "tags": [
+        "design systems",
+        "Figma MCP",
+        "multi-agent",
+        "Claude"
+      ]
+    },
+    {
+      "id": "2026-12-10-ai-design-tools-03",
+      "topic": "ai-design-tools",
+      "headline": "'Make it look less AI-generated' doesn't work: written design rules moved Claude's mockups far more",
+      "excerpt": "A test with two Claude models shows the first generated mockup anchors teams, and touch-ups just swap one cliché for another.",
+      "summary": [
+        "Mathieu Poli borrows film's 'temp love', the attachment to placeholder music, to describe how teams fixate on an AI tool's first mockup. In a small test he asked Claude Opus 5.5 and Sonnet 5.5 three times each for a daycare-app home screen, then asked them to make it look less AI-generated. All six dropped rounded cards and switched to a serif title on cream, itself one of the clichés Anthropic's own design guide warns against.",
+        "Giving the models the parent's goal and five written rules, such as one vivid colour reserved for the app's main gesture, raised rule compliance from 0.8 to about 4.8 out of 5 whether the rules came before or after the first draft, as scored by another Claude session. Poli flags the limits: one app, one model maker, no system components, and rules he wrote after seeing earlier mockups. He recommends sketches or several parallel directions before any polished screen."
+      ],
+      "whyItMatters": "Write down the intent and a short design grammar before generating screens; asking the model to 'fix' the look afterwards mostly trades one generic style for another.",
+      "sourceName": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc",
+      "author": "Mathieu Poli",
+      "publishedAt": "2026-12-09T22:01:28Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*Q_OQxWYIjlItWzni8xAW6Q.jpeg",
+      "imageAlt": "Sepia photo of a young trumpeter looking at his trumpet while composer Ennio Morricone, seated in glasses, talks to him",
+      "tags": [
+        "generative UI",
+        "design fixation",
+        "prompting",
+        "Claude"
+      ]
+    },
+    {
+      "id": "2026-12-10-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "'Claude drafts, I decide': one designer's eight-step process from PRD to prototype to handoff",
+      "excerpt": "Shreya Jain lets Claude dissect the PRD, build Figma flows and prototypes, but keeps sketching, refinement and testing herself.",
+      "summary": [
+        "Product designer Shreya Jain lays out the workflow she uses daily, labelling who leads each step. The product team writes a proper PRD; Claude breaks it into goals, flows, edge cases and open questions, flagging three unanswered issues in her example; she sketches the solution herself; Claude then builds the flow in Figma through the Figma MCP using the team's components and Mobbin references, including first-pass copy.",
+        "She then refines everything, has Claude turn the design into a working prototype that exposes errors and waiting states static screens hide, and tests it with a handful of real users before any code exists. Finally Claude rebuilds the screens as an artifact using the real design system to reduce drift at handoff. Her takeaway: AI compresses the drafting steps, while judgment-heavy steps stay the same length."
+      ],
+      "whyItMatters": "Assigning an explicit owner to each step, human or AI, is a simple way for teams to adopt AI without letting the first generated draft set the direction.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/i-design-with-claude-every-day-heres-my-whole-process-0a3e34c8c74c",
+      "author": "Shreya Jain",
+      "publishedAt": "2026-12-09T21:52:47Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*9dSMh2II8V9FB3yi6oqctg.png",
+      "imageAlt": "Smiling orange starburst character working on a laptop beside a floating design editor labelled 'Claude is designing…'",
+      "tags": [
+        "workflow",
+        "Claude",
+        "Figma MCP",
+        "prototyping"
+      ]
+    },
+    {
+      "id": "2026-12-10-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Care as a feature: don't make someone's worst day the first case under a new rule",
+      "excerpt": "Tristan Free uses a daycare late fee and a mid-outage throttle to show how hidden costs break trust when people are struggling.",
+      "summary": [
+        "Tristan Free opens with a parent changing a flat tyre who messages the daycare app that he will be late, gets no reply, and is later billed $120 under a stricter full-hour late-fee policy that was announced only after it was applied to him. Months earlier the same delay had cost $60 after a 10-minute grace period, and a quick 'drive safely' reply had calmed him.",
+        "He argues care is infrastructure that should work on someone's bad day, and that unclear limits force users into 'quiet math' before they can ask for help. A second case shows an on-call engineer throttled mid-incident with an annual-upgrade banner, then billed in one-terabyte blocks. His advice: announce policy changes before they apply, pilot them, build in grace periods, and spread the cost of hard moments instead of landing it on the person with least leverage."
+      ],
+      "whyItMatters": "Limits, overages and policy changes in work tools need predictable, visible rules and grace periods, especially in moments of stress.",
+      "sourceName": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a",
+      "author": "Tristan Free",
+      "publishedAt": "2026-12-08T23:28:03Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*ZVAvDSagxT0vJRLZN87mqQ.png",
+      "imageAlt": "Hands holding a phone and tapping a one-tap 'I'm running late!' button in a daycare app",
+      "tags": [
+        "service design",
+        "pricing",
+        "trust",
+        "policy"
+      ]
+    },
+    {
+      "id": "2026-12-10-ux-design-02",
+      "topic": "ux-design",
+      "headline": "Why young people lurk on LinkedIn: a two-semester study tested three feed fixes with users",
+      "excerpt": "91% of young respondents had a profile but only 14% post; feed filters and post templates tested well, temporary posts didn't.",
+      "summary": [
+        "Julia Bassotto Miorando's design-degree project asked why 18-to-24-year-olds in Brazil rarely engage on LinkedIn. Using the Double Diamond, she combined a literature review, a benchmark of Instagram, TikTok and other platforms, a survey of 58 young people and nine interviews. Most respondents had a profile but only 14% posted, which she reads as a design problem: the interface's language and ideal user are the established professional.",
+        "In the second semester she prototyped three feed changes and tested them with eight participants. Feed filters addressed the most-cited complaint, an irrelevant feed, and six of eight picked them as highest impact; post templates lowered the barrier for people who had never posted; temporary posts failed because users treat the profile as a résumé. A heuristic evaluation found the ideas communicate well but respond poorly when users act."
+      ],
+      "whyItMatters": "It is a clear example of testing hypotheses rather than assuming them: the most theoretically appealing idea was the one real users rejected.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/linkedins-problem-with-young-people-is-a-design-problem-4d15c3c99d20",
+      "author": "Julia Bassotto Miorando",
+      "publishedAt": "2026-12-10T02:42:17Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*FSfbMTZDxXtYR1dr1kBaBg.png",
+      "imageAlt": "LinkedIn logo centred in front of six pale grey-blue silhouettes of people",
+      "tags": [
+        "case study",
+        "usability testing",
+        "social platforms",
+        "Gen Z"
+      ]
+    },
+    {
+      "id": "2026-12-10-ux-design-03",
+      "topic": "ux-design",
+      "headline": "Smashing's new book 'Maturing Design Systems' treats systems work as culture and change management",
+      "excerpt": "Ben Callahan's 309-page book offers a four-stage maturity model for funding, leading and growing a design system.",
+      "summary": [
+        "Smashing Magazine has announced 'Maturing Design Systems' by Ben Callahan, a 309-page guide that shifts the conversation from tokens and component APIs to the people, culture and organisational forces that decide whether a system delivers value. It introduces a maturity model with common origin stories and four stages, from shipping a first version through growing adoption and 'the teenage years' to running a stable, influential system.",
+        "Chapters cover where a system sits in an organisation, how culture and values shape which approach will work, how to drive adoption and how to prove a system does what it promised. The eBook is available now, included in Smashing Membership, and the hardcover ships from March 2027, priced at $65 for print plus eBook."
+      ],
+      "whyItMatters": "As AI tools start consuming design systems, the organisational side — ownership, adoption and proof of value — becomes as important as the components.",
+      "sourceName": "Smashing Magazine",
+      "sourceUrl": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "author": "Cosima Mielke",
+      "publishedAt": "2026-12-09T11:00:00Z",
+      "imageUrl": "https://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png",
+      "imageAlt": "Magenta 'Maturing Design Systems' book cover with a maze pattern, flanked by Smashing's red cat mascot on a purple background",
+      "tags": [
+        "design systems",
+        "books",
+        "DesignOps"
+      ]
+    },
+    {
+      "id": "2026-12-10-competitors-01",
+      "topic": "competitors",
+      "headline": "Google launches the Gemini agent and 'minis' in Workspace, with team agents that get their own email, Drive and Calendar",
+      "excerpt": "Gmail and Chat become places to delegate and approve work, while Docs and Sheets become canvases agents co-edit live.",
+      "featured": true,
+      "summary": [
+        "Google has started rolling out the Gemini agent inside Workspace apps and as a standalone experience for Business plans, alongside 'minis': specialised agents for one role or project. You give the agent an objective rather than steps, and it works across Gmail, Docs, Sheets, Slides, Drive and connected tools such as Jira, Microsoft 365, Salesforce and Slack via MCP. Long-running and scheduled jobs keep going in the cloud, and teams can save proven processes as reusable skills. Admins can also enable Claude models, with OpenAI models to follow.",
+        "Personal minis act under the user's identity and cannot send anything externally without approval. Team minis are coworker agents with their own verified account, an address on an agents subdomain, Drive, Calendar and cloud computer, and start with zero access to private data; you onboard them by sharing folders or inviting them to Chat spaces, @mention them in Chat or Doc comments and watch their cursor edit live. Team minis arrive first in preview, and a new admin console governs agents, policies and spend."
+      ],
+      "whyItMatters": "Giving agents real identities, scoped access and a place in existing comment and mention flows is a strong blueprint for bringing AI teammates into collaboration products.",
+      "sourceName": "Google Workspace Blog",
+      "sourceUrl": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "author": "Yulie Kwon Kim, Chandu Thota",
+      "publishedAt": "2026-12-09T22:30:21Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/28390_Sobi_Blog-Graphics_2436x1200_2_1.max-2500x2500.png",
+      "imageAlt": "Gemini's four-point star surrounded by blurred Workspace app icons including Gmail, Calendar, Docs, Drive, Meet and Chat",
+      "tags": [
+        "Google",
+        "Gemini",
+        "Workspace",
+        "AI teammates",
+        "agent identity"
+      ]
+    },
+    {
+      "id": "2026-12-10-competitors-02",
+      "topic": "competitors",
+      "headline": "Smartsheet ships a plugin for Google's Gemini agent: ask what's at risk, update rows, draft status reports",
+      "excerpt": "Built on its MCP connector, the plugin adds skills that steer Gemini to the right Smartsheet tools without long prompts.",
+      "summary": [
+        "Smartsheet has released a plugin for Google Cloud's Gemini agent that lets people query and update their Smartsheet work in conversation. Users can ask questions such as what is at risk across their projects or what is overdue this week, tell Gemini to change a status, due date or owner, and turn a detailed project sheet into a leadership status report, all answered from live sheets and rows.",
+        "The plugin sits on top of Smartsheet's existing MCP connector and works with its Execution Graph, adding built-in skills that encode how to process Smartsheet data so users don't have to spell out multi-step instructions. Each update is shown for review before it is saved, Gemini only sees sheets and workspaces the person already has permission to access, and the plugin is listed in Google's Gemini plugin catalog."
+      ],
+      "whyItMatters": "Work-management data is increasingly reached through other companies' agents, so a product's skills, permissions and review steps must work outside its own UI.",
+      "sourceName": "Smartsheet",
+      "sourceUrl": "https://www.smartsheet.com/content-center/news/smartsheet-launches-plugin-google-clouds-gemini-agent",
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/53f827d1faf5ecb9e35bcd278fd0508c326b9428c6b4883d0e66dbd9fd82a73a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2F009528a7ae5d06e30cffab9f5f7648f9.jpg",
+      "imageAlt": "Purple gradient card reading 'Smartsheet announces a new integration in Gemini' with Smartsheet and Google Cloud logos",
+      "tags": [
+        "Smartsheet",
+        "Gemini",
+        "MCP",
+        "plugins"
+      ]
+    },
+    {
+      "id": "2026-12-10-ai-news-01",
+      "topic": "ai-news",
+      "headline": "OpenAI's unnamed internal model doubles its score on unseen engineering simulations when given more time to think",
+      "excerpt": "With extra reasoning time it rose from 0.26 to 0.52 on drag, frame and robot-hand tasks, while Astra stayed near 0.25.",
+      "summary": [
+        "OpenAI says it trained an internal model on simulation-based design tasks from fluid mechanics, structural mechanics and robotics, then tested it on problems it had not seen, such as cutting a car's drag, designing a bicycle frame for varying loads and building a robotic hand. Simulation software scored each design. With more reasoning time, the internal model's average score climbed from 0.26 to 0.52, while the current Astra model stayed between 0.21 and 0.25.",
+        "OpenAI calls this a sign of 'exciting frontier capabilities' for its next generation of models. The chart came with research on how Astra in Codex helped Mazda engineers explore car designs. The Decoder notes OpenAI didn't say whether Astra was trained on comparable tasks, so it is unclear how much of the gap comes from specialised training rather than general ability."
+      ],
+      "whyItMatters": "Models that improve with more thinking time push products toward longer-running agent tasks, making progress, waiting and result-review states more important to design.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-09T18:51:07Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+      "imageAlt": "OpenAI logo on a grey background with a geometric network of lines and nodes",
+      "tags": [
+        "OpenAI",
+        "reasoning",
+        "models",
+        "engineering"
+      ]
+    },
+    {
+      "id": "2026-12-10-ai-news-02",
+      "topic": "ai-news",
+      "headline": "OpenAI's text watermark catches 90% of untouched ChatGPT output but under half once a fifth of words are deleted",
+      "excerpt": "An expanded OpenAI study shows its textGrain watermark weakens sharply under simple edits, as do rival watermarks.",
+      "summary": [
+        "OpenAI has published an expanded study of textGrain, its watermark for ChatGPT text. It detects about 90% of unedited watermarked GPT-5.4 texts, but when 20% of words are deleted at random detection drops to 47.26%, ahead of Google DeepMind's SynthID-Text at 43.45% and TextSeal at 38.78%. Replacing around 6% of words with synonyms still leaves 80.37% detected. The code is open-sourced under Apache 2.0.",
+        "The Decoder argues these rates are too low for everyday use on edited text, and that OpenAI has little commercial reason to make detection stronger, noting the watermark is mandatory only in the EU. The study's authors describe a tunable trade-off between detection reliability and varied, high-quality output, and report watermarked answers came close in quality to unwatermarked ones."
+      ],
+      "whyItMatters": "Products cannot rely on invisible watermarks to signal AI-written content, so explicit labels and provenance in the interface remain the designer's job.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-09T20:27:00Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/11/gpt_lean_proof.png",
+      "imageAlt": "OpenAI logo on a pale green background beside a pattern of grey squares",
+      "tags": [
+        "OpenAI",
+        "watermarking",
+        "provenance",
+        "AI detection"
+      ]
+    },
+    {
+      "id": "2026-12-10-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Jakob Nielsen's timetable for when AI will master each kind of UX work, 2026 to 2030",
+      "excerpt": "A short, sharp forecast of which UX tasks AI takes over first, and why checkable work goes before judgment calls.",
+      "summary": [
+        "In this video Jakob Nielsen argues that AI learns fastest where its output can be checked cheaply, which is why programming came first: code runs or fails in seconds, while a usability verdict takes days and a strategy years to prove. He names four ways UX work gets checked — rules, experts, users and the market — and scores his earlier predictions, saying four of five held up.",
+        "From that principle he builds a timetable: in 2026 AI is a keen junior that drafts screens, moderates interviews and sorts survey answers under expert review; in 2027 it does rule-based UX work at expert level; in 2028 it runs a standard usability study end to end; by 2029 its design judgment beats most senior designers in blind tests; by 2030 it beats the best human at every UX task with a checkable result. He closes with two jobs he expects to stay human and how to prepare."
+      ],
+      "whyItMatters": "It gives teams a concrete frame for deciding which UX tasks to hand to AI now and which skills to invest in.",
+      "sourceName": "YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=h1-cq8wgwNg",
+      "author": "Jakob Nielsen",
+      "publishedAt": "2026-11-25T12:00:00Z",
+      "durationMinutes": 9,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/h1-cq8wgwNg/maxresdefault.jpg",
+      "imageAlt": "Brass robot holding an open pocket watch in a train station beside the words 'AI's UX Timetable'",
+      "tags": [
+        "Jakob Nielsen",
+        "future of UX",
+        "AI capabilities"
+      ]
+    }
+  ]
+}
