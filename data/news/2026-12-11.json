@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T07:05:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-11-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Claude Duet leaves research preview: a proactive work agent with its own cloud browser, a Tasks tab and fewer check-ins",
+      "excerpt": "Anthropic dropped the waitlist and opened its background work agent to paid plans in more than 150 countries.",
+      "summary": [
+        "Anthropic has ended the research preview of Claude Duet, its standalone work agent, and removed the waitlist. The app runs on Claude Opus 5.5 by default, has its own computer and browser in the cloud, and is now open to Pro, Max, Ultra and Team subscribers in more than 150 countries on iOS, Android, Mac and the web. Enterprise customers can ask for a private beta. The EEA, the UK and Switzerland are not included yet, with no date given.",
+        "Duet watches connected email, calendars and chats, sends a morning briefing, flags urgent requests and prepares drafts for approval. Compared with the preview, it asks for confirmation about a third less often on email, calendar and document work, waits for a pause before notifying, and lets people set standing rules. Users can watch the cloud browser live and take over to sign in or pay, a new Tasks tab collects ongoing, saved and finished work, and risky steps such as payments or deletions still need explicit approval, checked by a separate classifier."
+      ],
+      "whyItMatters": "Duet shows a concrete recipe for a proactive agent that people can tolerate: a daily briefing, drafts awaiting approval, fewer but better-timed interruptions, user-defined standing rules and a single Tasks view of everything in flight.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-10T20:20:21+00:00",
+      "featured": true,
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/claude_duet_logos.png",
+      "imageAlt": "Repeated Claude Duet logo: a black looping line over orange circles on a dark blue background",
+      "tags": ["Anthropic", "Claude Duet", "proactive agents", "approvals"]
+    },
+    {
+      "id": "2026-12-11-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "ElevenLabs launches ElevenAI, a desktop app for meeting notes and dictation that hands context to other agents",
+      "excerpt": "The Mac app records meetings, writes summaries and action items, and lets you dictate into any text field in 90+ languages.",
+      "summary": [
+        "ElevenLabs has opened early access to ElevenAI, a desktop app built on its Scribe v3 speech-to-text model. It records Zoom, Google Meet, Teams and in-person meetings with speaker labels, then produces a transcript, summary, action items and a draft follow-up, and lets people ask questions such as who owns a task. It also offers system-wide dictation with a choice of verbatim or cleaned-up text and a personal dictionary. The first 1,111 sign-ups got in on day one; the app is free during early access and runs on Apple Silicon Macs, with Windows coming.",
+        "ElevenLabs cites 98.1% word accuracy on the Artificial Analysis index. A local, read-only MCP server lets approved assistants such as Claude, ChatGPT, Gemini and Codex search notes and transcripts, and the app sits on the company's agent stack so follow-ups can be handed to agents. Notes stay on the device unless shared, and the app can show a recording notice, although users remain responsible for telling participants they are being recorded."
+      ],
+      "whyItMatters": "Meeting capture is becoming the entry point for work agents: the transcript-to-action-items-to-follow-up chain, exposed to other assistants over MCP, is the context a task or goals product will be expected to receive.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/elevenlabs-launches-elevenai-for-meeting-notes-and-dictation/",
+      "author": "Erin",
+      "publishedAt": "2026-12-10T16:01:12.000Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-26.webp",
+      "imageAlt": "'Introducing ElevenAI' banner above the app window showing a Q1 planning meeting transcript and an assistant side panel",
+      "tags": ["ElevenLabs", "meeting notes", "dictation", "MCP"]
+    },
+    {
+      "id": "2026-12-11-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Design, meet the lawyers: the EU AI Act turns human oversight into screens designers must build",
+      "excerpt": "An essay lists the oversight controls, decision history and redress flows that high-risk AI systems will need by December 2027.",
+      "summary": [
+        "Patrizia Bertini argues that a wave of EU rules, including the AI Act, Data Act, Digital Services Act, European Accessibility Act and the Digital Fairness Act proposed on 11 November 2026, now produces legal deliverables for design teams. For high-risk systems used in hiring, credit, insurance or public benefits, the AI Act requires that a person can understand, check, override and stop the AI, and that this oversight is built into the interface itself.",
+        "Her list of new design deliverables includes an AI touchpoint map, AI labels as design-system components, plain-language explanation screens, reviewer screens with reasoning, confidence and risk flags, approve/change/reject/stop/escalate controls with a required reason for overrides, a visible decision history and a challenge flow. She counts up to 49 documents in a high-risk technical file, kept for ten years, notes the duties apply from 2 December 2027, and proposes that DesignOps grow into a 'RegOps' role bridging design and compliance."
+      ],
+      "whyItMatters": "Design agent oversight as a fixed set of controls (understand, check, override, stop) plus a decision log that records who overrode what and why, because these cannot be added honestly after launch.",
+      "sourceName": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b",
+      "author": "Patrizia Bertini",
+      "publishedAt": "2026-12-10T20:35:42Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1023/0*y4iNZgc9eEWWkEw3",
+      "imageAlt": "Table titled 'Five EU laws that reach into the design file' listing the AI Act, Data Act, Digital Services Act, European Accessibility Act and Digital Fairness Act",
+      "tags": ["EU AI Act", "human oversight", "DesignOps", "regulation"]
+    },
+    {
+      "id": "2026-12-11-agentic-design-02",
+      "topic": "agentic-design",
+      "headline": "An 'AI' badge in the corner isn't disclosure: decide when, how much and in whose words",
+      "excerpt": "A designer argues AI disclosure must be noticed, understood and useful at the moment someone decides whether to rely on it.",
+      "summary": [
+        "Robert Werkmeister writes that telling people when they deal with AI, see AI-generated content or have their data used by AI is shifting from a compliance footnote to a design task, pushed by user expectations and rules such as GDPR, CCPA and new APAC standards. A small badge may satisfy a lawyer, he says, but like cookie banners it trains people to ignore the very thing meant to inform them.",
+        "He frames disclosure around three questions. Timing: surface it at the moment of decision, which differs for generated content, AI assistance and data use. Amount: 'AI was involved' is too vague, while a model explainer is too much, so calibrate it like a dial. Language: write in the user's words rather than legal or machine-learning jargon. Disclosure that is present but unnoticed, he concludes, discloses nothing."
+      ],
+      "whyItMatters": "Treat an agent's 'made with AI' signal as a designed moment, shown when someone is about to trust or act on the output and saying plainly what the AI did (drafted, decided or summarised), rather than a permanent badge.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/transparent-ai-disclosure-is-now-a-design-problem-and-soon-a-legal-one-23a45d42ebbc",
+      "author": "Robert \"Joey\" Werkmeister",
+      "publishedAt": "2026-12-10T20:34:25Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*HretGPhcQ-WY5YCxKs23iw.jpeg",
+      "imageAlt": "Abstract 3D render of a glowing, intricately woven infinity-shaped loop",
+      "tags": ["AI disclosure", "transparency", "trust"]
+    },
+    {
+      "id": "2026-12-11-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "A component AI can read: JSON 'contracts' next to each component turned a flawed AI page into one a designer would sign off",
+      "excerpt": "Same prompt and model, but with machine-readable component rules the output lost its double primary buttons and unguarded deletes.",
+      "summary": [
+        "In the second part of a seven-part series on AI-native design systems, Demi Mai shows a single prompt, 'show overdue invoices and let me remind clients', run twice on the same model. Without rules the page had two primary buttons, a raw red badge, a Delete on every row without confirmation and a column the user wasn't allowed to see. With component contracts, it produced one primary action, a status-colour badge, delete tucked into an overflow menu with a confirm dialog, and only permitted columns.",
+        "A contract is a small JSON file beside each component that restates what a good designer already knows: what it's for and not for, accepted props and variants, every state including error and loading, where it may be placed and how many per view, and which tokens it depends on, plus links to the Figma node and the code source. Most of the props can be generated from code so they can't drift, and the format can be searched, checked and versioned."
+      ],
+      "whyItMatters": "If agents will assemble your UI, write down placement limits, states and permissions as machine-readable rules per component; the model gets better results from clearer instructions, not a smarter model.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/a-component-ai-can-read-17d71b41a3f8",
+      "author": "Demi Mai",
+      "publishedAt": "2026-12-10T08:35:06Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*yji-lZ0KTDMBV2bJxnytgA.png",
+      "imageAlt": "Password field component beside its JSON contract file, with a small robot pointing to the summary line",
+      "tags": ["design systems", "component contracts", "generative UI"]
+    },
+    {
+      "id": "2026-12-11-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "Figma's AI design leads on adoption that lasts: protected learning time, leaders who model it, and knowing when not to use AI",
+      "excerpt": "Emily Campbell and Andrew Hogan say adoption is a means, not the goal, and that strong discovery keeps faster teams on course.",
+      "summary": [
+        "In an edited webinar conversation, Figma's Head of Insights Andrew Hogan and Emily Campbell, Design Director for AI Model Design, describe how the company tries to make AI use stick. Their advice: give teams protected time to learn, have leaders model the behaviour themselves, and regularly revisit how teams are staffed and measured. Campbell frames adoption as a means to support people rather than a target, and warns against comparing people with peers or treating them as output accelerators.",
+        "They tie speed to continuous discovery and iterative shipping, so teams end up 'less wrong, faster', with design systems making it cheap to correct course. They suggest using AI on the canvas as a critique partner that raises questions the designer hasn't considered, note that building models forces designers to articulate what 'good' means, and stress that some scenarios call for direct user control rather than AI. The excerpt gives no hard numbers or named programmes."
+      ],
+      "whyItMatters": "Design teams rolling out AI internally can borrow the framing: measure whether AI helps people and customers rather than tracking usage, and protect time for learning instead of mandating tools.",
+      "sourceName": "Figma Blog",
+      "sourceUrl": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
+      "author": "Andrew Hogan, Emily Campbell",
+      "publishedAt": "2026-12-09T19:00:00.000Z",
+      "imageUrl": "https://cdn.sanity.io/images/599r6htc/regionalized/f44ff3cd9eb138fc9a01612c5043ea26473ec1fc-3264x1836.png?w=1200&q=70&fit=max&auto=format",
+      "imageAlt": "Illustration of three glowing wireframe pillars on blue blocks connected by looping light trails",
+      "tags": ["Figma", "AI adoption", "DesignOps", "leadership"]
+    },
+    {
+      "id": "2026-12-11-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Progressive trust: why demanding phone numbers and permissions upfront sinks small products",
+      "excerpt": "A designer reversed a heavy onboarding flow after drop-off, letting people browse first and asking for data only when needed.",
+      "summary": [
+        "Chay Palavalasa describes designing a neighbourhood sharing platform that began with the familiar pattern: exact address, verification and a multi-step setup wizard before anyone could see a listing. Real users dropped off sharply, not because they disliked the idea but because the product asked for high-trust commitments before showing any value. Large brands can afford that friction because trust was earned elsewhere; small products have perhaps thirty seconds of curiosity to work with.",
+        "The fix was to reverse the sequence. Let visitors look around without an account, ask for each piece of information at the moment its purpose is obvious (area when browsing nearby listings, contact details when two people agree to meet), and resist piling on deposits, questionnaires and identity walls to legislate away every edge case. Sometimes, the author argues, simply letting two people talk clearly creates more safety than a ten-step verification form."
+      ],
+      "whyItMatters": "The same sequencing applies to permissions and integrations in work tools: show value first and ask for access at the moment its purpose is clear.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/the-ux-cost-of-asking-users-to-trust-you-too-early-d9180c90ec4f",
+      "author": "Chay Palavalasa",
+      "publishedAt": "2026-12-10T20:34:35Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*0vCba7CYe5BH8qzyXZfHmg.jpeg",
+      "imageAlt": "Hand-drawn paper wireframe sketches of app screens on a desk next to a pen",
+      "tags": ["onboarding", "trust", "permissions"]
+    },
+    {
+      "id": "2026-12-11-ux-design-02",
+      "topic": "ux-design",
+      "headline": "Stop asking 'can AI do this?': a five-question test to kill weak AI feature ideas before they reach the roadmap",
+      "excerpt": "A one-page worksheet asks whether the problem is real and whether checking the output is faster than doing the work.",
+      "summary": [
+        "Vinay Acharya argues that 'can AI do this?' is now the wrong first question because the answer is almost always yes, so teams prove feasibility and never test value. He proposes five questions to answer in writing before a spec or engineering time, with any failure meaning shrink the scope, add a human or a rule, or stop. The first asks teams to name a specific user, pain, frequency and cost of doing nothing in one sentence.",
+        "The second is a stopwatch test: time a real user doing the task the old way, then time them checking the model's output carefully enough to trust it; if checking is slower, the feature needs a different shape, because confident, fluent errors are harder to proofread than writing from scratch. The article includes a printable worksheet with pass and fail boxes and warns against ideas that survive only as a capability demo."
+      ],
+      "whyItMatters": "The 'checking must be cheaper than doing' test is a practical gate for any AI feature in a work product, and a useful way to shape review steps when it fails.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/stop-asking-can-ai-do-this-ask-these-5-questions-instead-d10be9039058",
+      "author": "Vinay Acharya",
+      "publishedAt": "2026-12-10T14:53:51Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*9kUnjH9BnbSEyaJHsjFgYw.jpeg",
+      "imageAlt": "Illustration of a product team choosing between a maze of AI features and a simple clear path to a doorway",
+      "tags": ["product strategy", "AI features", "prioritisation"]
+    },
+    {
+      "id": "2026-12-11-ai-news-01",
+      "topic": "ai-news",
+      "headline": "Google launches Gemini Transcribe 1 and Transcribe Live 1, with 1,000 custom terms and eight-hour recordings",
+      "excerpt": "The two speech models come to the Gemini app, YouTube captions, Chrome and Antigravity, and are faster and cheaper than before.",
+      "summary": [
+        "Google has released two transcription models. Gemini Transcribe Live 1 targets real-time streaming, voice agents and 8kHz phone calls, with better recognition of short, noisy replies and alphanumerics. Gemini Transcribe 1 handles batch audio up to eight hours long with word-level timestamps and up to eight speakers on recordings under 15 minutes. Both accept up to 1,000 custom terms, and Google says batch processing is about 30% faster than the Gemini 3.5 Transcribe model from August.",
+        "The models will appear in the Gemini app and power automatic captions on YouTube as well as features in Chrome and Google Antigravity. They follow two Gemini 4 audio models announced the week before. The Decoder reports prices up to 36% lower than the predecessors and a third-place ranking for the live model on Artificial Analysis's streaming benchmark."
+      ],
+      "whyItMatters": "Cheaper, more accurate speech recognition with custom vocabularies makes voice capture and meeting-to-task flows more realistic to design into everyday work products.",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "author": "Jay Peters",
+      "publishedAt": "2026-12-10T19:29:32+00:00",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "imageAlt": "Vector illustration of the Gemini logo",
+      "tags": ["Google", "Gemini", "speech-to-text"]
+    },
+    {
+      "id": "2026-12-11-ai-news-02",
+      "topic": "ai-news",
+      "headline": "UK appeals court: Stable Diffusion's weights are not an infringing copy of Getty's photos",
+      "excerpt": "Getty Images lost its appeal against Stability AI, but the judges stressed other AI copyright cases could end differently.",
+      "summary": [
+        "The Court of Appeal of England and Wales unanimously rejected Getty Images' appeal against Stability AI. Getty had argued that Stable Diffusion's model weights, trained in the US partly on its photos and brought into the UK, were themselves an infringing copy. Lord Justice Arnold held that the import and distribution provisions of the 1988 copyright law generally cover physical objects rather than downloads, and that something that neither is nor contains a copy cannot be an infringing copy.",
+        "Getty had already accepted a 2025 finding that the model holds no copies of whole photos or substantial parts. The court said results could differ if a model demonstrably stores works or ships preinstalled on a device, and confirmed that UK copyright law, unlike the EU AI Act, does not require models trained abroad to follow domestic rules. A Munich court took the opposite view on song lyrics in OpenAI's models, so the global picture remains unsettled."
+      ],
+      "whyItMatters": "Teams shipping generative features in Europe face diverging rules on training data, which affects which models and vendors they can safely build on.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-10T19:01:31+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage-1200x670.png",
+      "imageAlt": "Abstract collage of neural network lines merging with strips of photos, audio waveforms and images",
+      "tags": ["copyright", "Getty Images", "Stability AI", "UK"]
+    },
+    {
+      "id": "2026-12-11-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Datadog's David Eisner with Brad Frost: tear down the moat between design and code, and codify taste for AI agents",
+      "excerpt": "A frank jam session on designers shipping to production and making design systems agents can actually use well.",
+      "summary": [
+        "In this jam session from Brad Frost's AI & Design Systems course, David Eisner, VP of Design at Datadog and author of 'Product Design Engineering', joins Brad Frost, TJ Pitre and Ian Frost. They discuss the false moats built between creativity and code, the identity crisis designers feel when they start working in code, why shared context beats handoffs, and the three rules Eisner uses to earn engineers' trust when designers ship to production.",
+        "Chapters move through designers as builders, new workflows and playbooks, context over specialisation, managing organisational change, bridging the trust gap and canonical sources of truth. The group compares design branches with feature branches and 'design for discussion' with 'design for development', and closes on AI governance and how to codify taste so agents wield a design system instead of producing 'a Xerox of a Xerox'."
+      ],
+      "whyItMatters": "Watch it for practical ways designers can work directly in code and keep a single source of truth that both teammates and AI agents build from.",
+      "sourceName": "YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=Jr6MEu3QtbY",
+      "author": "David Eisner, Brad Frost, TJ Pitre, Ian Frost",
+      "publishedAt": "2026-11-24T12:00:00Z",
+      "durationMinutes": 51,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/Jr6MEu3QtbY/maxresdefault.jpg",
+      "imageAlt": "David Eisner smiling on a video call in front of a wall of framed artwork, with his name in a caption bar",
+      "tags": ["design engineering", "design systems", "AI agents"]
+    }
+  ]
+}
