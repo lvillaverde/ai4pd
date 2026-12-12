@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T07:40:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-12-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Gemini gets topic-based plugins: bundles of connected apps and skills you call with an @ mention",
+      "excerpt": "Google is rolling out installable Gemini plugins for productivity, travel and business, starting now.",
+      "summary": [
+        "Google has started rolling out plugins in the Gemini app. Each plugin bundles a set of connected apps with a group of skills around one topic, and people install the ones they want, then invoke a plugin in the chat by @-mentioning it. The first three are a Productivity suite (a morning brief of meetings, tasks and missed email, inbox triage, action items pulled from threads, calendar focus time and a weekly digest), Travel planning & booking, and Business.",
+        "The travel plugin covers destination ideas, flight and hotel search, day-by-day itineraries, bookings, price alerts and passport and visa checks, while the business plugin compares prices and reviews against competitors, reviews last month's results and drafts marketing posts. Plugins are available now to Google Workspace customers, Workspace Individual subscribers and personal accounts, with personal-account users required to be 18 or older. The launch follows other Workspace AI updates the same week."
+      ],
+      "whyItMatters": "Packaging an agent's tools and skills into installable, @-mentionable bundles is a discoverability pattern work apps can borrow, so people don't have to guess what an assistant can do.",
+      "sourceName": "Android Authority",
+      "sourceUrl": "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/",
+      "author": "Ryan McNeal",
+      "publishedAt": "2026-12-10T18:16:04Z",
+      "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/12/A-close-up-showing-Neon-selected-in-the-Gemini-app-on-a-smartphone-scaled.jpg",
+      "imageAlt": "Close-up of a smartphone showing the Gemini app with the Neon model selected",
+      "tags": [
+        "Google",
+        "Gemini",
+        "plugins",
+        "skills",
+        "assistants"
+      ]
+    },
+    {
+      "id": "2026-12-12-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "Meta's Muse agent connects to HubSpot, Adobe, Airtable and Zendesk, and comes to Meta One plans for teams of up to 20",
+      "excerpt": "Muse adds seven more business integrations and promises nothing publishes, sends or spends without approval.",
+      "summary": [
+        "Meta is adding new business integrations to Muse, its AI agent: Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk join existing connections such as Shopify and Slack. Meta says Muse can pull data from several of these tools at once and carry out whole workflows, from spotting an opportunity to acting on it, and that users choose which accounts and data to share.",
+        "Meta will also begin testing Muse inside eligible Meta One professional plans, which start at $14.99 a month, offering higher usage limits, a dedicated business workspace and access for up to 20 people depending on the tier, at no extra cost to existing subscribers. Muse stays free to start. The move builds on Meta's expansion of Muse to small businesses in late September as it competes with OpenAI and Google for business agents."
+      ],
+      "whyItMatters": "Meta's pitch rests on a clear approval rule (nothing publishes, sends or spends without the user's say-so), a simple promise any agent acting across connected work tools should be able to make.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "author": "Aisha Malik",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675",
+      "imageAlt": "Promotional graphic of Muse with logos of connected business apps",
+      "tags": [
+        "Meta",
+        "Muse",
+        "integrations",
+        "small business",
+        "approvals"
+      ]
+    },
+    {
+      "id": "2026-12-12-ai-agents-ux-03",
+      "topic": "ai-agents-ux",
+      "headline": "Grok Bot is testing Projects in its sidebar and a setting that tells a Bot which meeting participant is you",
+      "excerpt": "A hidden Projects section and a 'Meeting accounts' tab surfaced in Grok Bot's macOS app.",
+      "summary": [
+        "SpaceXSI is preparing a Projects feature for Grok Bot, its always-on AI teammate, according to TestingCatalog. In the macOS app, a 'New project' entry now sits at the top of the sidebar next to New Bot, Search and Connect apps, and a Projects section with a '+ New project' button appears between pinned Bots and the Bot list. The current build only shows how projects are created and listed, not what they contain.",
+        "A new Meeting accounts tab in Settings lets users add accounts so their Bot knows when its owner is on a call. Bots already join Google Meet, Zoom and Teams meetings, answer questions in the chat and send summaries with action items, and they tell their owner when someone asked for something they held back. Neither feature is live yet and SpaceXSI hasn't given a date; the official changelog already mentions shareable Projects with a Notes page and a Library."
+      ],
+      "whyItMatters": "As people run several agents at once, grouping them by project and letting an agent recognise its owner in shared spaces become basic information-architecture questions for agent products.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/spacexsi-testing-collaborative-projects-for-grok-bot/",
+      "publishedAt": "2026-12-11T14:47:18Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Screenshot-2026-12-11-at-14.23.09-1.png",
+      "imageAlt": "Screenshot of the Grok Bot macOS app sidebar with a new Projects section",
+      "tags": [
+        "Grok Bot",
+        "projects",
+        "meetings",
+        "multi-agent",
+        "leak"
+      ]
+    },
+    {
+      "id": "2026-12-12-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Flora's Ivy agent swaps the prompt box for a whiteboard and drives Photoshop and Figma for creative teams",
+      "excerpt": "Flora launched Ivy, an agent that runs other creative tools from a canvas and returns editable files.",
+      "summary": [
+        "New York startup Flora has launched Ivy, an AI agent that sits as a 'harness' layer between designers and their tools. Instead of a chat prompt box, Ivy works on a whiteboard-style canvas where people organise and generate media, and it can operate apps designers already use, such as Adobe Photoshop and Figma, handing back editable files. Flora says creative teams at Nike and Netflix already use its product.",
+        "CEO Weber Wong described workflows such as animating a few still images, giving feedback, then scaling the job to 20, or turning a mood board into themed categories, generated images, a Photoshop texture pass and a finished Figma layout. Designers can stay at the overview level or drop into any tool. Wired places Ivy in a wider wave of 'harness' startups building scaffolding to steer AI models through multistep tasks."
+      ],
+      "whyItMatters": "A canvas where the agent's outputs stay visible and every step can be reopened in the source tool is a strong alternative to chat for visual, multi-step work.",
+      "sourceName": "Wired",
+      "sourceUrl": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "author": "Reece Rogers",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "imageUrl": "https://media.wired.com/photos/6b1a612927400ffbfdb2a675/191:100/w_1280,c_limit/Home%20Screen%20-%20SOURCE%20Reece%20Rogers.png",
+      "imageAlt": "Flora's Ivy home screen with a canvas of generated creative assets",
+      "tags": [
+        "Flora",
+        "Ivy",
+        "creative agents",
+        "canvas",
+        "Figma",
+        "Photoshop"
+      ]
+    },
+    {
+      "id": "2026-12-12-ai-design-tools-02",
+      "topic": "ai-design-tools",
+      "headline": "Gestalt, a design model from the Variant team, won 90% of matchups in a blind vote by 83 professional designers",
+      "excerpt": "Gestalt plans a design first, then splits the build across several coding models; it's waitlist-only for now.",
+      "summary": [
+        "Gestalt, a design model from Ben South (former VP of Product at Postmates) and the team behind Variant, topped Contra Labs' Frontier Design Benchmark, in which 83 professional designers cast more than 5,400 blind votes. It won 90% of its matchups, was preferred over human-made designs 21 of 29 times, and finished 184 points ahead of the runner-up, GPT-6.2 Astra. It first entered anonymously in November before the team revealed it on December 2.",
+        "Gestalt reasons through a design and explores alternatives before handing the build to multiple coding models, which the author likens to a creative director leading developers; the team live-designed requests for 12 hours on a stream. The benchmark also found 93% of AI-generated pages put a small uppercase label above headlines, versus 11% of human pages. Caveats: it only measures websites and apps, the base model is undisclosed, and there's no pricing or API yet."
+      ],
+      "whyItMatters": "Tools are starting to compete on design judgment rather than speed, so teams will need their own criteria for telling generic AI layouts apart from considered ones.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/gestalt-an-ai-model-just-beat-human-designers-in-a-blind-vote-80cafb93a382",
+      "author": "fernandocomet",
+      "publishedAt": "2026-12-11T12:07:57Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*HuTgQr460bR1qN0Gsjeiyw.png",
+      "imageAlt": "Gallery of Gestalt's live-designed interface replays on gestalt.stream",
+      "tags": [
+        "Gestalt",
+        "benchmark",
+        "generative UI",
+        "design models"
+      ]
+    },
+    {
+      "id": "2026-12-12-ai-design-tools-03",
+      "topic": "ai-design-tools",
+      "headline": "Adobe brings Photoshop, Premiere and Acrobat tools to Copilot Cowork and adds a slider panel for photo edits in Claude",
+      "excerpt": "Copilot can now use Microsoft 365 context to prep Adobe assets, and Claude gets hands-on image controls.",
+      "summary": [
+        "Adobe has released a connector that gives Microsoft's Copilot Cowork selected capabilities from Photoshop, Lightroom, Premiere, Acrobat and other apps. A team can point Cowork at a brief in OneDrive to give product photos a consistent look, resize them for channels or cut footage into social clips, or hand it an Outlook feedback thread so it highlights and comments on a PDF. It's available to Copilot enterprise customers once an admin enables it.",
+        "In Claude, Adobe expanded its image editor so people can adjust saturation, contrast, lighting and tone or apply effects like Pixelate and Halftone in a panel beside the chat, on free and paid plans. Adobe cites a survey in which 68% of creative AI users sometimes settled for results that missed their intent. Local Creative Cloud integrations letting third-party agents edit native Photoshop, Illustrator, Premiere and After Effects files are slated for private beta in early 2027."
+      ],
+      "whyItMatters": "Pairing a prompt with direct-manipulation controls next to the chat lets people finish the last 10% of an edit themselves instead of re-prompting 'a little less'.",
+      "sourceName": "The Neuron",
+      "sourceUrl": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/",
+      "author": "Corey Noles",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "imageUrl": "https://cdn.theneuron.ai/adobe-copilot-cowork-claude-featured.png",
+      "imageAlt": "Adobe tools shown inside Microsoft Copilot Cowork and Claude interfaces",
+      "tags": [
+        "Adobe",
+        "Copilot Cowork",
+        "Claude",
+        "connectors",
+        "direct manipulation"
+      ]
+    },
+    {
+      "id": "2026-12-12-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "From checker to teammate: a health-AI design lead's four agents cut 36 clinical flows from two weeks to four days",
+      "excerpt": "A five-step adoption ladder shows why using AI only to review hand-made work is a trap.",
+      "summary": [
+        "Zara Soltani, lead product designer on a health AI assistant, describes her team moving from using AI as a checker to working with it as a teammate. She proposes a five-step ladder (AI-curious, AI-assisted, AI as checker, AI as teammate, agent workflows) and argues the key line falls between steps three and four, where the process itself is redesigned. Her setup used four agents with the full clinical documentation as context: a Researcher, an Architect, a Builder working in Figma via MCP, and a Critic auditing for overload and accessibility.",
+        "Redesigning 36 health-data entry flows, which she estimates would have taken two weeks for a first draft, took about four days, and stakeholders chose between variations instead of running revision rounds. She draws on the Technology Acceptance Model, Rogers and Schön to explain the slow shift, and stresses the caveats: one product, self-reported estimates, a few months, and unusually complete documentation, which she calls infrastructure for agents."
+      ],
+      "whyItMatters": "If agents draft the work, keeping rules and decisions written down and current becomes part of the design job, and teams need time to learn it.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/from-checker-to-teammate-what-changes-when-a-design-team-goes-ai-native-49f2c8f76f26",
+      "author": "Zara Soltani",
+      "publishedAt": "2026-12-11T17:48:59Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*QHVE6QqRRvcM95SG_Pjj5w.png",
+      "imageAlt": "Illustration of a designer working with AI on wireframes",
+      "tags": [
+        "AI-native teams",
+        "DesignOps",
+        "agents",
+        "healthcare",
+        "case study"
+      ]
+    },
+    {
+      "id": "2026-12-12-ai-ux-process-02",
+      "topic": "ai-ux-process",
+      "headline": "Prototype in code, test three key tasks: a designer's workflow for AI prototypes built on the real design system",
+      "excerpt": "Clickable Figma prototypes give way to coded ones, and long test plans to a few core tasks.",
+      "summary": [
+        "Product designer Maksym Cherkashyn lays out the process he now uses instead of Figma prototypes: open a copy of the product's frontend in Claude Code or Cursor so the AI sees the real components and tokens, build the prototype on the design system, review it as a designer for hierarchy, density, copy, edge cases and error states, test it with real users, then either rebuild final screens in Figma or hand the code to development.",
+        "He argues coded prototypes behave like the product, so users can type, scroll and recover from mistakes, and tests reveal more. Because AI no longer has a frontend developer quietly fixing gaps, the design system must be complete, consistent between Figma and code, built with auto layout and documented for machines. With prototypes cheap, he swaps 20-step test plans for the few key tasks people actually come for."
+      ],
+      "whyItMatters": "When testing a coded prototype costs hours rather than days, research can move earlier and happen more often, as long as a designer still reviews what the AI built.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/stop-prototyping-in-figma-a-practical-ai-workflow-for-product-designers-23ca4e67f92d",
+      "author": "Maksym Cherkashyn",
+      "publishedAt": "2026-12-11T17:48:53Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*UsVJcaCdGeZgB2ReP5pNeg.png",
+      "imageAlt": "A complex Figma prototype with dozens of connected frames",
+      "tags": [
+        "prototyping",
+        "usability testing",
+        "design systems",
+        "Claude Code",
+        "workflow"
+      ]
+    },
+    {
+      "id": "2026-12-12-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Product design as negotiation: friction never disappears, so decide who pays for it",
+      "excerpt": "UX Magazine argues the designer's job is mapping a system of interests, not simply siding with the user.",
+      "summary": [
+        "In a UX Magazine essay, Pavel Bukengolts draws on his years at Tennessean.com and on YouTube's mid-roll ads to argue that product design is a negotiation among viewers, creators, advertisers, compliance teams and engineers. Friction rarely goes away; it moves. He urges designers to separate goals, user needs, constraints, preferences and solutions dressed up as requirements ('we need a popup'), and to test which technical constraints are real.",
+        "Good negotiation, he says, often finds a third option rather than a midpoint: GitHub's 2FA rollout reached nearly 95% enrollment while support tickets fell by a third, after investing in enrollment and recovery UX. Some floors, like safety, informed consent and required accessibility, aren't negotiable; only the path to meeting them is. He also warns against inflated accessibility ROI maths and suggests concrete measures per stakeholder instead."
+      ],
+      "whyItMatters": "Framing trade-offs by who pays for the friction gives designers a sharper way to argue with stakeholders than 'advocating for the user'.",
+      "sourceName": "UX Magazine",
+      "sourceUrl": "https://uxmag.medium.com/product-design-and-the-art-of-negotiation-c86c1c332895",
+      "author": "Pavel Bukengolts",
+      "publishedAt": "2026-12-10T08:54:37Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*WGH7FyFiUMJtYKyYS3aP_g.png",
+      "imageAlt": "Conceptual cover illustration about negotiation in product design",
+      "tags": [
+        "design practice",
+        "stakeholders",
+        "trade-offs",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "2026-12-12-ux-design-02",
+      "topic": "ux-design",
+      "headline": "Smashing on blending UI styles: what skeuomorphism, flat, neumorphism and Liquid Glass each get right",
+      "excerpt": "A Smashing Magazine piece argues no visual style has died; mixing them carefully works best.",
+      "summary": [
+        "Smashing Magazine traces interface styles from skeuomorphism through flat design, neumorphism and glassmorphism to Apple's Liquid Glass, which arrived with iOS 26 in September 2025 and has since gained controls for adjusting transparency and visual density after user feedback. Author Soumyo Chaki argues none of these styles is fully obsolete and that each solved some problems while creating others.",
+        "Neumorphism, for example, stalled mainly because its low-contrast treatment made buttons and text hard to see, which is why accessibility runs through the piece. The article compares the styles side by side and closes with guidance on combining elements from several of them to build more engaging interactive experiences without sacrificing clarity or contrast."
+      ],
+      "sourceName": "Smashing Magazine",
+      "sourceUrl": "https://www.smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+      "author": "Soumyo Chaki",
+      "publishedAt": "2026-12-11T08:00:00Z",
+      "imageUrl": "https://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
+      "imageAlt": "Smashing Magazine article illustration about interface design styles",
+      "tags": [
+        "visual design",
+        "Liquid Glass",
+        "neumorphism",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "2026-12-12-ai-news-01",
+      "topic": "ai-news",
+      "headline": "OpenAI launches GPT-6.3 Astra with native audio and video and a 'persistent' mode that works for over a day",
+      "excerpt": "Less than a month after 6.2, Astra 6.3 runs 25% faster, costs less per task and can work autonomously for hours.",
+      "summary": [
+        "OpenAI has released GPT-6.3 Astra, successor to GPT-6.2 Astra, which shipped less than a month ago. It processes audio and video directly as tokens instead of relying on transcripts and still frames, runs 25% faster in the API, and gives ChatGPT Plus, Pro and Business subscribers triple the usage allowance. A new persistent mode in Codex and the Responses API lets it work on one request for hours, sometimes over a day; in internal tests it lifted solved math research problems from 67.3% to 78.5%.",
+        "Artificial Analysis ranks it second on its Intelligence Index with 64 points, behind Claude Fable 5.2 (65), at roughly a quarter of the cost per task. Persistent mode gave mixed results there, costing three times as much as Max with small or negative gains outside coding, and Astra's hallucination rate on AA-Omniscience rose five points to 64%. OpenAI says product teams use it from concept to prototypes and narrated demos."
+      ],
+      "whyItMatters": "Agents that run for a day change the interaction model from chat turns to delegated jobs, so products need progress, check-in and result-ready states designed for long waits.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-11T20:45:53Z",
+      "featured": true,
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63-1200x707.png",
+      "imageAlt": "GPT-6.3 Astra launch graphic",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "models",
+        "long-running agents",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "2026-12-12-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Anthropic raises its automated AI research risk to 'uncertain' after internal Model 7 crosses a warning threshold",
+      "excerpt": "Models are starting to ship production-ready improvements on their own; next flagship pretraining slips to January.",
+      "summary": [
+        "In an updated risk report, Anthropic says observed progress from its internal Model 7, not just forecasts, shows AI research automation has crossed its warning threshold, so it raised the catastrophic-risk rating for automated AI research from 'low' to 'uncertain'. The company says it has seen the first cases of models building a production-ready improvement end to end, and that no leading developer can yet stop the best-equipped attackers from stealing model weights.",
+        "Alignment risk stays formally 'low' but has risen since August. Anthropic is delaying pretraining of its next flagship model until January, while smaller research, experimental runs and post-training continue, and it is testing a 14-day wait before researchers can use new flagship models for capability work. It also expects at least one other lab to reach the threshold soon."
+      ],
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-11T12:29:30Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/rd_science_explosion_AI-1200x678.png",
+      "imageAlt": "Illustration of an explosion of AI-driven scientific research",
+      "tags": [
+        "Anthropic",
+        "AI safety",
+        "Model 7",
+        "risk report"
+      ]
+    },
+    {
+      "id": "2026-12-12-ai-news-03",
+      "topic": "ai-news",
+      "headline": "Alibaba's Qwen-SVG writes images, animation, subtitles and sound as editable code in one browser-ready file",
+      "excerpt": "Every element of a Qwen-SVG scene stays editable, but no benchmarks or model details have been shared yet.",
+      "summary": [
+        "Alibaba's Qwen team has unveiled Qwen-SVG, a model that generates media as code rather than in hidden numerical representations. It draws scenes with SVG paths, shapes and gradients, animates them with SVG or CSS keyframes, keeps text editable or traces calligraphy as paths, and turns photos into vector graphics. Named groups keep objects and their parts together in the code, so a guitar's strings can be found and changed directly.",
+        "For sound, the team built CodeAudio, which represents speech, effects and music as sums of cosine waves per time window and is decoded in the browser; a 73,000-sample speech clip fits in 107 lines. The report covers nine tasks, from text-to-animation to animating a photo with sound. Alibaba hasn't published benchmarks, model size, training data or a release of the model itself."
+      ],
+      "whyItMatters": "Generated output that stays as structured, named, editable code is far easier to hand off and tweak than flat pixels, a direction worth watching for design tooling.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "author": "Jonathan Kemper",
+      "publishedAt": "2026-12-11T17:47:29Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
+      "imageAlt": "Vector illustration of a butterfly generated by Qwen-SVG",
+      "tags": [
+        "Alibaba",
+        "Qwen",
+        "SVG",
+        "generative media",
+        "open research"
+      ]
+    },
+    {
+      "id": "2026-12-12-must-watch-01",
+      "topic": "must-watch",
+      "headline": "ustwo panel: what a design system needs before AI agents can build from it, with Fin, Remitly and Savills",
+      "excerpt": "Design-system leads on making their rules machine-readable, and who reviews the work when AI writes most of the code.",
+      "summary": [
+        "Recorded at ustwo's Shoreditch studio, this panel starts from the premise that agents can turn a prompt into a working interface in minutes, but getting designers, engineers and AI to build from one system, and trust the output, is much harder. Domingo Widen (Fin), Kostas Penlidis (Remitly) and Amelia Marriott (consultant working with Savills), moderated by ustwo's Kim Lawrie, discuss what a design system needs before AI can use it well and how brand, trust and accessibility shape the approach.",
+        "The core argument: an agent is only as good as the design system it reads, and rules that are inconsistent or live only in people's heads get repeated in every screen at speed. In ustwo's write-up, Marriott notes AI only knows what is written down, Penlidis describes using agents to fix 12,000 theme inconsistencies that then had to be reviewed across teams, and Widen describes checking whether AI uses the system at the right moment."
+      ],
+      "whyItMatters": "An hour of practitioners on the unglamorous part of agentic design: documentation, review at scale and quality measures for AI-built UI.",
+      "sourceName": "YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=WXw_hqNixIY",
+      "author": "Domingo Widen, Kostas Penlidis, Amelia Marriott, Kim Lawrie",
+      "publishedAt": "2026-11-27T12:00:00Z",
+      "durationMinutes": 61,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/WXw_hqNixIY/maxresdefault.jpg",
+      "imageAlt": "Thumbnail for ustwo's panel on agentic design systems and the role humans play",
+      "tags": [
+        "design systems",
+        "agents",
+        "panel",
+        "ustwo",
+        "Fin",
+        "Remitly"
+      ]
+    }
+  ]
+}
