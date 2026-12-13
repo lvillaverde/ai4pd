@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T07:35:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-13-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Claude desktop tests a 'Merge Chat and Code' option: one composer with Chat, Local, Cloud and SSH modes",
+      "excerpt": "A beta 'new look' in Claude's Mac app folds coding sessions into the same composer as everyday chats; Anthropic hasn't announced it.",
+      "summary": [
+        "TestingCatalog found a 'Merge Chat and Code' toggle in the account menu of Claude's macOS desktop app, inside a 'New look' section labelled Beta. Turned on, the home screen shows a single composer with a mode dropdown (Chat by default, plus Local, Cloud and SSH), a project-or-folder picker and the model selector, so a chat and a Claude Code session start from the same box instead of separate tabs.",
+        "The redesign also reorganises the sidebar into pinned chats, draggable Sections for chats and docs, and entries for Scheduled, Projects, library, Explore and Search. Some Claude Duet users switched back because the new look hid Duet, and when people return to the old layout the app asks what went wrong. Anthropic has not said when or for which plans it would ship; OpenAI has been making similar moves by folding Codex into the ChatGPT desktop app."
+      ],
+      "whyItMatters": "Merging chat and agentic work into one composer with an explicit mode switch is a pattern any product adding agents to an existing assistant will face: where the mode lives, what the default is, and how to let people opt out.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/",
+      "author": "Alexey Shabanov",
+      "publishedAt": "2026-12-12T23:41:24Z",
+      "featured": true,
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Screenshot-2026-12-13-at-00.04.15.png",
+      "imageAlt": "Claude desktop app in dark mode with a redesigned sidebar and a composer whose mode menu lists Chat, Local, Cloud and SSH",
+      "tags": ["Anthropic", "Claude", "Claude Code", "desktop app", "composer", "leak"]
+    },
+    {
+      "id": "2026-12-13-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "How Codex's Persistent Mode works: an infinity toggle in the model picker, a token-free 'Resting' state and /goal commands",
+      "excerpt": "OpenAI explains how GPT-6.3 Astra keeps iterating on a goal for hours, pausing between checks without spending tokens.",
+      "summary": [
+        "OpenAI has published guidance on Persistent Mode, the long-running option that arrived with GPT-6.3 Astra. Instead of prompting step by step, people describe the outcome, the constraints and the checks that prove the work is done; Codex then keeps refining on its own, can answer questions mid-run and return to the task, and sits in a 'Resting' state that uses no model tokens between checks. Examples include migrating a React Native app to native Kotlin and Swift and watching a shared page for new review comments.",
+        "The mode is off by default: enabling it in Settings adds an infinity icon to the model picker, after which the picker reads 'Persistent' and reasoning effort is locked. The /persistent and /goal commands start it, and /plan first asks clarifying questions and drafts measurable success criteria. OpenAI warns that runs can use far more tokens and hit usage limits sooner, and normal permissions and approvals still apply."
+      ],
+      "whyItMatters": "Long-running agents need a goal-and-done-criteria input, a visible idle state and clear cost warnings; this is a concrete reference for how to present all three.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-12T18:41:18Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+      "imageAlt": "White OpenAI logo over dimmed lines of code on a dark blue background",
+      "tags": ["OpenAI", "Codex", "GPT-6.3 Astra", "long-running agents", "goals"]
+    },
+    {
+      "id": "2026-12-13-ai-agents-ux-03",
+      "topic": "ai-agents-ux",
+      "headline": "Gemini Notebook moves its chat to Gemini 4 and adds a switch to keep answers grounded only in your sources",
+      "excerpt": "Google reports 93% fewer hallucinations in its own tests and lets every user turn web search off entirely.",
+      "summary": [
+        "Google's Gemini Notebook (the renamed NotebookLM) now runs chat on Gemini 4 reasoning models for Google AI subscribers. In Google's internal NotebookBench tests, Gemini 4 answers were preferred nearly 9 times out of 10 over Gemini 3, total hallucinations fell 93%, citations appeared 21% more often, and answers finished 13% faster. For notebooks with up to 600 sources it splits a hard question into targeted sub-queries and merges the results.",
+        "For all users, a new toggle can disable web search in chat so answers stay inside the uploaded sources; with it on, Notebook searches the web only when asked. Answers also keep generating in the background if the browser or app closes. In the coming weeks Google will route quick follow-ups to faster paths and reserve heavier reasoning for hard prompts, which it says can make the first answer start up to 40% sooner. All figures come from Google's own testing."
+      ],
+      "whyItMatters": "A plain 'only my sources' switch is a simple, legible way to give people control over where an assistant's answers come from in knowledge-heavy work tools.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/gemini-notebook-gets-gemini-4-with-93-fewer-hallucinations/",
+      "author": "Erin",
+      "publishedAt": "2026-12-12T20:41:19Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/02_Quality_Preference_and_Accura.width-1200.format-webp.webp",
+      "imageAlt": "Gemini Notebook chart showing Gemini 4 preferred 9 in 10 times and drops in factual errors versus the previous model",
+      "tags": ["Google", "Gemini Notebook", "NotebookLM", "grounding", "citations"]
+    },
+    {
+      "id": "2026-12-13-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "UX is now about what the machine is allowed to do: a series finale on boundaries, sign-off and users' sense of control",
+      "excerpt": "Tushar Deshmukh closes his ten-part series by arguing designers now own an AI system's permissions, limits and reversibility.",
+      "summary": [
+        "In the last instalment of his 'Designing the Machine' series for UX Magazine, Tushar Deshmukh argues that the unit of design has moved from screens and flows to behaviour: what a system may decide on its own, where it must stop, and how quickly a person can reverse what it did. He asks teams to write down explicitly which actions an agent can take autonomously and which need human sign-off, and to pull explainability requirements, such as those for high-risk systems under the EU AI Act, into product requirements.",
+        "His yardstick is self-efficacy: good AI design should keep people's accurate sense of their own ability to act, avoiding both blind deference and reflexive distrust. The ten failure modes covered across the series, including fabrication, simulated empathy and opacity, all erode that sense. He also urges designing the failure and recovery path as carefully as the happy path, because one visible mistake can wipe out years of trust."
+      ],
+      "whyItMatters": "Write an explicit autonomy map for each agent (acts alone / needs approval / never) and design its recovery path with the same care as the success path.",
+      "sourceName": "UX Magazine",
+      "sourceUrl": "https://uxmag.com/articles/the-machine-we-chose-to-build",
+      "author": "Tushar Deshmukh",
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "imageUrl": "https://uxmag.com/wp-content/themes/genesis-sample/static/generated-images/the-machine-we-chose-to-build-featured.jpg",
+      "imageAlt": "UX Magazine title card reading 'Designing the Machine, Part 10' with a red AI badge",
+      "tags": ["autonomy", "human oversight", "trust", "error recovery", "EU AI Act"]
+    },
+    {
+      "id": "2026-12-13-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Midjourney V9 rolls out with paragraph-length text, diagrams, a Thinking mode and a live-preview web editor",
+      "excerpt": "All users move to V9, which follows longer prompts, adds a 4K upscaler and a face-consistent editing model, and shares folders.",
+      "summary": [
+        "Midjourney is switching everyone to V9, a new image model that handles much longer and more complex prompts with finer detail. It can now render typography, including whole paragraphs, and simple diagrams, and adds a Thinking mode for harder requests. A new editing model keeps faces and characters consistent across scenes, and a 4K upscaler replaces the 2K one while staying closer to the original.",
+        "The web app was redesigned too: images preview live as you type in the prompt bar, creation and organisation happen in one view, and folders can be shared in collaborative workspaces. New --tile x and --tile y parameters repeat a pattern in one direction. Existing personalisations, moodboards and style references should keep working, and users can switch back to V8.2 or the old interface. The report relies on Midjourney's announcement and gives few details on Thinking mode."
+      ],
+      "whyItMatters": "Readable text and diagrams make image models more useful for UI mockups and marketing visuals, and live prompt preview is a pattern worth noting for any generative interface.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-11T19:43:33Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2024/09/midjourney_logo_of_a_sailing_boat_wireframes_with_blue_lines-Midjourney.png",
+      "imageAlt": "Midjourney's sailing-boat logo drawn as glowing blue wireframe lines on dark water",
+      "tags": ["Midjourney", "image generation", "typography", "generative UI"]
+    },
+    {
+      "id": "2026-12-13-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "Every blocker is a tool you haven't built yet: a designer's ten micro tools, from a component inspector to a migration map",
+      "excerpt": "Instead of one 'company brain', a startup designer built small Claude-made tools for each step that kept slowing them down.",
+      "summary": [
+        "Matan Rosen describes joining a stealth cybersecurity startup, spotting a broken switch component on day one, and asking Claude to fix it. Claude returned a plausible before-and-after of just two states, while the real component had hover, focus, disabled and light and dark variants. That gap led to Component Inspector, now in the team's main repo: it shows any design-system component in every theme, size and state, compares versions side by side or with a crossfade slider, and links the Linear ticket, pull request and Storybook entry.",
+        "A second tool, a migration map, has Claude scan the product for every place a component appears, propose a variant for each and flag risky overrides or hard-coded values; the designer decides, and Claude packages the changes into a pull request for a developer to review. Rosen built ten such tools in two months, split between exploring ideas and validating detail, and argues that broad company-knowledge assistants suit specs and summaries, while fine design work needs narrow, purpose-built tools."
+      ],
+      "whyItMatters": "A practical model for design teams: turn each recurring review or migration chore into a small AI-built tool that keeps the designer as the decision-maker.",
+      "sourceName": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb",
+      "author": "Matan Rosen",
+      "publishedAt": "2026-12-13T00:33:57Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*aaBmjRlPVogmgMD5xcr_Pg.png",
+      "imageAlt": "Sketch of jumbled boxes on the left turning into a neat row of small tools such as a magnifier and a hammer",
+      "tags": ["design systems", "Claude", "workflow", "QA", "migration"]
+    },
+    {
+      "id": "2026-12-13-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Nine services, one nav bar, no hierarchy: how a design lead regrouped an all-in-one app around users' mental models",
+      "excerpt": "A case study on turning a feature-crowded super app into a few experience groups, with a homepage that introduces instead of listing.",
+      "summary": [
+        "Ojone led design for a lifestyle platform combining dating, therapy, travel, car rentals, gifting, a store and payments, with stakeholders who each ranked the features differently. An audit diagnosed 'decision debt': years of adding items to the navigation had left the product without an identity. Rather than redesign screens first, the team grouped features by how users think about them: Well-being (therapy, coaching), Travel (tours, bookings, rentals) and Lifestyle (store, gifting), with dating and the wallet standing alone.",
+        "The homepage changed from an equal-weight dashboard into an introduction that answers what you can do here before where to go. The bottom navigation kept only the destinations people would return to, the wallet moved to a persistent header, and smaller services became homepage shortcuts. Onboarding now reveals the ecosystem gradually, and a single notification feed mixes payments, bookings and matches. The author's lesson: clarity is a leadership act before it is a design act."
+      ],
+      "whyItMatters": "All-in-one work platforms face the same problem: group features by the jobs people recognise, and give navigation seats only to what they open repeatedly.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/unframing-all-in-one-platforms-and-the-problem-with-clarity-73029aff0236",
+      "author": "Ojone",
+      "publishedAt": "2026-12-13T00:24:45Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*X8Xm5N9gfB-Hsi9ZpaOsRw.png",
+      "imageAlt": "Design case study cover listing research, empathizing, brainstorming, defining, architecture and iterating",
+      "tags": ["information architecture", "navigation", "case study", "super apps"]
+    },
+    {
+      "id": "2026-12-13-ux-design-02",
+      "topic": "ux-design",
+      "headline": "Where Booking.com's experiment ideas come from: a 45-person UX lab, support calls, anomalies and a three-part template",
+      "excerpt": "An excerpt from Stefan Thomke's 'The Scientific Mindset' traces how the company kept its testing pipeline full.",
+      "summary": [
+        "In this excerpt from his new book, Harvard Business School professor Stefan Thomke shows how Booking.com fed tens of thousands of experiments a year. Ideas came from an in-house UX lab of 45 researchers running surveys, usability tests, street tests and home visits; from a 24/7 support operation in 43 languages handling about 14 million calls a year; from hotel partners, market research trips, employees' own bookings and past experiments.",
+        "Every team had to start from a falsifiable hypothesis written in three parts: the belief (a change for a specific audience will shift a behaviour), the validation (the metrics that will show it) and the objective (why it helps customers, partners and the business). One example began with an anomaly: lower conversion in Arabic-speaking markets turned out to come from a mobile site that didn't handle right-to-left text, leading to a testable fix."
+      ],
+      "whyItMatters": "A belief/validation/objective template is an easy way to make design decisions testable and to keep research feeding a steady pipeline of experiments.",
+      "sourceName": "UX Magazine",
+      "sourceUrl": "https://uxmag.com/articles/book-excerpt-the-scientific-mindset",
+      "author": "Stefan Thomke",
+      "publishedAt": "2026-12-09T12:00:00Z",
+      "imageUrl": "https://uxmag.com/wp-content/themes/genesis-sample/static/generated-images/book-excerpt-the-scientific-mindset-featured.jpg",
+      "imageAlt": "UX Magazine title card reading 'Book excerpt: The Scientific Mindset' with a red AI badge",
+      "tags": ["experimentation", "hypotheses", "Booking.com", "research"]
+    },
+    {
+      "id": "2026-12-13-ai-news-01",
+      "topic": "ai-news",
+      "headline": "UK's AI Security Institute drafts its first technical playbook for frontier labs: monitoring, research transparency, risk files",
+      "excerpt": "Three discussion drafts ask developers for testable safety claims; Anthropic, Google DeepMind and OpenAI commented on earlier versions.",
+      "summary": [
+        "Britain's AI Security Institute has published its first three technical best-practice guidelines for developers of the most capable models, released as discussion drafts. They cover monitoring high-risk internal uses of AI so harmful behaviour can be stopped even if a system tries to evade oversight, transparency about the pace of automated AI research, and documenting risks before critical stages, including naming an accountable executive before a major training run.",
+        "Across all three, the institute asks for clear, testable safety claims backed by evidence and reviewed by independent experts and governments. Anthropic, Google DeepMind and OpenAI gave feedback on earlier drafts, which the institute stresses is not an endorsement, and it says following the guidelines alone does not make a developer safe. The documents are not final and are framed as supporting existing voluntary commitments."
+      ],
+      "whyItMatters": "Expectations for monitoring and documenting AI behaviour are becoming concrete, and they tend to flow down into the oversight and logging features products built on these models need.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-12T17:18:55Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe-1200x670.png",
+      "imageAlt": "Union Jack drawn in neon wireframe lines on a dark background",
+      "tags": ["AI safety", "regulation", "UK AISI", "frontier models"]
+    },
+    {
+      "id": "2026-12-13-ai-news-02",
+      "topic": "ai-news",
+      "headline": "OpenAI, Google and Anthropic draw training data from the same few suppliers, a map of 1,950 deals finds",
+      "excerpt": "An arXiv study names Scale AI and Mercor as the biggest single points of failure in the AI data supply chain.",
+      "summary": [
+        "A preprint on arXiv maps 1,950 supplier relationships among 1,386 companies using public reports, disclosures and technical documents. It finds that OpenAI, Google, Anthropic and Meta rely on a small shared group of data vendors, with Scale AI and Mercor as the largest single points of failure: an outage or tampered data at one of them could hit several competing labs at once.",
+        "The network splits along national lines. US developers lean on independent firms and overseas workers, especially in India, the US and Kenya, while Chinese labs rely mostly on domestic workers and in-house or partly owned suppliers, and the two sides rarely trade directly. The authors suggest shared data may help explain why models are converging. Because the map is built only from public information, it is likely incomplete."
+      ],
+      "whyItMatters": "If the leading models share training data sources, their blind spots and behaviours may overlap, which weakens the idea that switching providers diversifies risk.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-12T12:20:45Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/ai_data_delivery.jpg",
+      "imageAlt": "Illustration of three factories with OpenAI, Google and Anthropic logos piping in streams of books and documents",
+      "tags": ["training data", "Scale AI", "Mercor", "supply chain", "research"]
+    },
+    {
+      "id": "2026-12-13-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Anthropic's Meaghan Choi at uxcon vienna: why design will never be the same, from Claude Imagine to Claude Design",
+      "excerpt": "A design lead on Claude's apps shows how her team decides what to build and when to ship when prototypes are nearly free.",
+      "summary": [
+        "Meaghan Choi, who leads design for Claude's apps at Anthropic, argues that AI is pushing designers across design, product and engineering: deciding what to build, making working versions and judging when something is ready. The old handoff to engineering gives way to a blended, iterative process. Because ideas are now cheap to prototype, the hard part is evaluation, so she treats demos as hypotheses, checks the problem and audience are real, and aims for the smallest useful version.",
+        "She traces how a front-end generation demo, Claude Imagine, became a prototyping tool once it could use the team's design system, and grew into Claude Design, and how the quality bar shifted across releases of the Claude Code desktop app. Designers, she says, should learn scoping, estimation and launch trade-offs from engineers while protecting exploration, simplification, cohesion and fit and finish, to avoid a flood of joyless products. The Q&A covers research, small pods and code review between designers and engineers."
+      ],
+      "whyItMatters": "A rare inside view of how a team building AI products runs its own design process, from deciding what to build to defining 'done'.",
+      "sourceName": "uxcon vienna",
+      "sourceUrl": "https://www.youtube.com/watch?v=na1OyJ3E7Kc",
+      "author": "Meaghan Choi",
+      "publishedAt": "2026-11-13T12:00:00Z",
+      "durationMinutes": 38,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/na1OyJ3E7Kc/maxresdefault.jpg",
+      "imageAlt": "Meaghan Choi speaking on stage at uxcon vienna next to the title 'Design will never be the same'",
+      "tags": ["Anthropic", "Claude Design", "design process", "conference talk"]
+    }
+  ]
+}
