@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T07:20:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-14-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Gemini in Chrome now applies your saved skills on its own, with a per-skill toggle and confirmation before sensitive actions",
+      "excerpt": "Google's Chrome skills update adds reference files, chat-built skills and automatic use when a skill fits the page you're on.",
+      "summary": [
+        "Google shipped three changes to skills in Gemini in Chrome, the reusable instruction sets that teach the browser assistant a repeatable task. Skills can now carry reference files next to their instructions, such as a team style guide or a personal brief template. People can build a skill by describing it in chat while Gemini asks clarifying questions. And Gemini can now pick a saved skill by itself when it judges the skill fits the current page and task, for example drafting an email in your own voice or flagging a recipe that clashes with a family's dietary rules.",
+        "Automatic use can be switched on or off per skill, and any skill can still be run by hand with a slash or the plus button. Gemini asks for confirmation before sensitive steps like sending an email or adding a calendar event, and skills are scanned for prompt injection and malicious links before they are saved. Skills can be imported or exported in the SKILL.md format used by other tools. The update is rolling out on Chrome desktop in every region and language where Gemini in Chrome is available; Google does not say how an automatically applied skill is signposted in the UI."
+      ],
+      "whyItMatters": "Letting an assistant decide when to apply saved instructions raises a visibility problem: users need to see which skill fired and why, plus a per-skill switch, or proactive help starts to feel like hidden behavior.",
+      "sourceName": "Google Blog",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "author": "Hafsah Ismail",
+      "publishedAt": "2026-12-10T18:00:00+00:00",
+      "featured": true,
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.width-1300.png",
+      "imageAlt": "Chrome window showing a brand guide PDF with the Gemini side panel asking to save a 'brand-check' skill, with Deny and Allow buttons",
+      "tags": ["Google", "Gemini", "Chrome", "skills", "side panel", "proactive AI"]
+    },
+    {
+      "id": "2026-12-14-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Meta's PSIVal runs personal agents through weeks of simulated life: they fail on judgment, timing and authority, not facts",
+      "excerpt": "Meta Superintelligence Labs' long-horizon benchmark finds even its best agent passes just 27.6% of scenarios, and rarely does so reliably.",
+      "summary": [
+        "Meta Superintelligence Labs published PSIVal, a benchmark that drops personal agents into simulated worlds running for weeks or months instead of scoring single tasks. Version 0 has 37 scenarios, such as managing a youth soccer team across 14 households for three months, coordinating care for a 78-year-old parent where family members hold different decision rights, and keeping a house comfortable from the vague goal 'keep it comfortable.' Simulated relatives, doctors and contractors have their own schedules and partial visibility, and the clock keeps moving while the agent thinks.",
+        "The strongest model, Muse Wonder Full, passed 27.6% of rollouts at about $23 each and solved only 5.4% of scenarios in all five tries. Meta says models rarely missed a fact or a calculation; they failed on judgment: treating silence or a vague reply as consent, waiting for approval already given, skipping checks, dropping follow-ups and leaking private details. Scoring penalizes asking the same question twice and counts the user's attention as a cost. Meta stresses it is a research eval, held out from training, and not a description of shipped Muse features."
+      ],
+      "whyItMatters": "Treat user attention as a budget: make agents check existing answers before asking again, never read silence as a yes, and log who has authority to approve what, because those are the failures that break trust over long-running work.",
+      "sourceName": "Meta AI Research",
+      "sourceUrl": "https://research.meta.ai/blog/psival",
+      "author": "Meta Superintelligence Labs",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "imageUrl": "https://research.meta.ai/articles/psival/hero/blog-header-light-v2.webp",
+      "imageAlt": "Abstract line illustration of looping blue wireframe orbits with small arrowheads, spiraling around an open center over a softly speckled background",
+      "tags": ["Meta", "personal agents", "benchmarks", "consent", "long-horizon", "trust"]
+    },
+    {
+      "id": "2026-12-14-agentic-design-02",
+      "topic": "agentic-design",
+      "headline": "Management science for agent teams: separate the judge, limit peer chatter and match the org chart to the task",
+      "excerpt": "Stanford and Northeastern researchers borrow decades of organization research to make multi-agent systems more reliable.",
+      "summary": [
+        "Researchers from Stanford and Northeastern, including Christopher Manning, launched 'Agent Management Science' through the Agent Sciences Research Initiative, arguing that teams of AI agents hit the same problems as human organizations: groupthink, bad handoffs and learning from noise. Their showcase is a math system with separate explorer and prover teams and an independent judge; on the 23 hardest ArXivMath problems it solved 78%, against 35% for agents working independently and 57% for the coupled prover team alone.",
+        "Other experiments put numbers on familiar management lessons. Agents that read each other's work every turn agreed on the same wrong answer three times as often (33% vs 11%). A design, build and test pipeline handled edge-case bugs that a flat loop missed entirely. Only 22% of 'winning' prompt edits still beat their predecessors when re-tested, a winner's curse. The team says no single structure fits every task, and that these are early findings from a research program rather than settled rules."
+      ],
+      "whyItMatters": "When a product shows several agents at work, design the org chart visibly: give each agent a named role, show a separate reviewer that checks the work, and surface handoffs rather than one blended stream of activity.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "author": "Tomislav Bezmalinović",
+      "publishedAt": "2026-12-13T10:41:16+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg",
+      "imageAlt": "Collage of retro computers and robot-like agent blocks connected by arrows, meeting around a circuit-board table beside a brain and a magnifying glass",
+      "tags": ["multi-agent", "orchestration", "research", "Stanford", "handoffs"]
+    },
+    {
+      "id": "2026-12-14-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Figma's agent now wires prototypes: describe the flow and it adds the connections, rewires buttons and builds interactive variants",
+      "excerpt": "Figma's December 10 release lets designers prototype by prompt on the canvas and apply team motion variables to transitions.",
+      "summary": [
+        "Figma's latest release brings prototyping to the Figma agent. Designers select frames, describe the path a user should take, and the agent adds the connections and interactions, which can then be checked in the Prototype tab and tested in preview. A new 'Prototype with agent' button in the Prototype tab starts the same flow. The agent can also rewire a specific interaction, such as pointing a button at a different screen, and build interactive component sets with variants, like a toggle that switches state when clicked.",
+        "It can also apply a team's easing and timing variables to transitions, so motion stays consistent with the design system. Figma's release note pairs the feature with working with external agents through its MCP server and finer creative controls. Prototyping with the agent is available on Starter, Professional, Education, Organization and Enterprise plans, and every prompt draws on AI credits. Figma's help documentation in some languages still listed the capability as coming soon at publication."
+      ],
+      "whyItMatters": "Interaction wiring is the tedious half of prototyping; when an agent does it from a description, the designer's job shifts to reviewing flows and naming motion tokens the agent can reuse.",
+      "sourceName": "Figma Help Center",
+      "sourceUrl": "https://help.figma.com/hc/en-us/articles/24004778051479-Make-interactions-with-AI",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "imageUrl": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format",
+      "imageAlt": "Figma logo and wordmark on a lilac background",
+      "tags": ["Figma", "prototyping", "Figma agent", "motion", "design systems"]
+    },
+    {
+      "id": "2026-12-14-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "'User research without the user': why synthetic participants and AI moderators hand your own assumptions back to you",
+      "excerpt": "A UX Collective essay argues AI interviews miss the off-script moments where the real findings hide, and says where they still help.",
+      "summary": [
+        "Dan Maccarone takes aim at two kinds of AI research now being sold: synthetic users, invented participants that answer by pattern-matching training data, and AI moderators that interview real people without a researcher in the room. He cites work showing AI moderation costs about a fifth of a human interview and scales to hundreds of sessions, but argues both approaches are built to agree. He points to NN/g tests where synthetic participants gave shallow answers and claimed to have finished courses they never took, and to Anthropic research on sycophancy in models trained on human feedback.",
+        "His evidence comes from his own team's in-person interviews about AI and trust. A participant who first gave a stock 'security concerns' answer, given silence, explained that her son's children's hospital lost all records to ransomware, which is why she won't link her money to anything. Maccarone accepts AI is useful for screening, interviews in languages the team doesn't speak, tightly structured feedback and theming thousands of transcripts, but says open-ended discovery still needs a human in the moderator's chair, not just a supervisor."
+      ],
+      "whyItMatters": "Teams adopting AI research tools can split the work explicitly: automate screening, structured surveys and transcript theming, but keep a person running discovery interviews where unexpected stories surface.",
+      "sourceName": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca",
+      "author": "Dan Maccarone",
+      "publishedAt": "2026-12-13T00:26:12Z",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*2wTdax0ET20HKT4nFta0vw.jpeg",
+      "imageAlt": "Line illustration of a woman at a desk lifting the top sheet of a stack of papers to reveal a red question mark",
+      "tags": ["user research", "synthetic users", "AI moderation", "sycophancy", "interviews"]
+    },
+    {
+      "id": "2026-12-14-ux-design-01",
+      "topic": "ux-design",
+      "headline": "How to lose a streak of loyal users: a design teacher uses Duolingo's AI-first turn to show what growth metrics miss",
+      "excerpt": "Two documentaries, two opposite reactions from students: an essay on how product decisions reshape users' relationship with a brand.",
+      "summary": [
+        "Michael Buckley showed his Designing for Mobile students two documentaries about Duolingo: a 2022 CNBC profile of founder Luis von Ahn and a later film on the company's AI-first memo and the backlash. After the first, students described the culture as warm and the users as loyal learners; after the second, they used words like greedy, distrust and betrayed. Buckley recounts the 2025 memo, which accepted 'occasional small hits on quality' for speed, the earlier cuts to contract writers and translators, and users deleting years-long streaks in protest.",
+        "His argument is that people value products for more than features: the people behind them, the values they signal and the communities around them. A learner who finds one nonsensical translation may start doubting everything they have learned, because they cannot verify it. He extends the point to Medium's AI writing app and its voluntary AI disclosure. Buckley does not argue against adopting AI; he argues that framing it as serving the mission rather than announcing an AI-first company matters, and that growth metrics say little about whether trust survives."
+      ],
+      "whyItMatters": "Before shipping an efficiency-driven change, map what users actually value beyond the feature list, and track trust signals such as cancellations and sentiment next to output metrics.",
+      "sourceName": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9",
+      "author": "Michael Buckley",
+      "publishedAt": "2026-12-13T11:18:03Z",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*9OezlyF_W59eR1yX2QD6eQ.jpeg",
+      "imageAlt": "Cartoon owl skeleton sitting in a desert under a 'Repair your streak!' message and a streak counter showing zero",
+      "tags": ["trust", "retention", "product strategy", "Duolingo", "case study"]
+    },
+    {
+      "id": "2026-12-14-competitors-01",
+      "topic": "competitors",
+      "headline": "Notion Custom Blocks beta: agents build dashboards, database views and full-screen apps on live workspace data",
+      "excerpt": "Notion opened a beta that lets Notion AI or outside coding agents build interactive blocks that run on your workspace data.",
+      "summary": [
+        "Notion launched Custom Blocks in beta, code-powered tools that run on live Notion data in three forms: a block placed on a page, a custom view added as a database tab, and a full-screen custom page. They can be built by describing them to Notion AI, with coding agents such as Claude Code or Codex, or by hand with Notion's ntn command-line tool and a developer kit. Blocks are deployed as Workers, Notion's developer runtime, and the public API already supports custom blocks and pages.",
+        "Blocks run in a sandbox with the viewer's own permissions, and viewers approve the data access a block declares before it loads; workspace owners control outside network access. The beta needs a Business or Enterprise plan with Workers turned on, creation works on desktop and web only, and building with Notion AI spends Notion credits while Workers are free during the beta. Notion warns users to add blocks only from developers they trust and has not given a general-availability date."
+      ],
+      "whyItMatters": "Work tools are moving from fixed views to agent-built mini-apps, so designers need patterns for permission prompts, provenance (who built this block) and keeping generated interfaces consistent with the host product.",
+      "sourceName": "RuntimeWire",
+      "sourceUrl": "https://runtimewire.com/article/notion-beta-lets-coding-agents-build-interactive-tools-on-live-workspace-data",
+      "author": "RuntimeWire Staff",
+      "publishedAt": "2026-12-08T21:28:06Z",
+      "imageUrl": "https://runtimewire.com/og/notion-beta-lets-coding-agents-build-interactive-tools-on-live-workspace-data.16x9.jpg?v=og2-1hlsh7w",
+      "imageAlt": "A person adjusts a small wooden gate in a rocky stream beside a sign bearing the Notion logo",
+      "tags": ["Notion", "generative UI", "custom blocks", "coding agents", "permissions"]
+    },
+    {
+      "id": "2026-12-14-ai-news-01",
+      "topic": "ai-news",
+      "headline": "Anthropic interviewed 490,000 Claude users: safety is the top request, and many worry about leaning on AI too much",
+      "excerpt": "The AI-led survey across 180 countries found 32% want safer AI first, while design and arts workers report more harm than benefit.",
+      "summary": [
+        "Anthropic's Societal Impacts team ran 15-minute interviews with 490,074 Claude and Claude Code users in 180 countries, conducted by its Claude-based Anthropic Interviewer tool. The most common request was safer AI development (32%), followed by better access (27%); safety requests rose with national wealth while cost complaints rose as wealth fell. Without being asked, 215,038 people raised overreliance on AI, and 62% of them said they had already seen it in themselves or others, often described as losing the ability to think for themselves.",
+        "People were mostly positive about AI in their own lives but described its effect on others as negative more than 80% of the time. Manual and service workers reported the most benefit, while media, design and arts respondents leaned negative by 14 points, rising to 39 points among the self-employed. Participants were self-selected Claude users, so the sample is not representative, and comparisons with Anthropic's 2025 survey are limited because the questions changed."
+      ],
+      "whyItMatters": "Overreliance is now a user-stated concern, not just a researcher's worry, which makes features that keep people thinking, such as showing reasoning, asking for their input and supporting learning modes, a product opportunity.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "author": "Anthony Ha",
+      "publishedAt": "2026-12-13T19:33:17+00:00",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+      "imageAlt": "Smartphone screen showing the Claude logo in front of a backdrop of projected Claude logos",
+      "tags": ["Anthropic", "survey", "overreliance", "AI safety", "user research"]
+    },
+    {
+      "id": "2026-12-14-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Figma's Noah Levin on Dive Club: how Figma builds Figma with code layers, specs and agent prototypes",
+      "excerpt": "A rare look inside Figma's own design team: real crit files, prototyping playgrounds and how they decide what's worth building.",
+      "summary": [
+        "Ridd of Dive Club talks with Noah Levin, Figma's VP of Design, about how two internal changes reshaped the team's process: code layers, which Levin says made agent-driven work multiplayer again, and specs, a living document kept next to the design work on the canvas. Ahead of the recording he asked his roughly 70-person team for recent code-layer examples, and the episode walks through them, including a fully working prototype of the Motion feature's timeline that let designers tune details before launch.",
+        "Chapters cover high-fidelity prototyping and critique, automated playgrounds for product ideas, handoff when prototypes and specs travel together, prompting versus direct manipulation, multiplayer AI prototyping, choosing which ideas to build, and evaluating models to improve agent output. Levin's central point is that making things is no longer the bottleneck; deciding what to make is. The show notes add a live FigJam session, a real Figma crit file and concepts for the new figma.design site."
+      ],
+      "whyItMatters": "It shows how a large design team actually reorganized crit, handoff and idea selection around code prototypes and agents, with concrete artifacts rather than predictions.",
+      "sourceName": "Dive Club",
+      "sourceUrl": "https://www.youtube.com/watch?v=qXQ1WzNxicE",
+      "author": "Noah Levin, Ridd",
+      "publishedAt": "2026-12-09T12:00:00Z",
+      "durationMinutes": 61,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/qXQ1WzNxicE/maxresdefault.jpg",
+      "imageAlt": "Dive Club thumbnail reading 'The new Design Process at Figma' with a portrait of Figma VP of Design Noah Levin",
+      "tags": ["Figma", "code layers", "prototyping", "design process", "podcast"]
+    }
+  ]
+}
