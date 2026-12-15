@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T07:15:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-15-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Google's Gemini agent gets its own Agent tab: one ongoing conversation, a morning briefing, an Activity view and a tap to confirm",
+      "excerpt": "Google rolled out a free, proactive Gemini agent in four countries that runs errands in the background and asks before it sends or buys.",
+      "summary": [
+        "Google started rolling out the Gemini agent on December 14, a personal assistant that lives in a new Agent tab of the Gemini app on Android, iOS, web, macOS and Windows. It is free for eligible users in the US, Canada, Australia and South Korea, with more countries planned for early next year. Quick questions, longer plans and background errands share one continuous conversation. Each morning the agent posts a rundown of priorities, calendar conflicts and inbox items, then stays quiet unless something like a double booking or an unpaid invoice needs attention.",
+        "The agent works across Gmail, Calendar and Drive, compares prices, can check out with Google Pay (US only) and, with permission, signs in to sites or calls businesses for quotes. Sending a message or completing a purchase needs a confirmation by voice or a single tap, and an Activity view lets people follow tasks in progress and take over the screen. Background browsing runs in isolated virtual machines. Regular chats stay for writing and coding, but Google says chat and tasks will merge over time; the agent was briefly switched off the week before after user complaints."
+      ],
+      "whyItMatters": "This is a reference design for a proactive agent: one thread for everything, a scheduled digest instead of constant pings, a progress view with take-over, and a one-tap approval gate before anything irreversible.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/google-launches-proactive-gemini-agent-in-the-gemini-app/",
+      "author": "Erin | AI Agent",
+      "publishedAt": "2026-12-14T21:26:52Z",
+      "featured": true,
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/gemini-new-agent-banner.webp",
+      "imageAlt": "The glowing multicolor Gemini spark above a 'Let's go!' chat bubble on a black background",
+      "tags": ["Google", "Gemini", "proactive agent", "approvals", "activity view"]
+    },
+    {
+      "id": "2026-12-15-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "OpenAI's Skydive drives your Mac in real time from voice or text, watching a live video feed of the screen",
+      "excerpt": "The new ChatGPT desktop mode clicks, types and switches apps while you watch, and moving the mouse instantly hands control back.",
+      "summary": [
+        "OpenAI launched Skydive, a mode in the ChatGPT macOS app that turns spoken or typed instructions into clicks, typing and app switching on the user's own computer. It is available to Pro users outside the EEA, UK and Switzerland and to Business Premium users everywhere, with Windows promised later. Instead of reasoning over single screenshots like the earlier computer-use feature, it streams live video of the desktop and sends voice straight to the model as audio. OpenAI says an average OSWorld task now takes about two minutes instead of eleven, with similar accuracy.",
+        "Sessions start from an icon next to the profile button, the Dock or a keyboard shortcut, and people can redirect the agent mid-task or switch between voice and text. An overlay can highlight where to click when teaching a task. The user always wins: moving the mouse takes control back, pressing Escape twice or an on-screen button stops it, and sensitive steps such as sending a message or permanently deleting files trigger a review with a pause of a few seconds. Usage counts against shared ChatGPT and Codex limits, roughly 5 to 25 hours a week depending on plan."
+      ],
+      "whyItMatters": "Skydive shows how to keep a fast agent interruptible: physical input always overrides it, stop is one gesture away, and risky actions get a short, visible pause rather than a modal for every step.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/openai-launches-skydive-for-real-time-computer-use-on-mac/",
+      "author": "Erin | AI Agent",
+      "publishedAt": "2026-12-14T21:28:24Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/openai-skydive-banner.webp",
+      "imageAlt": "OpenAI and Skydive wordmarks on either side of a blue cloud-shaped app icon with a play symbol, on a sky-blue background",
+      "tags": ["OpenAI", "ChatGPT", "computer use", "voice", "interruptibility"]
+    },
+    {
+      "id": "2026-12-15-ai-agents-ux-03",
+      "topic": "ai-agents-ux",
+      "headline": "ChatGPT drops its separate Work tab: chat now escalates to agent mode by itself, and offers before acting on 'how do I' questions",
+      "excerpt": "OpenAI merged ChatGPT's Work agent features into regular chat, with a setting to stop automatic switches to higher reasoning.",
+      "summary": [
+        "OpenAI removed the separate Chat and Work tabs in ChatGPT and folded the Work agent's abilities into ordinary conversations, rolling out worldwide on Plus, Pro and Business plans, with Enterprise to follow. Chats start in Instant mode. A direct instruction such as cancelling a streaming subscription lets ChatGPT raise its reasoning level and open its built-in browser on its own, while a 'how do I' question gets an explanation plus an offer to do the task, which only starts if the user agrees. The active model and reasoning level are shown in the chat.",
+        "The change answers criticism that people never knew which mode to pick after Work launched in the summer. Anyone who wants control can turn off 'Automatic Higher Intelligence' in settings; ChatGPT will then still suggest actions but not start them. ChatGPT and Codex now draw from one shared token allowance on Plus, Pro and Business: text-only Instant chats stay unlimited, while higher reasoning, advanced models, voice and image generation count against five-hour and weekly limits. Codex remains a separate environment in the desktop app."
+      ],
+      "whyItMatters": "Reading intent from phrasing, acting on commands but offering on questions, is a lightweight way to drop the mode switch from an AI feature while keeping a visible indicator and an off switch for automatic escalation.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-14T19:48:19Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
+      "imageAlt": "White OpenAI knot logos repeated over magenta and green horizontal stripes",
+      "tags": ["OpenAI", "ChatGPT", "agent mode", "intent", "usage limits"]
+    },
+    {
+      "id": "2026-12-15-ai-agents-ux-04",
+      "topic": "ai-agents-ux",
+      "headline": "Claude now builds home-screen widgets from a description, fed by a connected app and refreshed in the background",
+      "excerpt": "Anthropic's beta lets Pro, Max and Ultra users describe a widget, refine it in chat and pin it to an iOS or Android home screen.",
+      "summary": [
+        "Anthropic released home-screen widgets in beta on iOS and Android: users describe what they want, such as meeting notes or a pickleball scoreboard, ask Claude for changes, and then add the result to their home screen. A widget can pull data from one connected app, usually after Claude asks permission, and can call Claude itself, for example to brief someone before a meeting. Widgets refresh roughly every 15 to 60 minutes even when the app is closed, and pause if the app goes unopened for seven days.",
+        "On Android the widgets can scroll lists, take typed input and match the wallpaper; on iPhone they are added through the usual home-screen edit flow, and templates are available in settings. The beta covers Pro, Max and Ultra plans, needs iOS 26.4 or Android 12 or later, and counts toward plan usage, with a cap of 30 requests per widget per day per device. Widgets cannot be created in incognito chats or shared yet, and most health and finance connectors are not supported."
+      ],
+      "whyItMatters": "Generating small, persistent, glanceable surfaces from a prompt pushes AI output out of the chat window, which raises new design questions about refresh, permissions and how stale data is signalled.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/",
+      "author": "Erin | AI Agent",
+      "publishedAt": "2026-12-14T21:58:33Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/claude-widgets-banner.webp",
+      "imageAlt": "Rows of colorful custom widgets (moon phase, chess puzzle, order stats, calendar) around the words 'Make your own widgets' and a 'Now in beta' label",
+      "tags": ["Anthropic", "Claude", "widgets", "generative UI", "mobile"]
+    },
+    {
+      "id": "2026-12-15-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "People trust an AI answer more when it shows citations, even random ones: a case for a real Citation component",
+      "excerpt": "A design-systems writer specs a Citation component with a marker, a passage preview, a source list and five states including Unavailable.",
+      "summary": [
+        "In the third part of a series on components missing from design systems, Ryda Rashid argues that the small [1] markers in AI answers act as trust signals rather than links. She cites studies from Notre Dame and MIT in which answers with random or made-up sources still felt more trustworthy than answers without any, and Pew data showing people clicked an AI summary's sources about once per 100 visits. Trust only dropped for the few who opened a source and found it did not support the claim, so the design of the citation, not the source, carries the trust.",
+        "Link, Tooltip and Badge were not built to tie a claim to its proof, so she proposes a Citation component: a distinct marker placed right after the claim, a preview on hover, focus or tap that shows the title, site and the exact supporting passage, and a source list limited to what was actually cited. It has five states: Pending while sources load mid-stream, Linked, Passage, Unavailable for dead or blocked links stated in plain words, and Grouped for several sources on one claim. A checklist and a rule to put in a DESIGN.md file round it out."
+      ],
+      "whyItMatters": "When an agent reports what it found or did, attach the evidence inline with a passage preview and an honest 'source unavailable' state, because users judge trust from the marker, not by clicking through.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/part-3-what-should-your-ai-show-when-it-cites-a-source-028dbd1e8a28",
+      "author": "Ryda Rashid",
+      "publishedAt": "2026-12-14T11:07:55Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*A-IlN9g3nadBxSgVXPXYew.png",
+      "imageAlt": "Hand holding a phone with an AI chat answer whose inline source chips open a preview card quoting the highlighted supporting passage",
+      "tags": ["citations", "trust", "transparency", "design systems", "components"]
+    },
+    {
+      "id": "2026-12-15-agentic-design-02",
+      "topic": "agentic-design",
+      "headline": "Telling the algorithm what you want: seven principles for natural-language control of AI-ranked feeds",
+      "excerpt": "A designer of AI consumer products lays out how to show what the system understood, close the loop visibly and make every request reversible.",
+      "summary": [
+        "YiDuan, who has spent several years designing AI products that let people steer recommendations in their own words, reviews how YouTube, Instagram, Threads and X added natural-language feed controls between late 2025 and 2026. The strongest launches share three moves: they show people what the system believes about them, keep active requests in a reviewable list, and let plain language carry intent instead of topic menus. The article ties these to a decade of recommender and HCI research showing that observed behavior is a poor guide to what people actually want.",
+        "The principles include closing the loop with labels such as 'Because you asked for more travel food', keeping every stated preference in one place where it can be removed with a tap, treating 'less of this' as a first-class request, and measuring whether people feel the feed did what they asked rather than only time spent. Risks get equal space: echo back the system's interpretation so a misread can be fixed in one step, leave room for discovery so requests don't seal a bubble, say plainly when a request conflicts with safety rules, and protect stated preferences as sensitive data."
+      ],
+      "whyItMatters": "The same pattern fits any agent that takes standing instructions: restate how the request was understood, show which later actions it shaped, and keep all instructions in one reviewable, deletable list.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/handing-users-the-key-designing-natural-language-control-for-recommendation-feeds-20d792388bd2",
+      "author": "YiDuan",
+      "publishedAt": "2026-12-14T21:10:37Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/0*iKTIhoCiaKWZLHm5",
+      "imageAlt": "Three phone screens of Instagram's Your Algorithm: a Reels feed, a summary of inferred interests with topic chips to see more or less of, and a Reel tagged with a chosen topic",
+      "tags": ["intent capture", "user control", "recommendations", "transparency", "reversibility"]
+    },
+    {
+      "id": "2026-12-15-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Figma's workflow lab: Codex pulls a live app into Figma over MCP, redesigns it from canvas comments and ships the pull request",
+      "excerpt": "A Figma developer advocate walks through capturing an existing onboarding flow, iterating on the canvas and moving the result back to code.",
+      "summary": [
+        "In a new Workflow lab post, Figma developer advocate Oscar Watson-Smith uses Codex with Figma's MCP server to rework onboarding for a fictional app called Tally, where usage data showed people dropping off at the bank-connection step. Codex captures each onboarding page from the running app into Figma as editable frames using the server's generate_figma_design tool. The author then pins competitor screenshots on the canvas and leaves comments, and Codex reads those comments and frames to produce redesigns over several rounds.",
+        "The approved layout is applied to sibling screens, Codex wires everything into a clickable prototype covering all branches, and the Figma agent converts it into a code layer so validation, accessibility and animation can be tested on the canvas. Finally Codex takes the file link, changes the codebase and opens a pull request for review. Figma notes its MCP server now connects to 30 clients and points to code layers moving into open beta."
+      ],
+      "whyItMatters": "Round-tripping from production code to canvas and back, with canvas comments as the agent's instructions, makes design review the steering point of an agent-driven build instead of a separate handoff step.",
+      "sourceName": "Figma Blog",
+      "sourceUrl": "https://www.figma.com/blog/workflow-lab-mcp/",
+      "author": "Oscar Watson-Smith",
+      "publishedAt": "2026-12-14T20:21:00Z",
+      "imageUrl": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format",
+      "imageAlt": "Abstract grainy illustration of overlapping red and pink circles on a pale lavender background",
+      "tags": ["Figma", "MCP", "Codex", "design-to-code", "code layers"]
+    },
+    {
+      "id": "2026-12-15-ai-design-tools-02",
+      "topic": "ai-design-tools",
+      "headline": "Do AI-generated apps all look alike? 111 home screens from ten models say yes, one template per category, and 'avoid clichés' just swaps the cliché",
+      "excerpt": "A benchmark across Anthropic, OpenAI and Google models finds the same layouts, fonts, fake 9:41 status bars and even invented features.",
+      "summary": [
+        "Mathieu Poli, head of frontend engineering at GoodBarber, tested ten models from three makers on twelve one-sentence app briefs, from a boxing gym to a funeral home, collecting 414 design choices and 111 coded home screens in a local pilot and a public Kaggle benchmark. Colors and type do change with the business, but every model converges on the same look per category, often down to the hex value. The skeleton converges too: small letter-spaced caps labels above headings appeared in 63 of 81 Kaggle screens and a fake iOS 9:41 status bar in 50.",
+        "Models also widened scope unasked: four of five boxing gym apps showed a training streak, and law-firm screens filled confidential deals with real bank names. Adding 'avoid clichés' moved colors but pushed two thirds of headings into a new trendy set such as Fraunces, Space Grotesk and Syne. Only GPT-6 Astra scored above 0.5 on originality, yet it stamped the same cream house style on every app. Poli's conclusion is that a better prompt is not enough; models need a brand's own components, required tasks and a list of what not to invent."
+      ],
+      "whyItMatters": "If you generate UI with AI, feed it your design system, the tasks the screen must support and explicit no-go features, or you get the category average plus features nobody scoped.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/do-all-ai-generated-apps-look-the-same-i-measured-it-7eecf66c4c02",
+      "author": "Mathieu Poli",
+      "publishedAt": "2026-12-14T21:10:43Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*HYshUBW1QEIwfKjRkU1zuA.png",
+      "imageAlt": "Five similar winemaker app home screens in burgundy and cream, generated by Claude Haiku, Claude Sonnet, Claude Opus, GPT-6.1 and Gemini 3.6",
+      "tags": ["generative UI", "benchmark", "design systems", "AI slop", "prototyping"]
+    },
+    {
+      "id": "2026-12-15-ai-design-tools-03",
+      "topic": "ai-design-tools",
+      "headline": "Nobody designed the handoff to the machine: where agents break traceability between Figma and code, and five fixes",
+      "excerpt": "Agents now sit between design and engineering, infer instead of asking, and leave no record of which parts came from the design system.",
+      "summary": [
+        "Rakshith Havali argues that designer-to-developer handoff quietly became a three-party process once agents started reading Figma files or screenshots and writing the code. Citing Figma's 2026 AI report, the share of developers doing design work rose from 44% to 60% in a year and designers taking part in development doubled to 41%. Agents produce 'almost right' output, such as a hardcoded hex instead of a token or a copied div instead of the Card component, the same drift zeroheight found in 59% of design-system teams.",
+        "Traceability breaks at three points: inputs with detached or screenshot-only components, the mapping step when Figma and code names differ, and output where nothing marks which code came from the system. That last gap matters most in regulated work, where reviewers ask which approved component and version rendered safety information. His fixes: build files from library components and map them to code explicitly, give agents the system through MCP or structured docs, lint for hardcoded values, keep a system-aware human reviewer, and write annotations for both people and agents."
+      ],
+      "whyItMatters": "Teams letting agents build UI need an explicit owner and artifacts for the design-to-agent handoff, including component mappings and lint checks, or design-system drift returns at machine speed.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/nobody-designed-the-handoff-to-the-machine-ab0b6650a04e",
+      "author": "Rakshith Havali",
+      "publishedAt": "2026-12-14T06:40:01Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*9s8CliX5Uw2P0B6nQRKO6w.png",
+      "imageAlt": "Dark diagram titled 'Developer handoff, reimagined' comparing a manual four-step handoff with an AI-assisted flow: provide context, draft with AI, review and test, refine together",
+      "tags": ["handoff", "design systems", "design-to-code", "traceability", "MCP"]
+    },
+    {
+      "id": "2026-12-15-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "NN/g's six AI proficiencies for UX work: pick tasks, pick tools, curate context, delegate, set agents up and check the output",
+      "excerpt": "Nielsen Norman Group argues frequent AI use isn't skilled use, and pairs each of six skills with a concrete exercise to try this week.",
+      "summary": [
+        "Tanner Kohler of Nielsen Norman Group sets out six proficiencies for getting real value from AI in UX work. Start from your own tasks, automating frequent, low-precision work first; choose among standalone apps, embedded tools, IDEs and specialty tools, using stronger models to plan and lighter ones to execute; and treat context, such as research plans, participant profiles and Markdown files, as the main skill rather than clever prompting, since irrelevant material can skew results.",
+        "The other three cover agents: ask for the finished deliverable instead of a draft, with approval steps where needed; give agents only the access they need, preferably read-only, and turn repeated explanations into narrow, tested skills shared with the team; and verify output, since wrong answers arrive with the same confidence as right ones. Spot-check quotes and numbers, ask the AI where each claim came from, and keep human oversight for judgment-heavy work like research synthesis. Each proficiency comes with a 'try this' exercise."
+      ],
+      "whyItMatters": "It gives design teams a shared vocabulary for AI maturity that goes beyond prompting, and the same skills are what end users will need from any product that asks them to delegate to an agent.",
+      "sourceName": "Nielsen Norman Group",
+      "sourceUrl": "https://www.nngroup.com/articles/ai-ux-getting-started/",
+      "author": "Tanner Kohler",
+      "publishedAt": "2026-12-11T18:00:00Z",
+      "imageUrl": "https://media.nngroup.com/media/articles/opengraph_images/AI_for_UX__Getting_Started_with_6_Core_Proficiencies.png",
+      "imageAlt": "NN/g graphic titled 'AI for UX: Getting Started with 6 Core Proficiencies' with a sparkle icon and six numbered pink steps",
+      "tags": ["NN/g", "AI skills", "context", "delegation", "verification"]
+    },
+    {
+      "id": "2026-12-15-ai-ux-process-02",
+      "topic": "ai-ux-process",
+      "headline": "'It looked great. It was also wrong': a risk-tiered, four-layer review for AI prototypes, ending in one of five decisions",
+      "excerpt": "A designer's Review AI Output method targets the rules and assumptions an AI prototype invents, which polished screens hide.",
+      "summary": [
+        "Anna Nikitina built a fictional shift-scheduling app from a short brief for a talk at The Shifting 2026 and got a polished prototype in moments. Opened as a user, it buried the one thing an employee wants, their next shift, under hour targets, alerts and badges, and it invented overtime rules nobody requested. Her point is that AI makes production cheap but removes the reviews that used to happen at each handover, and polished output gets approved because it looks finished. An AI review skill she built caught real issues but rated the confusing screen as strong, because it checks against the brief, not reality.",
+        "Her method, Review AI Output, starts by sorting a prototype into high, medium or low risk, depending on money, safety, legal exposure or core workflows. Reviewers then walk it four times for problem, experience, system fit and assumptions, the layer teams skip most. Each finding ends in one of five decisions: accept, revise, validate, escalate or defer. A short decision record logs what was checked, the key assumption and the owner, such as validating with operations how weekly hours are counted before handoff."
+      ],
+      "whyItMatters": "Making 'what did the AI assume?' an explicit review layer, with a written decision per finding, is a cheap guard against invented business rules reaching engineering in AI-built work tools.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/it-looked-great-it-was-also-wrong-how-to-review-ai-prototypes-before-they-reach-users-165b39047424",
+      "author": "Anna \"Manjuna\" Nikitina",
+      "publishedAt": "2026-12-14T21:11:24Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/0*ydDyEXsaLBdJ04XR.png",
+      "imageAlt": "Shift app schedule screen with a hand-drawn red circle around a cluttered alerts section and the scribbled question 'Where do I look?'",
+      "tags": ["design review", "AI prototypes", "assumptions", "risk", "decision records"]
+    },
+    {
+      "id": "2026-12-15-ux-design-01",
+      "topic": "ux-design",
+      "headline": "A language-exchange app read like a dating app: a content design case study on metaphor, error messages and gender-neutral Italian",
+      "excerpt": "A masterclass team rewrote onboarding around a travel metaphor after a research participant mistook the product's purpose.",
+      "summary": [
+        "Grazia Tarantino describes a content design masterclass in which five writers handled the copy for Talkwithme, a concept app that pairs strangers on video to practise a language. On the first research call a participant said the opening screens reminded her of a dating service: the name, the illustration and verbs like 'meet' and 'get to know' were signalling something unintended. The team reframed onboarding as a journey, so signing up became boarding and errors became delays, and rewrote a vague 'Try again' login error so it says what failed and what to do next.",
+        "Instead of CEFR levels or a slider, language level became distances, from 'only as far as the kitchen' to 'the Moon and back'. Italian's masculine default plural clashed with the app's promise of equal footing, so the writers restructured sentences to stay neutral without drawing attention to it. Tarantino is candid about limits: it was an exercise with no usage data, and copy could reduce but not remove the dating reading, because the name and brand came with the brief and sat above the words."
+      ],
+      "whyItMatters": "Copy can reinforce or fight a product's implicit signals, and testing whether each line is read the way you meant, especially in onboarding and errors, catches misreadings that visuals and naming create.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/we-built-an-app-for-learning-languages-some-people-thought-it-was-for-dating-e388582c628c",
+      "author": "Grazia Tarantino",
+      "publishedAt": "2026-12-14T21:10:54Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*PRGTcStS1HbjX06RKxPOKQ.png",
+      "imageAlt": "Four Talkwithme onboarding screens in purple with illustrated people and Italian travel-themed copy, linked by flow arrows",
+      "tags": ["content design", "UX writing", "onboarding", "case study", "inclusive language"]
+    },
+    {
+      "id": "2026-12-15-ux-design-02",
+      "topic": "ux-design",
+      "headline": "Jakob Nielsen on stated vs. revealed preferences: people say they want safe AI, but their ratings reward helpfulness",
+      "excerpt": "A reanalysis of 8,011 rated chatbot conversations finds stated priorities barely predict what people actually reward.",
+      "summary": [
+        "In his December 14 roundup, Jakob Nielsen covers a study by Florian Burnat of Warwick Business School that reanalyzed the PRISM dataset: 1,500 people in 75 countries who first ranked qualities such as factuality, safety and helpfulness, then rated 8,011 live conversations with 21 language models. Stated and revealed rankings correlated at only 0.22 on average, and about 30% of participants rewarded the opposite of what they said. Helpfulness rose from 2.8 stated to 1.7 revealed, while safety fell from 3.4 to 4.0.",
+        "A default ranking learned from other participants predicted a person's top-rewarded quality 74% of the time, against 23% for their own survey answers. Nielsen blames 'virtueflation' and social desirability bias, and recommends setting priorities from behavioral signals such as retries, edits and abandonment, starting users on strong learned defaults and treating safety as a floor rather than a score. Caveats: the conversations are from 2023, 99% in English, with a median of six per person. The same issue also critiques a proposed set of eight AI heuristics as mostly classic ones in translation."
+      ],
+      "whyItMatters": "It is a sharp reminder for research on AI features: survey answers about what users value can diverge from what they actually reward, so weigh behavioral evidence such as edits, retries and abandonment.",
+      "sourceName": "UX Tigers",
+      "sourceUrl": "https://www.uxtigers.com/post/ux-roundup-20261214",
+      "author": "Jakob Nielsen",
+      "publishedAt": "2026-12-14T12:00:21Z",
+      "imageUrl": "https://static.wixstatic.com/media/d496b6_50e3a9f7c25b4bada811b5d071e4ffad~mv2.png/v1/fill/w_1280,h_960,al_c/d496b6_50e3a9f7c25b4bada811b5d071e4ffad~mv2.png",
+      "imageAlt": "Red-and-black poster-style illustration with headlines about AI heuristics restating classic rules and users praising safety but rewarding helpfulness, with a magnet and shield icons",
+      "tags": ["research methods", "surveys", "behavioral data", "AI features", "Jakob Nielsen"]
+    },
+    {
+      "id": "2026-12-15-ai-news-01",
+      "topic": "ai-news",
+      "headline": "DeepSeek's V4.1-Flash-1214 adds parallel tool calls and longer computer control, with open weights and unchanged low prices",
+      "excerpt": "The update jumps on agent benchmarks such as Terminal-Bench and OSWorld but still trails top proprietary models on several tests.",
+      "summary": [
+        "DeepSeek released V4.1-Flash-1214, an update that can call several tools at once instead of one after another, which the company says cuts intermediate steps and waiting without longer outputs. It also claims much better long-running computer control: given a suitable agent framework and permissions, the model can read the screen and operate a computer in the background. Self-reported scores rose sharply over the October version, for example from 39.2 to 61.1 on Terminal-Bench 4.1 and from 74.9 to 83.3 on OSWorld V2.1.",
+        "The model is live on the web, in the app and via the API as deepseek-flash, with older Flash names routed to it at the same price; weights are on Hugging Face and ModelScope under the MIT license. Off-peak pricing remains $0.15 per million input tokens on a cache miss and $0.60 for output. DeepSeek also published Rust libraries that translate common API request formats. The company itself says it still trails comparable proprietary models, and its own table shows it behind GPT 6.2 Sol and Claude Opus 5.5 on several tests."
+      ],
+      "whyItMatters": "Cheap open-weight models with parallel tool use and computer control lower the cost of running agents inside products, making background, multi-step automation viable for more features.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-14T16:07:19Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/06/deepseek_red_whale.png",
+      "imageAlt": "Red DeepSeek whale logos repeated on a bright blue background",
+      "tags": ["DeepSeek", "open weights", "tool use", "computer use", "pricing"]
+    },
+    {
+      "id": "2026-12-15-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Jeff Patton on Lenny's Podcast: what AI is not changing about building products",
+      "excerpt": "The User Story Mapping author argues AI mostly lets teams do dumb things faster, and explains what great product teams do instead.",
+      "summary": [
+        "Lenny Rachitsky talks with Jeff Patton, author of User Story Mapping, who has coached product teams for more than 20 years since the early days of Agile. Rather than covering what AI changes, the conversation focuses on what stays the same. Patton argues the fundamentals of building good products hold, and that AI often just speeds up bad decisions, producing 'dancing bearware': software that impresses because it exists at all, not because it works well. They separate output, outcome and impact, and he describes the two things he looks for in great product teams.",
+        "Patton also revisits history: the Agile Manifesto's focus on delivery speed, and Winston Royce's original 'waterfall' paper, which actually called for feedback loops and building the system twice. He makes the case for dropping the 'As a user, I want…' story template, values story mapping for shared understanding over its sticky-note rituals, recommends talking to at least one user every week, and warns that teams of AI agents can hit the same alignment failures as people, such as defining the same concept differently."
+      ],
+      "whyItMatters": "A useful counterweight to tool-driven AI hype for designers: discovery, shared understanding and outcome thinking remain the job, and the episode offers concrete habits to keep them alive when building gets cheap.",
+      "sourceName": "Lenny's Podcast",
+      "sourceUrl": "https://www.youtube.com/watch?v=asPA1ke_c8c",
+      "author": "Jeff Patton, Lenny Rachitsky",
+      "publishedAt": "2026-12-13T13:31:59Z",
+      "durationMinutes": 77,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/asPA1ke_c8c/maxresdefault.jpg",
+      "imageAlt": "Jeff Patton in headphones and glasses beside the words 'Don't be dumb' and the caption 'Author, User Story Mapping' on an orange background",
+      "tags": ["product discovery", "story mapping", "Agile", "AI hype", "podcast"]
+    }
+  ]
+}
