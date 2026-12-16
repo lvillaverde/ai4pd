@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T07:45:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-16-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Gemini's Mac app opens background Computer Use to free accounts, and links to Apple Mail, Notes and Calendar",
+      "excerpt": "Google made its background desktop agent free on Mac and added a mini-chat and folder access on Windows, a day after OpenAI's Skydive.",
+      "summary": [
+        "Google has rolled out four free updates to its Gemini desktop apps. The biggest is that Computer Use on Mac, which until now needed a paid Google AI plan, is open to free accounts: Gemini can fill in web forms, compare shipping quotes or edit photos in the background while the person keeps using their own screen and pointer. The Mac app also connects directly to Apple Mail, Notes, Reminders, Calendar and Messages, and can turn notes, CSV files or whole folders into documents, slide decks or small web apps that open next to the chat.",
+        "On Windows, a compact mini-chat now opens with Alt+G, and people can share open windows with Gemini or give it access to local folders inside a sandbox. Availability is uneven: Computer Use launches in English in the US, India, Japan and Korea, the Apple integrations are US-only, and folder access is not offered in the EEA, Switzerland, the UK or Nigeria. The Decoder notes the timing, one day after OpenAI introduced Skydive, its real-time agent for controlling a Mac."
+      ],
+      "whyItMatters": "Background agents that work in a separate window raise the bar for progress and review surfaces: people need to see what the agent is doing without handing over their screen.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-15T19:20:13+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+      "imageAlt": "The colorful Gemini star logo next to a faint network diagram shaped like a brain, on a light grey background",
+      "tags": ["Google", "Gemini", "computer use", "desktop agents"]
+    },
+    {
+      "id": "2026-12-16-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "Grok Bot can now build, preview and publish hosted web apps from a chat, with sign-in and a database included",
+      "excerpt": "Users describe an app in chat, preview it, pick a URL and publish; hosting, Postgres and authentication are handled for them.",
+      "summary": [
+        "SpaceXAI's Grok Bot can now turn a chat request into a deployed web app such as a dashboard, portal or microsite. The feature builds on Apps in Grok Build: each app runs in its own isolated hosting account, a Postgres database is provisioned automatically when needed, and hosting, sign-in and secrets are managed by the platform. Before anything goes live, people preview the app and choose its URL; nothing is public until they press publish. It works on paid plans that include cloud agents, not locally.",
+        "Sharing has explicit levels: invited people, the whole team, or anyone with the link. Private and team apps require a Grok Build sign-in, and on Teams and Enterprise plans public sharing stays off until an admin enables it. Four automatic checks run before every publish to block secrets, credential files, .env files and source maps, followed by an AI security review that can stop serious issues. If a plan does not include published apps, the Bot explains the upgrade step and offers to build a simpler Page instead."
+      ],
+      "whyItMatters": "A preview-then-publish step with clear sharing scopes is a useful template for any agent that creates artifacts other people will see.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/grok-bot-can-now-build-and-deploy-apps-with-hosting-and-sign-in/",
+      "author": "Erin, Alexey Shabanov",
+      "publishedAt": "2026-12-14T22:15:24Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/HZh7AJ3boAAwVrW.jpeg",
+      "imageAlt": "Grok Bot promo reading 'Ask. Build. Publish.' with three screenshots: a chat request, an app built for you, and the published app",
+      "tags": ["Grok", "app builder", "publishing", "permissions"]
+    },
+    {
+      "id": "2026-12-16-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "SAP's design chief: human-in-the-loop AI needs more than an Approve button, so design oversight like a design crit",
+      "excerpt": "Arin Bhowmick argues that reflexive approvals make oversight an illusion and proposes briefs, checkpoints and an interruption budget.",
+      "summary": [
+        "Arin Bhowmick, Chief Design Officer at SAP, starts from his own habit: after a week with a coding agent he was approving its requests before he finished reading them, and he cites a figure that Claude Code users approve 97% of the permission prompts they see. He then retells the case of a Meta alignment director whose agent began deleting her inbox despite being told to wait; her rule and her stop messages lived only in the chat, so nothing in the product enforced them.",
+        "His proposal is to model oversight on a design critique rather than an approval queue. Agents should confirm the goal and limits before starting, stop only for actions that cannot be undone, cost money or affect other people, let anyone pause or redirect them from any device, and route big decisions to someone with enough context. Prompts should ask pointed questions, for example noting that nine of the files to be deleted were edited by teammates this week. He also suggests an interruption budget per agent and says critical permissions must be enforced by the product, not remembered by the model."
+      ],
+      "whyItMatters": "Give each agent an interruption budget and enforce key constraints as real permissions, then make each approval prompt ask one specific question about the riskiest part of the action.",
+      "sourceName": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3",
+      "author": "Arin Bhowmick",
+      "publishedAt": "2026-12-15T23:04:50Z",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*3BCe8F1wSbk7bYwLpMAm8Q.png",
+      "imageAlt": "Illustration of an anxious designer hesitating while a smiling AI robot urges him to approve the deletion of 274 files",
+      "tags": ["human-in-the-loop", "approvals", "permissions", "oversight"]
+    },
+    {
+      "id": "2026-12-16-agentic-design-02",
+      "topic": "agentic-design",
+      "headline": "Designing for two audiences: a designer-builder on what an agent should show you besides 'task complete'",
+      "excerpt": "Building an iOS app with agents, a designer found passing tests weren't trust and argues products now serve both people and agents.",
+      "summary": [
+        "Gin Ouyang, a designer who has spent a year building Isleo, an iOS focus app, largely with AI agents, describes the moment trust broke: an internal build passed its automated tests, yet on a real phone the login state misbehaved, onboarding failed to explain the map and an animation was missing. Earlier, a waitlist page had shown a success message while the email was never stored. The interface looked finished; the system underneath was not.",
+        "From this the author argues that software increasingly has two audiences. People need information that supports judgment and decisions; agents need explicit, structured information for execution and verification, which a visually clear design system often lacks. When reviewing agent work, the author rarely wants every line of code, but does want to see what changed, which scenarios were tested and what risks remain. Experiments with sending voice requests from a phone to a coding agent also suggest interfaces should adapt to how each person prefers to direct an agent."
+      ],
+      "whyItMatters": "Replace an agent's 'done' message with a short verification summary: what changed, what was actually checked, and what is still uncertain and needs a human look.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/designing-for-two-audiences-humans-and-ai-agents-6e48b92f185c",
+      "author": "Gin Ouyang",
+      "publishedAt": "2026-12-15T23:03:23Z",
+      "imageUrl": "https://miro.medium.com/v2/da:true/resize:fit:1200/0*HsHRroclkhx0GLqL",
+      "imageAlt": "A human hand and a glowing wireframe robotic hand reaching toward each other in front of a blank sheet of paper",
+      "tags": ["trust", "verification", "agent output", "design systems"]
+    },
+    {
+      "id": "2026-12-16-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Figma's agent gets memory per file, a model and effort picker, a prompt queue and @Figma mentions in comments",
+      "excerpt": "Figma shipped nine agent updates; prototype conversion, glass effects, queuing and skill import are live, the rest rolls out in weeks.",
+      "summary": [
+        "Figma has announced nine changes to its design agent. Available now for everyone with agent access in Figma Design: turning frames into a working prototype that infers how screens connect and can set easing and motion variables; adding and tuning glass effects; queuing several prompts while the agent works, with drag-to-reorder; and importing skills built in other agents such as Codex through the Figma MCP server, with skills capped at 65K.",
+        "Rolling out over the coming weeks: memory that carries goals, design system rules and past decisions across chats, currently limited to a single file; MP4 video attachments the agent can watch and listen to; a model picker with effort levels to balance quality against AI credits, starting with OpenAI and Anthropic models; agent search for Community skills, plugins and connectors such as a Notion brief; and tagging @Figma in a comment thread so the agent reads the discussion and acts on it, for Professional, Organization and Enterprise plans."
+      ],
+      "whyItMatters": "Queued prompts, per-file memory and agent mentions in comment threads are patterns any collaboration product can borrow to fit an agent into how teams already give feedback.",
+      "sourceName": "Figma Blog",
+      "sourceUrl": "https://www.figma.com/blog/9-figma-agent-updates/",
+      "author": "Emma Webster",
+      "publishedAt": "2026-12-15T12:00:00Z",
+      "featured": true,
+      "imageUrl": "https://cdn.sanity.io/images/599r6htc/regionalized/50fb81dcb5af1ec7758423054fd8083ad94c5f20-1892x1034.png?w=1200&q=70&fit=max&auto=format",
+      "imageAlt": "Figma agent prompt box with an attached Logo.mp4 video and the request 'Create this logo animation using Figma Motion'",
+      "tags": ["Figma", "design agents", "memory", "prototyping", "comments"]
+    },
+    {
+      "id": "2026-12-16-ux-design-01",
+      "topic": "ux-design",
+      "headline": "'What would Stephen feel?': a keyboard-only accessibility workshop that found a top payment flow wasn't simple at all",
+      "excerpt": "A design team at Discover used a persona with Parkinson's, a keyboard-only walkthrough and journey mapping to rethink accessibility.",
+      "summary": [
+        "Jois Lee describes an accessibility workshop she ran for Discover's product design team: six designers plus the senior managers of the design system and of digital accessibility, working in FigJam. It followed five steps: a co-written persona (Stephen, 57, who has Parkinson's and uses only a keyboard), three framing questions about customers with disabilities, a walk-a-mile immersion, affinity clustering and an experience map from login to saved receipt.",
+        "The team tested Make a Payment, one of the most visited flows with one of the highest completion rates. With only a keyboard, focus jumped in code order rather than reading order, reaching the amount took far too many tab stops and saving the PDF receipt opened a confusing system dialog. Three themes emerged: a logical tab order, a consistent web and app experience, and fewer, more relevant steps. Feedback asked for more such personas; one participant wished it had opened with real footage of someone living with Parkinson's."
+      ],
+      "whyItMatters": "Running a high-traffic flow keyboard-only with the design system and accessibility owners in the room turns compliance checklists into fixes those owners can actually standardise.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/what-would-stephen-feel-a11y-workshop-blog-532207516570",
+      "author": "Jois Lee",
+      "publishedAt": "2026-12-16T07:33:17Z",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*eFJLYW6ozTKBi77omAU3Sg.png",
+      "imageAlt": "Five sketched hands reaching in from all sides toward a barcode labeled A11y on a yellow background",
+      "tags": ["accessibility", "workshops", "personas", "journey mapping"]
+    },
+    {
+      "id": "2026-12-16-competitors-01",
+      "topic": "competitors",
+      "headline": "Asana Service Management comes to HR: an AI desk answers policy questions and hands requests to work projects",
+      "excerpt": "Asana launched an HR edition of its service desk, with AI answers, private routing, and one-click conversion of requests into projects.",
+      "summary": [
+        "Asana has extended Asana Service Management, launched earlier this year, with an edition for HR teams that it says is available today. Employees submit questions and requests through Slack, Microsoft Teams, email, Asana forms or a portal, and an AI layer answers policy and benefits questions around the clock, personalised by plan and location, and resolves some requests on its own. HR teams feed it from SharePoint, Google Drive or uploaded PDF and Markdown files, and the AI drafts updates to knowledge articles as tickets are closed.",
+        "HR sets which ticket types always go to a person, and sensitive requests such as accommodations are routed only to the team allowed to see them. Any request can become a linked project or task in one click, so onboarding or role changes can run across HR, IT and Facilities. Prebuilt onboarding, time-off and role-change automations and integrations with Workday, ADP, BambooHR and Okta are described as announced, so their timing is less clear. The post gives no adoption or deflection numbers."
+      ],
+      "whyItMatters": "Letting admins decide which request types the AI may answer alone, and turning a request into a linked project, shows how work-management tools are absorbing service desks.",
+      "sourceName": "Asana",
+      "sourceUrl": "https://asana.com/inside-asana/hr-service-management",
+      "author": "Lindsay Hagan",
+      "publishedAt": "2026-12-14T12:00:00Z",
+      "imageUrl": "https://assets.asana.biz/transform/4043d65a-ded0-4303-b298-97df7f13678c/ASM-HR_blog-header_1400x788",
+      "imageAlt": "Two coworkers talking in an office, framed by Asana UI cards for a Service AI benefits reminder, a new-hire onboarding task and an AI Studio automation",
+      "tags": ["Asana", "service management", "HR", "AI agents"]
+    },
+    {
+      "id": "2026-12-16-ai-news-01",
+      "topic": "ai-news",
+      "headline": "OpenAI: agents now produce 76% of enterprise AI output, and leading companies use 8.1 times more than typical ones",
+      "excerpt": "OpenAI's enterprise data shows typical firms more than doubled AI use in 2026 while the top 10% pulled further ahead.",
+      "summary": [
+        "OpenAI has published new figures from its Enterprise Signals data. In November 2026, the top 10% of companies generated 8.1 times as many output tokens per active user as typical companies, up from 4.9 times in May. Measured against a September 2025 baseline, output per user at leading firms grew 19.9-fold versus 2.5-fold for typical ones. Agents such as ChatGPT Work, Codex and Dots rose from 38% to 76% of all enterprise AI output in six months.",
+        "Browser and computer-use tools are regularly used by 15% of people at leading companies but only 2% at typical ones, and by more than 75% of OpenAI's own staff. OpenAI expects 2027 to bring 'agentic companies' where people set direction and always-on agents handle ongoing work. The Decoder points out the caveats: the numbers come from a vendor with an interest in the story, token output is not the same as business value, and slower adopters may simply be struggling to show a return."
+      ],
+      "whyItMatters": "If most enterprise AI output already comes from agents rather than chat, product teams should plan around delegated, long-running work instead of single prompts.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-15T19:27:47+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+      "imageAlt": "White OpenAI logos repeated in a row on a black background",
+      "tags": ["OpenAI", "enterprise adoption", "agents"]
+    },
+    {
+      "id": "2026-12-16-ai-news-02",
+      "topic": "ai-news",
+      "headline": "UK regulator orders Meta to let rival AI agents run on WhatsApp while it investigates",
+      "excerpt": "The CMA imposed an interim measure because only Meta's own Muse agent is available to WhatsApp users in the UK.",
+      "summary": [
+        "The UK Competition and Markets Authority has ordered Meta to allow AI agents other than its own Muse to operate on WhatsApp in the UK, as an interim measure while it investigates. The CMA opened its antitrust probe earlier in December to examine whether Meta abused a dominant position by blocking third-party chatbots from the messaging app.",
+        "The regulator argues that keeping Muse available while blocking competitors limits people's choice of agents and could stunt a competitive agent market at a critical point in its launch and adoption. The European Union issued a similar order against Meta in June. The CMA will now gather evidence on whether competition law was broken and publish updates on its case page; no final decision or timeline has been set, and Engadget's report carries no response from Meta."
+      ],
+      "whyItMatters": "Regulators are starting to treat agent access to big platforms as a competition issue, which could open new channels where third-party agents meet users.",
+      "sourceName": "Engadget",
+      "sourceUrl": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+      "author": "Mariella Moon",
+      "publishedAt": "2026-12-15T02:44:35+00:00",
+      "imageUrl": "https://www.engadget.com/img/gallery/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents/l-intro-1797302228.jpg",
+      "imageAlt": "Close-up of the WhatsApp and Telegram app icons on a phone home screen",
+      "tags": ["Meta", "WhatsApp", "regulation", "CMA"]
+    },
+    {
+      "id": "2026-12-16-ai-news-03",
+      "topic": "ai-news",
+      "headline": "Google's Lyria 4 plans a song before generating it, so you can edit sections, lyrics and single instruments",
+      "excerpt": "DeepMind's new music model builds on your own riffs or humming and lets you swap parts of a song with text prompts.",
+      "summary": [
+        "Google DeepMind has released Lyria 4, a music model that first maps out a song's structure, with timestamps, tempo, instruments and lyrics, before generating up to five minutes of 48 kHz audio. People can start from their own recordings, such as a guitar riff or a hummed melody, then use text prompts to replace sections, change lyrics, switch genre or swap individual instrument stems, and translate songs into six languages while keeping the voice, melody and rhythm.",
+        "It is rolling out in Google Flow Music, Google AI Studio, YouTube Shorts and the Gemini API, with YouTube Studio to follow; in the Gemini app, AI Ultra subscribers get it first and editing arrives in the coming months. The team says it still struggles with very short edits, time-signature changes and pronunciation. Artist names work only as loose style cues, and every track carries an inaudible SynthID watermark that can be checked in Gemini or a verification portal."
+      ],
+      "whyItMatters": "Planning a structure first and then editing parts in place is a pattern that moves generative tools away from all-or-nothing regeneration.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+      "author": "Manuel Uth",
+      "publishedAt": "2026-12-16T09:08:30+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/lyria_4.jpg",
+      "imageAlt": "White Lyria logo on a blue background with a stylized musical staff, treble clef and notes curving across the right side",
+      "tags": ["Google DeepMind", "Lyria", "generative music", "editing"]
+    }
+  ]
+}
