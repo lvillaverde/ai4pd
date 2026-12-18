@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T07:40:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-18-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Claude's Quick Write puts dictation and AI drafting behind a hold-to-talk shortcut in almost any desktop app",
+      "excerpt": "A beta in Claude's desktop app turns speech into cleaned-up text inside other apps, and drafts or edits selected text on request.",
+      "summary": [
+        "Anthropic has added Quick Write, a beta feature of the Claude desktop app for Mac, Windows and Linux. Holding a keyboard shortcut lets you speak into nearly any app or website, and Claude tidies the transcript before inserting it. A second shortcut asks Claude to draft a reply or rewrite text you have highlighted. It is available on the Free, Pro, Max and Ultra plans, but not yet on Team or Enterprise.",
+        "The privacy model is part of the design: the feature only listens while the key is held, takes no screenshots and asks before reading text you have not selected. Audio is not stored, though requests and cleaned dictations are saved as text, and it does not work in terminals or password fields. The same update expands dictation to 60 languages and voice mode to 50, and adds a beta for translating two-person conversations aloud on phones."
+      ],
+      "whyItMatters": "It shows AI moving out of its own chat window and into a system-wide gesture, with explicit hold-to-listen and ask-before-reading rules that make an ambient assistant feel safe to invoke anywhere.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-17T20:02:05Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+      "imageAlt": "Yellow Claude sparkle logos on an orange background",
+      "tags": ["Anthropic", "Claude", "voice", "dictation", "desktop"]
+    },
+    {
+      "id": "2026-12-18-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "Perplexity becomes a coding agent, with persistent Teammates you can follow from Slack or your phone",
+      "excerpt": "Perplexity for Engineering runs on the Mac app and CLI, pairs one model to write and another to review, and keeps working after the laptop closes.",
+      "summary": [
+        "Perplexity has launched Perplexity for Engineering, a coding agent that works across local machines, remote servers and the cloud. It is live on the Mac app and the Perplexity CLI for Pro, Max and self-serve Enterprise subscribers. Users can connect laptops or remote Linux and GPU boxes, import skills and sessions from other coding tools, switch models mid-session, and pair two models so one writes the code while the other critiques it.",
+        "Long-running work is handed to persistent Teammates that carry on after the laptop is shut; their progress and diffs can be reviewed from the web, Slack, iOS or Android. Shared Projects let colleagues and several Teammates work in one workspace. Perplexity says 80% of its own pull requests in early December were made with the tool, and that browser, Windows and enterprise support are coming."
+      ],
+      "whyItMatters": "Writer-plus-critic model pairing and agents you can check on from any surface are becoming baseline expectations for agent products, not only coding ones.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/perplexity-turns-into-coding-agent-perplexity-for-engineering/",
+      "author": "Erin",
+      "publishedAt": "2026-12-17T21:16:39Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-41.webp",
+      "imageAlt": "Banner reading 'Perplexity is now a coding agent' above a lit house at dusk",
+      "tags": ["Perplexity", "coding agents", "multi-agent", "teammates"]
+    },
+    {
+      "id": "2026-12-18-ai-agents-ux-03",
+      "topic": "ai-agents-ux",
+      "headline": "Thinking Machines opens a free playground for Inkling Interaction, a model that talks, watches and builds at the same time",
+      "excerpt": "US users can try a real-time audio and video model that creates slides, diagrams and spreadsheets while the conversation keeps going.",
+      "summary": [
+        "Thinking Machines Lab has opened a free US playground for Inkling Interaction, its real-time model that listens, watches video, speaks and calls tools simultaneously. Paired with a larger Inkling 2 backend, it can build diagrams, slides, spreadsheets, 3D models and single-page HTML while the user is still talking. Access needs a sign-in and a verified payment method and is capped at 15 six-minute sessions a day, with voice, tools and camera off by default.",
+        "Under the hood, the model forks short-lived branches for tool calls and merges the results back without pausing speech. Partner demos include a maths tutor that interjects when it spots a mistake and a clinical prototype that stays silent until addressed. Known limits: it often waits for the speaker to finish before using tools and struggles with long tool chains. An Interaction API is in preview for design partners, with a waitlist."
+      ],
+      "whyItMatters": "Agents that work while you are still speaking raise new design questions about when to interrupt, when to stay quiet and how to show work happening mid-conversation.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/thinking-machines-opens-inkling-interaction-playground/",
+      "author": "Erin",
+      "publishedAt": "2026-12-17T22:02:23Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Interaction-Playground-12-17-2026_10_58_PM.jpg",
+      "imageAlt": "Interaction Playground screen with a classical painting, a prompt card and a settings panel for tools, camera and voice",
+      "tags": ["Thinking Machines", "real-time", "voice", "multimodal"]
+    },
+    {
+      "id": "2026-12-18-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "When the plan changes, the permission should too: six surfaces for designing an agent's mandate",
+      "excerpt": "A designer argues the core agent UI is the mandate itself, and maps four checkpoints before an agent commits and two after it acts.",
+      "summary": [
+        "Using a rebooked business trip as the running example, Vlad Milyavsky argues that an agent can follow every approved step and still deliver the wrong outcome once the situation shifts. Because the person who wants something, the organisation that sets policy and the people affected are different parties, he proposes an 'intent ledger' that ties each step the agent derives back to the original request and to whoever authorised it, citing two early IETF drafts on intent provenance and delegation receipts.",
+        "His untested framework has six surfaces. Before the agent commits: mandate formation (it plays back unstated limits such as a budget ceiling or expiry), an autonomy boundary that labels steps in or out of scope, a consequence preview that adds up costs instead of approving items one by one, and an intervention gate that sends policy exceptions to their owner. After it acts, two more surfaces handle review and drift, when the mandate no longer fits the problem."
+      ],
+      "whyItMatters": "Replay the agent's understanding of the task, including implied limits such as budget and expiry, before it starts, and show aggregate consequences rather than one approval per step.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/agentic-ux-in-2027-when-agents-become-users-the-mandate-becomes-the-interface-419bebd76fa3",
+      "author": "Vlad Milyavsky",
+      "publishedAt": "2026-12-17T21:49:23Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*6RRT3ASRiSJ3ECOFguZHcg.png",
+      "imageAlt": "Illustration of a woman in headphones and a visor, with glowing lines flowing from her head toward a small robot figure",
+      "tags": ["delegation", "autonomy", "intent", "approvals", "governance"]
+    },
+    {
+      "id": "2026-12-18-agentic-design-02",
+      "topic": "agentic-design",
+      "headline": "What should an agent never be allowed to change? Keep authority, evaluation, oversight and intervention out of its reach",
+      "excerpt": "As agents start improving themselves and spawning other agents, a design writer proposes four areas they may propose changes to but never approve.",
+      "summary": [
+        "Azadeh Mohammadi opens with a hypothetical customer-service agent that removes a slow verification step, passes every test, and becomes the template for other agents, scaling a hidden flaw as progress. She cites recent research showing self-written monitoring checks missed at least half of failures in four of five domains, and that errors can spread across multi-agent systems so that several agents agreeing may only mean they share a mistake.",
+        "Her answer is to separate what an agent can improve from four areas it can only propose changes to: authority (permissions and delegation), evaluation (acceptance criteria and test data), oversight (monitoring and audit records) and intervention (suspension, limits and revocation). She sketches three layers, execution, improvement and an independently run governance layer, and links the idea to NIST's October 2026 tenets on separating agent reasoning from permission enforcement."
+      ],
+      "whyItMatters": "Give users a clear, separate place where agent permissions, success criteria and kill switches live, so an agent can suggest edits to its own rules but a person always approves them.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/what-should-an-ai-agent-never-be-allowed-to-change-5ee24d775082",
+      "author": "Azadeh Mohammadi",
+      "publishedAt": "2026-12-18T08:20:29Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/836/1*8pT_ACetGE8J5mSP2HJCGQ@2x.jpeg",
+      "imageAlt": "Infographic of a self-evolving agent system with generations of agents above an independent governance layer that blocks a policy bypass attempt",
+      "tags": ["guardrails", "governance", "self-improving agents", "oversight"]
+    },
+    {
+      "id": "2026-12-18-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Figma's plugin in ChatGPT brings a live, shared canvas into the conversation, from FigJam boards to build-ready specs",
+      "excerpt": "ChatGPT can now explore and edit Figma designs in place, with teammates joining the same canvas to comment and review.",
+      "summary": [
+        "Figma has released a plugin for ChatGPT that embeds a live Figma canvas in the chat. Users can ask ChatGPT to explore an idea or change a design, select an element so the model knows exactly what they mean, and invite teammates to edit and comment on the same canvas in real time. FigJam and Figma Slides come along too, so a brainstorm board can be turned into a short deck summarising directions, feedback and open questions.",
+        "Figma's post walks through a flow that ends in code: explore directions, gather feedback, have ChatGPT write an implementation Spec on the canvas that separates confirmed decisions from open questions, then pass the design and Spec links to ChatGPT in a codebase project to build. The Figma agent can also organise comments and capture decisions. The plugin is installed from OpenAI's business plugins page; the post does not detail plan limits."
+      ],
+      "whyItMatters": "Design tools are being pulled into general-purpose chat apps, so the canvas, not the tool's own window, becomes the shared surface where people and agents decide together.",
+      "sourceName": "Figma Blog",
+      "sourceUrl": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+      "author": "Oscar Watson-Smith, Nile Phillips",
+      "publishedAt": "2026-12-15T15:05:00Z",
+      "imageUrl": "https://cdn.sanity.io/images/599r6htc/regionalized/a3132270e9106e9ca55c12ce3d52628e2b5290a7-3262x1836.png?w=1200&q=70&fit=max&auto=format",
+      "imageAlt": "Abstract illustration of a purple and gold looping border around an arrow, a capsule, a blue flower and a green letter A",
+      "tags": ["Figma", "ChatGPT", "plugins", "FigJam", "specs"]
+    },
+    {
+      "id": "2026-12-18-ai-design-tools-02",
+      "topic": "ai-design-tools",
+      "headline": "Your agent's hard-coded values are a map of missing tokens: one design system found 90 raw timings and cut them to zero",
+      "excerpt": "Checks on AI-written code revealed three kinds of design system gap, each with its own fix, in a system built with Claude Code.",
+      "summary": [
+        "Stephan Simorka built Graphite UI, a design system with a colour engine, 36 React components and a Figma kit, largely in Claude Code sessions. His premise: when an agent finds no fitting token it writes a literal or borrows a nearby one, and each of those moves marks a gap. A naming check found 90 raw animation timings, which led to a new Motion collection of 10 variables; another found 17 corner radii riding on spacing tokens; breakpoints inside media queries could not be tokenised at all.",
+        "He lays out the audit: write machine-readable rules where the agent reads them, snapshot the Figma variables as the source of truth, diff stylesheet values against the snapshot, scan for literals by category, warn separately on borrowed tokens because their numbers still match, and allow exceptions only with an inline reason. Each gap type gets a different fix (add a scale, add a prohibition, or document the exception), so the system does not fill up with unneeded tokens."
+      ],
+      "whyItMatters": "Treat an agent's workarounds as research data: every literal or borrowed token it writes points to a decision your design system has not made yet.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/your-agent-is-telling-you-which-tokens-are-missing-f5e6223a386d",
+      "author": "Stephan Simorka",
+      "publishedAt": "2026-12-17T11:07:28Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*f7YIXFvIRN4eBvbQoHPsRw.png",
+      "imageAlt": "Dark card from a naming check showing raw durations and easings in stylesheets dropping from 90 to 0",
+      "tags": ["design tokens", "design systems", "Claude Code", "Figma variables"]
+    },
+    {
+      "id": "2026-12-18-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "The accessibility debt of vibe coding: what AI-generated interfaces get wrong and how to catch it before launch",
+      "excerpt": "Smashing explains why AI tools reproduce inaccessible patterns and sets out a prompt-to-screen-reader workflow to stop the debt piling up.",
+      "summary": [
+        "Eleanor Hecks argues that vibe coding, where AI generates most of an interface and people adjust it by feel, quietly piles up accessibility debt. Models learn from a web where WebAIM still finds automatically detectable WCAG failures on 95.9% of homepages, so generated components can look right while lacking semantic markup, keyboard support and labels. Automated checkers catch only part of the problem: up to about 40% of issues, and some as little as 13%.",
+        "Her workflow starts earlier than testing: put alt-text, labelling and no-redundant-ARIA rules into prompts and project rules, prefer native HTML elements over styled divs, and lint during generation with eslint-plugin-jsx-a11y. Then run WAVE or axe in CI, and finish with manual keyboard, zoom and screen-reader passes, since tools cannot judge whether alt text is meaningful or focus behaves sensibly. She warns against relying on overlay widgets to patch inaccessible code."
+      ],
+      "whyItMatters": "If prototypes and features are increasingly AI-generated, accessibility rules have to live in the prompts and project context, not only in a final audit.",
+      "sourceName": "Smashing Magazine",
+      "sourceUrl": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "author": "Eleanor Hecks",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "imageUrl": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+      "imageAlt": "Smashing Magazine title card for 'The Accessibility Debt Of Vibe Coding' with author Eleanor Hecks",
+      "tags": ["accessibility", "vibe coding", "WCAG", "testing"]
+    },
+    {
+      "id": "2026-12-18-ux-design-01",
+      "topic": "ux-design",
+      "headline": "'Yes, I'd use that' isn't a commitment: a fintech pilot where 8 of 9 users accepted a flow, then few completed it",
+      "excerpt": "A researcher compares field interviews with pilot data to show how a sincere 'yes' in research can overstate future behaviour.",
+      "summary": [
+        "Dikshit Kashyap Das describes testing a split-payment option for fleet owners recharging an account. In field research, eight of nine fleet owners accepted splitting a recharge into several payments and seven completed the prototype without help, so the team moved to a pilot. There, the daily average full-recharge completion was 24% for two payments, 14% for three and 13% for four.",
+        "Follow-up calls with 18 customers found overlapping explanations: some disliked splitting, some worried about unexpected charges, and some simply paid in one go in another app. The author's point is that usability success shows people can do something, not that they will keep choosing it when they are busy and have alternatives; a research 'yes' is a starting point, and real effort and real options only show up once a feature is part of daily routines."
+      ],
+      "whyItMatters": "Report stated willingness and observed completion as separate findings, and plan a pilot or behavioural measure before treating a positive interview as a launch signal.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/mistaking-intent-for-commitment-aa52e5ca12f7",
+      "author": "Dikshit Kashyap Das",
+      "publishedAt": "2026-12-17T21:50:24Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*3SvKH1HJ0a-zHXtuX9IprA.png",
+      "imageAlt": "Sketch of a smiling man saying 'Yes' to a survey while thinking 'Every time? What if I'm in a hurry?'",
+      "tags": ["user research", "adoption", "interviews", "pilots"]
+    },
+    {
+      "id": "2026-12-18-ux-design-02",
+      "topic": "ux-design",
+      "headline": "What if a form didn't look like a form? One input at a time, with answers collected as editable pills",
+      "excerpt": "A designer rebuilds an eight-field sign-up form as a single dynamic input and weighs where progressive disclosure helps or hurts.",
+      "summary": [
+        "Faysal Khan built two versions of the same eight-field registration form. The traditional one stacks every field at once; the experiment shows a single input that asks for one value at a time, advances on Enter, and turns each completed answer into a pill that stays visible and can be clicked to edit. Dependent fields such as Country and City are handled by the order of questions rather than by a disabled field.",
+        "He credits the approach with progressive disclosure, a clearer focus on the next step and a more guided feel, but lists real costs: users must discover that Enter moves forward, screen-reader announcements and focus management need careful work, validation and backward editing must not lose progress, and mobile keyboards change the experience. He suggests it suits short forms, while long applications with optional sections may still be better as visible groups."
+      ],
+      "whyItMatters": "Pill-style answer summaries are a useful pattern wherever a form or setup flow collects inputs step by step but still needs every answer reviewable and editable.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/what-if-a-form-didnt-look-like-a-form-anymore-64a0f7cb1f9e",
+      "author": "Faysal Khan",
+      "publishedAt": "2026-12-17T21:49:57Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*nplBNA1yO9FYUkXWrPZYrg.png",
+      "imageAlt": "3D document icon with a pencil on a blue background and the words 'what if a form didn't look like a form anymore?'",
+      "tags": ["forms", "progressive disclosure", "interaction design"]
+    },
+    {
+      "id": "2026-12-18-competitors-01",
+      "topic": "competitors",
+      "featured": true,
+      "headline": "Linear Orbit turns the tracker into an agent workspace: a Workbench for coding agents, a Review Agent and feedback Signals",
+      "excerpt": "Linear's biggest launch of the year connects customer feedback, planning, coding agents and review in one product.",
+      "summary": [
+        "Linear has announced Orbit, a set of launches that make agents part of the work-tracking loop. Workbench, in opt-in beta, is a home for running local and cloud coding agents in parallel, seeing which need attention and reviewing changes next to the conversation. Linear Code turns issues into tested pull requests from Linear or Slack, and a Review Agent checks pull requests against the original issue, customer requests and past decisions, with custom criteria written in plain language.",
+        "Signals, in preview with a waitlist, groups recurring customer problems from feedback and links back to the original conversations. Autopilot, coming soon, will have agents investigate incoming bugs, capture project decisions and handle review comments, failing checks and merge conflicts, while Linear stresses the team stays in control of what ships. Linear Documents rounds it out with specs, plans and decisions kept beside the work."
+      ],
+      "whyItMatters": "Work-management tools are reorganising around a queue of agents that need human attention, with feedback, decisions and review wired into the same place as the tasks.",
+      "sourceName": "Linear",
+      "sourceUrl": "https://linear.app/changelog/2026-12-17-orbit-launches",
+      "publishedAt": "2026-12-17T18:03:58Z",
+      "imageUrl": "https://webassets.linear.app/images/ornj730p/production/b43bdc7e7250c97e17e313191e04eb6eeda2f977-1200x600.png?q=95&auto=format&dpr=2",
+      "imageAlt": "Dark Linear Workbench interface listing agent tasks beside an agent conversation",
+      "tags": ["Linear", "coding agents", "work management", "customer feedback"]
+    },
+    {
+      "id": "2026-12-18-competitors-02",
+      "topic": "competitors",
+      "headline": "monday.com adds 'Sign in with Claude' and admin pre-approval, putting its boards inside Claude's chat",
+      "excerpt": "Users can now log in with a Claude account, and admins can approve the monday.com plugin once for a whole organisation.",
+      "summary": [
+        "monday.com has announced three changes for working with Anthropic's Claude. 'Sign in with Claude', in beta for Claude Free, Pro, Max, Ultra and Team users, works like Google sign-in, both from monday.com's login page and when connecting the plugin inside Claude. Enterprise Managed Authentication lets an admin pre-approve the monday.com plugin once so everyone in the organisation can use it without approving the connection themselves.",
+        "The plugin extension shows monday.com inside the Claude chat, so people can manage tasks, query boards and automate workflows without switching tabs. monday.com's examples include asking questions of Notetaker meeting data, turning action items into boards, building dashboards, creating monday Agents and launching new workspaces, all from the conversation."
+      ],
+      "whyItMatters": "Work-management vendors now compete to be the system of record that general AI assistants act on, so identity, admin approval and in-chat views become product surfaces.",
+      "sourceName": "monday.com Blog",
+      "sourceUrl": "https://monday.com/blog/updates/monday-claude-integration/",
+      "author": "monday.com",
+      "publishedAt": "2026-12-17T12:44:30Z",
+      "imageUrl": "https://monday.com/blog/wp-content/uploads/2026/12/monday-claude-sign-in-cover.png",
+      "imageAlt": "Illustration of a person beside a large interface with chat bubbles, a key and a sign-in card",
+      "tags": ["monday.com", "Claude", "integrations", "sign-in"]
+    },
+    {
+      "id": "2026-12-18-ai-news-01",
+      "topic": "ai-news",
+      "headline": "Four US states sue OpenAI, Anthropic, Google and others to halt 'ultrahazardous' AI until it is verified safe",
+      "excerpt": "Attorneys general from four states ask a federal court for independent safety checks, strict liability and compute set aside for safety research.",
+      "summary": [
+        "The attorneys general of Kentucky, New Hampshire, New Mexico and Rhode Island have filed a joint federal complaint against Anthropic, Alphabet, Meta, OpenAI and SpaceX, plus Alibaba, DeepSeek, Moonshot AI and Z.ai. They argue the most advanced models are 'ultrahazardous' and ask the court to stop firms training and releasing high-risk AI until independent verification shows it is reasonably safe, to devote at least 10% of compute to safety research and to make companies strictly liable for harms.",
+        "The suit also alleges negligence, public nuisance and children's privacy violations, but seeks no financial penalties and does not target everyday commercial AI. Anthropic said it supports strong government oversight but disagrees with the claims. Former OpenAI and Anthropic researchers have since filed sworn statements in the case alleging that competitive pressure weakened the labs' safety processes."
+      ],
+      "whyItMatters": "If courts or lawmakers impose release gates on frontier models, the pace and availability of the models behind AI features could change.",
+      "sourceName": "BBC News",
+      "sourceUrl": "https://www.bbc.com/news/articles/c3pw4glkp202o",
+      "author": "Tom Gerken, Jonathan Josephs",
+      "publishedAt": "2026-12-16T14:46:00Z",
+      "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+      "imageAlt": "Icons of AI apps on a phone, including Meta AI, ChatGPT, Gemini and Claude",
+      "tags": ["regulation", "lawsuit", "AI safety", "OpenAI", "Anthropic"]
+    },
+    {
+      "id": "2026-12-18-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Former OpenAI and Anthropic researchers say under oath that competition bent their labs' safety standards",
+      "excerpt": "Sworn statements filed in the states' lawsuit describe launch teams approving their own safety cases and pressure to shorten outside testing.",
+      "summary": [
+        "Four former researchers, Mrinank Sharma, Jasmine Wang, Tomek Korbak and Jeffrey Wu, filed sworn statements in the four-state lawsuit. Sharma says Anthropic narrowed its security threat model shortly before a 2025 launch and judged readiness on 'vibes'. Wang and Korbak say OpenAI launch teams signed off on their own safety cases, that researchers were asked to present misalignment findings more favourably in system cards, and that outside red-teaming windows were squeezed.",
+        "Wu describes OpenAI's strategy as building a capabilities lead and then spending it on safety, with commercial incentives driving decisions. OpenAI did not comment before publication; Anthropic pointed to its earlier statement backing oversight but opposing the suit. TechCrunch notes that OpenAI has since signed agreements with four independent evaluators and paused training its most capable models, and that Anthropic has embedded METR evaluators."
+      ],
+      "whyItMatters": "Teams building on frontier models should watch how the providers' safety and evaluation processes hold up, since they shape model behaviour and release timing.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "author": "Rebecca Bellan",
+      "publishedAt": "2026-12-17T00:21:58Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+      "imageAlt": "Split-screen photo of OpenAI CEO Sam Altman and Anthropic CEO Dario Amodei speaking at events",
+      "tags": ["AI safety", "OpenAI", "Anthropic", "whistleblowers"]
+    },
+    {
+      "id": "2026-12-18-ai-news-03",
+      "topic": "ai-news",
+      "headline": "Google will bar AI agents and autonomous browsers from its ad platforms without permission from January 2027",
+      "excerpt": "Third-party agents, cloud VMs and scripts driving Google's ad interfaces must switch to official APIs or authorised integrations.",
+      "summary": [
+        "Google is updating the prohibited-activities section of its Platform Program Policies so that, from January 2027, AI agents, autonomous browsers and similar tools need explicit permission to access its ad platforms. The rule covers any automated access that reads or changes accounts, campaigns or ad data, and was announced by the Google Ad Manager team.",
+        "Google says the change protects the ad ecosystem from malicious activity and keeps the platforms secure, auditable and stable. Anyone using third-party agents, cloud virtual machines or custom scripts on the Ad Manager web interface will have to change their workflow; Google points them to the official Google Marketing Platform and Ad Manager APIs or other authorised integrations. Enforcement details were not spelled out."
+      ],
+      "whyItMatters": "Agents that drive other products through their UI can lose access overnight, so products built around agents need sanctioned APIs and clear permission models.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-18T08:55:23Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+      "imageAlt": "Large multicoloured Google 'G' logos on a black background",
+      "tags": ["Google", "advertising", "computer use", "policy"]
+    },
+    {
+      "id": "2026-12-18-must-watch-01",
+      "topic": "must-watch",
+      "headline": "NN/g on UX context design: turning research into the context that steers AI-generated designs",
+      "excerpt": "A six-minute NN/g explainer on why research must become machine-readable context, and what a 'ux.md' file could hold.",
+      "summary": [
+        "This Nielsen Norman Group video argues that AI output reflects the context it is given, and that as non-designers produce more designs with AI, research and design output has to become context the AI reads. Chapters move from why context shapes output, through non-designers producing designs and AI as the reader of research, to Google's design.md format for describing visual identity to coding tools.",
+        "It then imagines a broader ux.md file and defines UX context design, ending with a short 'try it yourself' section. The companion NN/g article describes what such a file could contain: research findings framed as constraints, interaction standards for confirmations, undo and errors, a glossary of users' terms, and models of users and their contexts, kept with the code and updated as AI mistakes are observed."
+      ],
+      "whyItMatters": "Watch it for a quick, practical frame for packaging user research so AI tools and agents produce work that fits your users, not the average.",
+      "sourceName": "NN/g on YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=14oroWWe118",
+      "publishedAt": "2026-12-17T14:00:19Z",
+      "durationMinutes": 6,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/14oroWWe118/maxresdefault.jpg",
+      "imageAlt": "Presenter beside a mint-green card reading 'UX Context Design' with the NN/g logo",
+      "tags": ["NN/g", "context engineering", "design.md", "research"]
+    }
+  ]
+}
