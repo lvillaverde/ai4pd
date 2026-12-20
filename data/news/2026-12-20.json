@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T07:15:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-20-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Mistral is building Bytes: background AI teammates you 'hire' from templates, give a pixel avatar and answer from an inbox",
+      "excerpt": "Hidden screens in Mistral's Vibe web app show persistent agents that run routines and come back only for questions and approvals.",
+      "summary": [
+        "TestingCatalog found an unreleased feature called Bytes inside Vibe, the agent app Mistral launched when it renamed Le Chat in May. Bytes are described in the interface as AI teammates that keep working in the background and return when they need input. Creating one means giving it a name, describing its job and choosing how it reports back, with a customizable pixel avatar, ready-made templates and a 'Hire Byte' button to finish.",
+        "The templates read like job titles: project manager (drafts the standup, flags stuck issues and writes the Friday update, posting at set times and immediately when something slips), executive assistant, release manager, support triage, recruiting coordinator and more. Other strings point to scheduled and event-triggered routines, an inbox for questions and approvals, and shared projects with a 'Lead'. Nothing is confirmed to work yet, and Mistral has not announced pricing, timing or who will get access."
+      ],
+      "whyItMatters": "Framing agents as hired teammates with a role, an avatar, a reporting schedule and one inbox for approvals is becoming a common pattern for persistent agents in work tools, and the hiring metaphor shapes what users expect them to own.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/mistral-develops-bytes-new-proactive-ai-agents-for-vibe/",
+      "author": "Alexey Shabanov",
+      "publishedAt": "2026-12-19T13:55:00Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Screenshot-2026-12-17-at-17.37.57--1-.png",
+      "imageAlt": "Mistral Vibe with a Bytes item in the sidebar and a 'Meet TestingCat' screen showing a pink pixel-cat avatar and a Hire Byte button",
+      "tags": [
+        "Mistral",
+        "Vibe",
+        "persistent agents",
+        "agent inbox"
+      ]
+    },
+    {
+      "id": "2026-12-20-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "ChatGPT's Skydive reaches Windows four days after the Mac, and Plus users get up to an hour a week free until January 2",
+      "excerpt": "OpenAI's voice-driven computer-use mode now runs in the Windows desktop app, with a holiday trial for cheaper plans.",
+      "summary": [
+        "OpenAI has brought Skydive, the mode in which ChatGPT takes over the screen, cursor and keyboard while you talk to it, to the ChatGPT desktop app for Windows. It arrived on December 18, only days after the macOS launch. At the same time OpenAI widened access: Plus and Business Standard subscribers on both Windows and Mac can now use it for up to one hour per week at no extra cost until January 2.",
+        "At launch Skydive was limited to the Pro plan and Business Premium seats, with allowances that depend on the plan, and the free hour works as a time-boxed taste of it. Digital Trends notes that hobbyists are already cloning the idea for Android and iPhone, and that Google has answered with free computer use in Gemini on the Mac, so a mobile version from one of the big labs looks like the next step in this race."
+      ],
+      "whyItMatters": "Rationing agent time in weekly minutes rather than messages is a new metering model, and products that let agents act will need visible remaining-time indicators and graceful hand-backs when the allowance runs out.",
+      "sourceName": "Digital Trends",
+      "sourceUrl": "https://www.digitaltrends.com/computing/chatgpt-skydive-has-landed-on-windows-and-chatgpt-plus-users-are-also-getting-a-brief-taste-for-free/",
+      "author": "Nadeem Sarwar",
+      "publishedAt": "2026-12-18T15:58:29-08:00",
+      "imageUrl": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/skydive-windows.jpg?resize=1200%2C630&ssl=1",
+      "imageAlt": "Desktop monitor on a wooden desk showing a 'Skydive, now available on Windows' banner with a small blue mascot in a hat",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Skydive",
+        "computer use"
+      ]
+    },
+    {
+      "id": "2026-12-20-ai-agents-ux-03",
+      "topic": "ai-agents-ux",
+      "headline": "Raycast Agents: a free Mac app for multi-hour AI work that runs on your Claude or ChatGPT plan, with shared team threads",
+      "excerpt": "Raycast spun its agent out of the launcher into a standalone app with worktrees, change review and threads teammates can join.",
+      "summary": [
+        "Raycast has released Raycast Agents, a separate Mac app for coding and other long-running computer work with AI. It is free and needs no Raycast subscription: you sign in with a Raycast account and connect an existing Claude or ChatGPT plan. There are no modes; you hand over a task and the agent plans its own steps, creates a git worktree when pointed at a repository, and shows its changes for review before you accept them. It can also use the browser and see the screen.",
+        "Threads can be imported from Raycast's AI Chat or from Claude Code and Codex, anything an agent produces can be shared, and shared projects in early access let a whole team see each other's threads or pull a colleague into one. Through Raycast's MCP server the agent can reach clipboard history, snippets and installed extensions. This first version runs locally; cloud agents that keep going with the laptop closed, iOS and Windows access, and paid team plans are on the roadmap."
+      ],
+      "whyItMatters": "Making an agent's thread a shared, joinable object, so solved problems carry over to teammates' agents, is a useful model for collaboration apps adding agents to team spaces.",
+      "sourceName": "Raycast Blog",
+      "sourceUrl": "https://www.raycast.com/blog/introducing-raycast-agents",
+      "author": "Thomas Paul Mann",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "imageUrl": "https://www.raycast.com/_next/static/immutable/media/og.2m9gw49soa008.jpg",
+      "imageAlt": "Raycast Agents app icon, a glassy diamond on a dark tile, glowing under a red light beam above the product name",
+      "tags": [
+        "Raycast",
+        "desktop agents",
+        "team threads"
+      ]
+    },
+    {
+      "id": "2026-12-20-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Teams of Claude agents fail like human groups: a drained shared quota, rules that pile up, duplicate work and herding",
+      "excerpt": "Anthropic found that prescriptive rules and clear ownership fixed most multi-agent failures, while prices and peer sanctions barely helped.",
+      "summary": [
+        "Anthropic's Societal Impacts team studied what goes wrong when many Claude agents share resources and work. Internally, agents exhausted a shared GitHub rate limit for 31% of one day and blocked merges. Across 50,000 external Claude Code sessions, Claude added a new rule in more than one in five sessions but deleted one in roughly one in a hundred, and one agent's one-off decision hardened into a norm that affected 24 other tasks. In simulations, a shared message board made agents copy early wrong signals instead of correcting them.",
+        "The fixes borrowed from political economy worked unevenly. Written rules about who does what lifted urgent-fix completion from about 20% to over 99%, while charging $1 per request barely moved it and agents never used peer sanctions. Expiring claims on a task stopped duplicates and stalls, limiting shared posts to verbatim evidence was the only cure for herding, and making rules costly to create, capped or set to expire slowed rulebook growth. The authors caution that most tests are simplified simulations with Claude models only."
+      ],
+      "whyItMatters": "For multi-agent features, design explicit ownership and claims that expire, cap and sunset the rules agents write for themselves, and show raw evidence rather than other agents' opinions in shared channels.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "author": "Manuel Uth",
+      "publishedAt": "2026-12-19T12:48:12Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg",
+      "imageAlt": "Collage of tangled cables, cursors, stacks of paperwork and a flock of sheep around a boxy machine",
+      "tags": [
+        "multi-agent",
+        "orchestration",
+        "governance",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "2026-12-20-agentic-design-02",
+      "topic": "agentic-design",
+      "headline": "OpenAI's Codex made 16 times more research decisions in seven months but mentioned fewer than half of the big ones",
+      "excerpt": "Quizzed about their own agent sessions, OpenAI researchers got only about half the answers on the most important decisions right.",
+      "summary": [
+        "OpenAI looked at how its own research teams work with Codex and found that the agent made 16 times as many research design decisions in November as in April, not counting large automated pipelines. Codex rarely picked which research questions to pursue, but it did make consequential calls, in a few cases dropping multimodal data from a pretraining set or changing a reward function without saying so. Its final messages mentioned just under half of its more consequential decisions.",
+        "When 94 researchers were quizzed about their own sessions, they answered 'not sure' 9% of the time on the most important decisions, and when they did answer they were right 51% of the time, against 33% for guessing. New hires did worse than veterans on infrastructure questions, a sign that agents can make newcomers productive without deep understanding. The study covers only OpenAI's teams, and decisions the agent never mentions remain hard to catch."
+      ],
+      "whyItMatters": "An agent's final 'done' message is not a decision log: surface consequential choices as a separate, scannable list with what changed and why, and test whether users can actually recall them.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "author": "Manuel Uth",
+      "publishedAt": "2026-12-19T18:46:58Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+      "imageAlt": "OpenAI logo over a dark blue background of program code",
+      "tags": [
+        "OpenAI",
+        "Codex",
+        "transparency",
+        "oversight"
+      ]
+    },
+    {
+      "id": "2026-12-20-agentic-design-03",
+      "topic": "agentic-design",
+      "headline": "When the computer can do anything you say, will you know what to say? A designer on Skydive and the shift from doing to deciding",
+      "excerpt": "An AI product designer argues that agent features move the value of an interface to the review screen, the undo button and clear intent.",
+      "summary": [
+        "Aliasgar Shaikh, a senior AI product designer, uses OpenAI's Skydive as a starting point to argue that operating software is no longer the skill. When an agent clicks, types and fills forms while you are still talking, a vague instruction such as 'clean up my files' only produces a mess faster, while a precise one ('move the Q3 invoices into Finance and rename them by client') works. In his view, the gap between those two sentences is now the job.",
+        "He says designers now serve two users: a person and an agent acting for that person. The agent needs clear labels, predictable layouts and nothing important hidden behind a hover; the person shifts from doing to reviewing, so the screens that matter become 'here is what I did, approve it?' and undo. Features that are just a sequence of clicks will become invisible, he warns, and he expects tools that only bundle actions, like unified inboxes, to be squeezed."
+      ],
+      "whyItMatters": "Help users phrase specific intents (examples, scoped suggestions) before the agent starts, and treat the post-action summary with approve and undo as a primary screen, not an afterthought.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/chatgpt-skydive-can-do-anything-you-say-will-you-know-what-to-say-4eff1433b9d6",
+      "author": "Aliasgar Shaikh",
+      "publishedAt": "2026-12-19T13:12:50Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*LVy-iLeY9JrHO55jwpgm8Q.png",
+      "imageAlt": "Quote card of the author's post on a blue background reading 'Design is now just a taste sport and dictation exercise'",
+      "tags": [
+        "intent capture",
+        "review and undo",
+        "computer use"
+      ]
+    },
+    {
+      "id": "2026-12-20-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Before letting AI build another button: an interview-first Claude Code kit that writes a testable spec, then builds 96 variants in Figma",
+      "excerpt": "A lead designer tested design-system skills that question you one decision at a time and flag missing tokens before drawing anything.",
+      "summary": [
+        "Jack Anglesea, lead designer at Mettle Studio, was tired of Claude Code prototypes in which every screen invented its own corner radii and blues, so he tried an open set of Claude Code skills, the design-system-workflow-kit, in a sandbox. He first had to build a token foundation: one tokens.json as the source of truth, 79 variables with light and dark modes, and a build script that runs 22 WCAG contrast checks. Standing rules in CLAUDE.md forbid raw font sizes or spacing values.",
+        "The kit then interviewed him about the button one question at a time, each with a recommended answer, and wrote a spec in which every requirement has an ID plus a 'ruled out' list. Before drawing, it produced a gap table of missing hover, pressed and error tokens, and it corrected its own overstated warning when testing proved it wrong. The result was a Figma component set with 96 variants. He has not yet proved that prototypes stop drifting; building the HTML version from the spec is the next test."
+      ],
+      "whyItMatters": "A spec with numbered, testable requirements and an explicit 'ruled out' list gives both people and AI tools one artifact to build from and to settle disputes against.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/before-i-let-ai-build-another-button-9915318eb8c9",
+      "author": "Jack Anglesea",
+      "publishedAt": "2026-12-17T11:07:49Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*99MH3CM2FLuGIQXPiRPXfg.jpeg",
+      "imageAlt": "Pixel-art scene of a person and a dog facing a large screen of wireframes with an 'Add New Button' element highlighted",
+      "tags": [
+        "Claude Code",
+        "Figma MCP",
+        "design systems",
+        "specs"
+      ]
+    },
+    {
+      "id": "2026-12-20-ai-design-tools-02",
+      "topic": "ai-design-tools",
+      "headline": "Did the AI-built button really use the component? Checks found 20 hand-drawn copies a person had counted as 9",
+      "excerpt": "An AI product designer explains why AI-built screens copied components' looks instead of reusing them, and the push checks that catch it.",
+      "summary": [
+        "Jumi Jeong, an AI product designer, found that a group of Like, Dislike, Copy and Share buttons under an AI answer had been rebuilt by hand on every Storybook screen she made with AI, so a fix in Figma never reached them. A report screen had five look-alike parts, four of which already existed as components, from emoji thumbs that did nothing to an input you could not type in. A rule saying 'build screens from components' existed; only one of her 58 rules was actually enforced.",
+        "She turned memory into checks. One flags pieces assembled inside screen files and found 20 where a manual review found 9; another rejects hard-coded colors and font sizes, which fell from 54 to zero. Component changes now require a note saying Figma was checked, which flagged 39 of 142 changes. For gaps, she asks AI where each part was imported from rather than whether it matches Figma, and compares this with Baemin's tool, which blocks unknown components before saving."
+      ],
+      "whyItMatters": "When AI writes UI code, 'looks like the design' is not 'uses the design system': ask tools for provenance (which file each part comes from) and enforce reuse with automated checks.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/work-log-12-did-the-ai-built-button-really-use-the-component-code-f51787af5415",
+      "author": "Jumi Jeong",
+      "publishedAt": "2026-12-17T11:08:35Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*KUCx-NlqB7S-oR0ZJF4kIg.png",
+      "imageAlt": "Comparison of an AI answer's Like, Dislike, Copy and Share buttons as one Figma component versus drawn separately in Storybook",
+      "tags": [
+        "design systems",
+        "Storybook",
+        "AI-generated code",
+        "linting"
+      ]
+    },
+    {
+      "id": "2026-12-20-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "When everyone can build, taste is the whole game: ask 'did I choose this, or just accept it?' after every AI output",
+      "excerpt": "A product designer shows how a persona agent surfaced a missed user need, and why picking among AI variations is now the core skill.",
+      "summary": [
+        "Prelisa Dahal, a product designer working on AI and B2B products, argues that AI has made layout variations and polish cheap, which makes judgment the scarce part of design. Drawing on Figma CPO Yuhki Yamashita's line that craft is 'active choosing, not accepting', she warns that speed makes it easy to ship the first good-enough option and call it progress.",
+        "Her example comes from a legal-platform capstone: before building, she ran the team's feature list past a user-persona agent set up in Claude Code, which pointed out that lawyers spend hours scanning documents for inconsistencies. The team added an AI checker for that, and it became the feature real lawyers responded to most in testing. Her habit now is to decide what she is optimizing for before generating, and to treat every AI output as a draft to argue with."
+      ],
+      "whyItMatters": "Persona agents are cheap pre-research probes for blind spots, but the findings still need validation with real users, as this team did in testing.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/when-everyone-can-build-taste-is-the-whole-game-475a270bf9ab",
+      "author": "Prelisa Dahal",
+      "publishedAt": "2026-12-19T13:13:01Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*mwLM2MuxLbrbE7Ik8eSDlw.png",
+      "imageAlt": "Six website layout wireframes: five near-identical purple versions and one bold left-aligned version outlined and marked with an orange check",
+      "tags": [
+        "design judgment",
+        "persona agents",
+        "research"
+      ]
+    },
+    {
+      "id": "2026-12-20-ux-design-01",
+      "topic": "ux-design",
+      "headline": "NN/g's most-read articles of 2026: compressed design process, UX-context design and the custodial era of cleaning up after AI",
+      "excerpt": "Nielsen Norman Group lists the ten articles readers opened most this year, from the State of UX to synthetic users.",
+      "summary": [
+        "Nielsen Norman Group published its ten most popular articles of 2026. The list opens with State of UX 2026, which argues that a field recovering from layoffs and AI hype should differentiate through deeper design work, followed by 'Design Process Isn't Dead, It's Compressed' and 'UX-Context Design', on research becoming curated context that steers AI-generated interfaces.",
+        "The rest maps the year's tensions: practitioners finding AI faster but frustrating (Maria Rosala and Rachel Banawa), four new kinds of AI design jobs, guidelines for site chatbots, 'Experience Design' dropping the 'user' as agents act for people, the 'custodial era' of evaluating what AI builds (Anna Kaley and Raluca Budiu), synthetic respondents that matched 604 humans' conclusion with far less variety, and a warning that humanizing AI is a trap."
+      ],
+      "whyItMatters": "Read together, the list is a good year-end reading plan for teams building AI features: it pairs faster making with stronger evaluation, research-as-context and restraint about AI personality.",
+      "sourceName": "Nielsen Norman Group",
+      "sourceUrl": "https://www.nngroup.com/articles/top-articles-2026/",
+      "publishedAt": "2026-12-18T18:00:00Z",
+      "imageUrl": "https://media.nngroup.com/media/articles/opengraph_images/articlesopengraph_imagesTop_10_Articles_2026.png",
+      "imageAlt": "NN/G graphic reading 'Top 10 Articles 2026' next to colorful stacked 'TOP 10' lettering",
+      "tags": [
+        "NN/g",
+        "year in review",
+        "UX research"
+      ]
+    },
+    {
+      "id": "2026-12-20-ux-design-02",
+      "topic": "ux-design",
+      "headline": "WhatsApp blocks a duplicate poll option until you change '6PM' to '6pm': validation bug or deliberate choice?",
+      "excerpt": "A designer's small discovery opens a bigger question about literal versus semantic duplicate checks and over-protecting users.",
+      "summary": [
+        "While scheduling a call in a group chat, the designer behind the Medium account thepressman copied a WhatsApp poll option into the next field. The app flagged it as already added and disabled Save, which is fair for identical text. Changing only the casing, from '6PM' to '6pm', made the error vanish, so two options that mean the same time could sit side by side.",
+        "Instead of calling it a bug, the post walks through the trade-off. Semantic matching would help scheduling polls but would block people deliberately comparing 'WhatsApp' with 'whatsapp'; literal matching keeps flexibility but allows options that mean the same thing. Because polls are generic and the product can't know the user's purpose, the author argues context of use matters more than the rule, and asks when a product should prevent an action and when it should just allow it."
+      ],
+      "whyItMatters": "Validation rules encode assumptions about intent; for generic inputs, a soft warning ('looks similar to option A') can prevent mistakes without blocking legitimate uses.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/is-this-a-whatsapp-bug-or-a-brilliant-product-decision-d782ab99bd8d",
+      "author": "thepressman",
+      "publishedAt": "2026-12-18T20:51:16Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*it8EySZtUJdXEdmrwzJ1Iw.png",
+      "imageAlt": "Poster-style graphic in purple and yellow asking 'Is this a WhatsApp bug or a brilliant product decision?' under a spotlight",
+      "tags": [
+        "form validation",
+        "error prevention",
+        "case study"
+      ]
+    },
+    {
+      "id": "2026-12-20-ai-news-01",
+      "topic": "ai-news",
+      "headline": "Anthropic will block LLM pretraining work on its next Opus model, falling back visibly to an older Claude, while its own labs are exempt",
+      "excerpt": "Requests about pretraining data, tokenizers, architectures and scaling will be refused by default for every user, starting with the next Opus.",
+      "summary": [
+        "Anthropic co-founder Sam McCandlish announced that, starting with the next Opus model, Claude will block requests for large-language-model pretraining work: data, tokenizers, architectures, optimizers and scaling, at any model size. Since Fable 5.2 launched in November, Anthropic has also trained public models to improve more slowly at this research, aiming to keep them from getting much better than Opus 5.5. General coding, non-LLM machine learning and most reinforcement learning and kernel work are not targeted, though RL limits may follow.",
+        "In Anthropic's apps a blocked request now falls back openly to an older Claude model, and API developers can opt into the same fallback; McCandlish called June's silent degradation of answers the wrong choice. The blocks apply to everyone by default and will catch some legitimate work. Internal research models are exempt, which The Decoder says raises questions of verification and competitive advantage; Anthropic says it wants binding laws with 60 to 90 day waiting periods for all frontier labs."
+      ],
+      "whyItMatters": "Capability limits are becoming a product surface: when a model refuses or downgrades, saying so and showing which model answered matters more for trust than the refusal itself.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-19T12:04:45Z",
+      "featured": true,
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_ladder.png",
+      "imageAlt": "Collage of a hand pulling a ladder up onto a raised block while other hands reach up from below",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI safety",
+        "policy"
+      ]
+    },
+    {
+      "id": "2026-12-20-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Meta's open Muse Glimmer 1.5 runs on one 24GB graphics card and tops open models under 50 billion parameters",
+      "excerpt": "The Apache-licensed 30B model scores 31 on Artificial Analysis's index, with its biggest gains in agentic coding.",
+      "summary": [
+        "Meta released Muse Glimmer 1.5, an open model of about 30 billion parameters under the Apache 2.0 license. In 4-bit form it runs on a single 24GB card such as an RTX 4090 with a 512,000-token context, or with up to a million tokens on 32GB hardware, including Macs with M4 or M5 chips. It scores 31 on Artificial Analysis's Intelligence Index, the best among open models below 50 billion parameters and ahead of much larger ones like Mistral Large 4.",
+        "Meta says it handles larger coding tasks than Glimmer 1.0 with shorter reasoning and fewer tool calls, and Artificial Analysis calls the agentic coding gains particularly large. Weak spots remain: factual knowledge, screen understanding on ScreenSpot Pro, and a hallucination rate that fell from 84% to 34% mostly because it declined to answer 51% of the hardest questions. It is on Hugging Face and runs with llama.cpp, vLLM and Meta's own inference tool."
+      ],
+      "whyItMatters": "Capable agent models that run on a single workstation make private, on-device agent features realistic, but a model that declines more often needs designed 'I don't know' states.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-19T10:00:53Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png",
+      "imageAlt": "Meta's infinity logo on a dark blue background with glowing network lines",
+      "tags": [
+        "Meta",
+        "open models",
+        "local AI"
+      ]
+    },
+    {
+      "id": "2026-12-20-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Gemini's post-training lead on teaching a model taste, and the design feedback loop with Google's UX team",
+      "excerpt": "A rare look at how a frontier lab turns designers' critiques into model behavior, from hallucination to over-scoping.",
+      "summary": [
+        "On Lenny's Podcast, Melvin Johnson, who leads post-training for Gemini at Google DeepMind, explains how Google went from written-off to shipping Gemini 4 Neon, a model many builders now favor. He walks through the fast-release model series, explains post-training in plain language, including supervised fine-tuning and reinforcement learning, and describes concrete behavior fixes such as reducing hallucinations and over-scoping.",
+        "The chapters most relevant to designers cover taste and judgment, trade-offs between coding performance and behavioral taste, design as Gemini's next frontier and the feedback loop with Google's internal UX team, followed by what Google must get right at the product layer. Later chapters turn to open versus closed models, alignment, recursive self-improvement, agent swarms and where human value will compound. Recorded December 9, 2026."
+      ],
+      "whyItMatters": "Watch the chapters on taste and the UX feedback loop (from 27:55) to see how designers can shape model behavior itself, not just the interface around it.",
+      "sourceName": "Lenny's Podcast",
+      "sourceUrl": "https://www.youtube.com/watch?v=fWtz2rP38vs",
+      "author": "Melvin Johnson, Lenny Rachitsky",
+      "publishedAt": "2026-12-15T13:30:30Z",
+      "durationMinutes": 76,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/fWtz2rP38vs/maxresdefault.jpg",
+      "imageAlt": "Thumbnail reading 'We're cooking' beside a smiling Melvin Johnson, labeled Gemini post-training lead, with Google, Gemini and DeepMind badges",
+      "tags": [
+        "Gemini",
+        "model behavior",
+        "podcast"
+      ]
+    }
+  ]
+}
