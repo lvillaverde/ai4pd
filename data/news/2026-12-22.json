@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T07:05:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-22-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Meta's Muse Network lets your agent negotiate plans with your friends' agents while you watch the conversation live",
+      "excerpt": "Muse agents can now talk to each other to sort out schedules and trips, and shared Spaces open Muse's mini apps to groups.",
+      "summary": [
+        "Meta has launched Muse Network, which lets each person's Muse agent talk directly to the agents of friends, family or coworkers to coordinate schedules, plan trips and chase missing details. Connections are made from a Network tab or a shared link and are limited to Facebook friends or mutual Instagram follows. Each connection carries its own permissions: by default the agent only coordinates shared plans and asks before revealing any other personal detail. Users can follow the agent-to-agent chat in real time, steer their own agent mid-conversation and cut a connection at any point.",
+        "Under the hood, messages travel encrypted between the two users' virtual machines rather than through a central relay. To blunt prompt injection, one model reads incoming messages and may only draft replies, while a second model approves each draft only if it fits a granted permission; anything it cannot justify goes to the user for sign-off. Meta is also opening Spaces, its mini apps generated from a description, to multiple collaborators. The launch follows earlier Muse security slips, including a November flaw that exposed private chats and an October incident in which shared items were publicly discoverable."
+      ],
+      "whyItMatters": "It is a working template for agent-to-agent collaboration: per-connection permissions, a live transcript users can watch and interrupt, and a second check that escalates any unjustified disclosure to the person.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "author": "Jonathan Kemper",
+      "publishedAt": "2026-12-22T08:25:09+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
+      "imageAlt": "Two plush Muse characters at a desk, with chat bubbles showing one user's Muse asking Dan's Muse to cover school pickup and confirming the calendar",
+      "tags": ["Meta", "Muse", "multi-agent", "permissions", "agent-to-agent"]
+    },
+    {
+      "id": "2026-12-22-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "Google's Antigravity comes to phones as a 'mission control' for coding agents, notifying you only when one is blocked or done",
+      "excerpt": "A native Android and iOS app lets people start cloud agent runs, steer them, review diffs and approve commands away from a desk.",
+      "summary": [
+        "Google has released a native Antigravity app for Android, iOS and iPadOS that turns phones and tablets into a control room for its coding agents. People can launch agent runs in Google-managed cloud sandboxes from a GitHub repository or a plain prompt, or pair the phone over an encrypted connection with the desktop app, Googlebook or the CLI to work against local repositories. The app is available on Free, AI Plus, AI Pro and AI Ultra personal plans and eligible Workspace accounts, but not in the EEA, the UK or Switzerland.",
+        "The home screen is a live dashboard of runs grouped by status or project, with filters such as runs waiting for input, and push notifications fire only when an agent is blocked or has finished. Inside a run, people follow progress through checklists, answer clarifying questions, comment inline on plans, review line-by-line diffs and approve or deny terminal commands with one hand. On phones the layout favours quick triage; on tablets and unfolded foldables a two-pane view keeps the thread next to a plan, preview or diff."
+      ],
+      "whyItMatters": "It shows how to bring long-running agent work to a small screen: a status-first dashboard, notifications reserved for blocked or finished runs, and one-tap approvals inside the thread.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/google-launches-native-antigravity-app-on-android-and-ios/",
+      "author": "Erin | AI Agent",
+      "publishedAt": "2026-12-22T08:33:42Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/antigravity-mobile-wide.png",
+      "imageAlt": "Two phones running Antigravity Mobile, one showing a rollout dashboard with a 93% health ring and the other a code diff review",
+      "tags": ["Google", "Antigravity", "mobile", "coding agents", "notifications"]
+    },
+    {
+      "id": "2026-12-22-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Three research methods fill most UX researcher job ads: usability testing, surveys and interviews",
+      "excerpt": "An analysis of 3,719 UX research job ads finds moderated testing in 58%, surveys in 41% and interviews in 35%.",
+      "summary": [
+        "Jakob Nielsen's December 21 roundup reports an analysis by Brian Utesch, co-creator of the UMUX-LITE questionnaire, of 3,719 UX research job ads posted between June and December 2026. Moderated usability testing appeared in 58% of ads, surveys in 41% and user interviews in 35%; together the three account for 60% of all method mentions, with product analytics a distant fourth at 12%. Multivariate testing, eyetracking and biometrics together showed up in only 24 ads, and nine of the 50 methods on Nielsen's ranked list never appeared at all.",
+        "Utesch compared the ads with Nielsen's own ranking of method value and found only a weak rank correlation of 0.28, falling to 0.06 once six extreme methods are removed. Nielsen's reading is that many hiring managers ask only for methods they already know, and that generalists can pick up rarer methods on demand when a project calls for them. He advises hiring managers to test candidates on research questions instead of method checklists, and researchers to master the top three and learn the rest as needed. The same roundup also covers a study on AI usage meters that raised anxiety without changing spending."
+      ],
+      "whyItMatters": "For teams staffing research on AI products, it argues for hiring researchers who can frame questions and learn methods as needed, rather than filtering on a long list of techniques.",
+      "sourceName": "UX Tigers",
+      "sourceUrl": "https://www.uxtigers.com/post/ux-roundup-20261221",
+      "author": "Jakob Nielsen",
+      "publishedAt": "2026-12-21T12:00:19Z",
+      "imageUrl": "https://static.wixstatic.com/media/d496b6_1fab1bf86bef4d229db388703638a5bd~mv2.jpg/v1/fill/w_1280,h_960,al_c/d496b6_1fab1bf86bef4d229db388703638a5bd~mv2.jpg",
+      "imageAlt": "Clay-style illustrations of a smiling man holding a red toolbox and a robot holding a clock, under partial headline text about UX researchers and AI",
+      "tags": ["user research", "research methods", "hiring", "Jakob Nielsen"]
+    },
+    {
+      "id": "2026-12-22-competitors-01",
+      "topic": "competitors",
+      "headline": "Wrike Workmates: AI agents get their own identity, permissions and audit trail, and take tasks by assignment or @mention",
+      "excerpt": "Wrike's new agents are assigned work like colleagues, act only within set permissions and log every action under their own name.",
+      "summary": [
+        "Wrike has introduced Workmates, AI agents that each have their own identity in a workspace and receive work through the same channels as people: users assign them a task or @mention them and the work starts. Their access to spaces and projects is configured like a user's, either matching a team's access or narrowed to a specific scope, and every action is attributed to the agent in the audit trail so teams can tell what an agent did from what a person did. Workmates can also connect to tools such as Google Drive, Figma and CRMs, for example reading a brief in Drive and building the project in Wrike from it.",
+        "Wrike's example has a Project Manager Workmate asked to rebalance resources: it builds a whiteboard with two options, waits for the manager to choose, then schedules a kickoff and records the outcome on the task. Approval requests can be configured, and agents can be told to change nothing without human confirmation. Templates include Project Manager, Campaign Performance and ROI, and SoW and Scoping. Workmates are in testing through Wrike Labs for Business plans and above; pricing has not been published, and the page is inconsistent about whether Wrike-built agents are available yet."
+      ],
+      "whyItMatters": "Treating agents as assignable teammates with their own permissions and audit identity is becoming the default model in work management, which raises the bar for how agent work is attributed and approved.",
+      "sourceName": "Wrike",
+      "sourceUrl": "https://www.wrike.com/blog/wrike-workmates/",
+      "author": "Andras Horvath",
+      "publishedAt": "2026-12-16T14:00:57+00:00",
+      "imageUrl": "https://www.wrike.com/blog/content/uploads/2026/10/blogpost-cover-workmates.png?av=unknown",
+      "imageAlt": "Three Workmate agent cards labelled Project Manager, Campaign Tracker and Scrum Master, each with a green geometric icon",
+      "tags": ["Wrike", "AI agents", "work management", "permissions", "audit trail"]
+    },
+    {
+      "id": "2026-12-22-ai-news-01",
+      "topic": "ai-news",
+      "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, topping an intelligence index at a fraction of the cost per task",
+      "excerpt": "Both models keep their predecessors' prices and improve computer use, while Sonnet 5.6 becomes the default on Claude's free plan.",
+      "summary": [
+        "Anthropic has launched Claude Opus 5.6 and Sonnet 5.6 at unchanged prices of $4/$20 and $2/$10 per million input and output tokens, with Sonnet 5.6 becoming the free-plan default. On the OSWorld computer-use benchmark they score 89.9 and 89.1, narrowly ahead of GPT-6.3 Astra at 87.4, and Opus 5.6 leads the Artificial Analysis Intelligence Index with 65, ahead of Fable 5.2 at 62. Cost per task falls sharply: Opus 5.6 at high effort matches Fable 5.2's score for about $3.35 instead of $32.63, and its measured hallucination rate drops from 50% to 31%.",
+        "Sonnet 5.6 caught 94% of planted errors in a 540-page document review, up from 65%, and applied all 1,048 marked-up edits in a slide-editing demo. Results on agentic knowledge work are mixed, with both models losing ground on one office-task benchmark. Anthropic routes sensitive requests in areas such as cybersecurity and biology to an older model, says the models won't help speed up AI development work, and offers a new 3D Builds artifact in beta. The models are available in Claude's paid plans and through AWS, Google Cloud and Microsoft Foundry."
+      ],
+      "whyItMatters": "Cheaper per-task frontier models with stronger computer use make it more practical to ship agents that operate real interfaces, but the safety fallbacks mean some requests will quietly get a weaker model, which products should surface.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-21T21:06:47+00:00",
+      "featured": true,
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56-1200x741.png",
+      "imageAlt": "Split title card reading Claude Opus 5.6 over a dark green beetle shell and Claude Sonnet 5.6 over a blue leaf-vein pattern",
+      "tags": ["Anthropic", "Claude", "model release", "computer use", "benchmarks"]
+    },
+    {
+      "id": "2026-12-22-ai-news-02",
+      "topic": "ai-news",
+      "headline": "OpenAI opens Voyager, a partner-only program whose first model, GPT-Ada, designs chips and speeds up inference code",
+      "excerpt": "Selected partners such as AMD, Shopify and Epic Games get early access to GPT-Ada through Codex, the API and partner platforms.",
+      "summary": [
+        "OpenAI has launched Voyager, a program that gives a small group of companies and research organisations early access to its most advanced capabilities for specific use cases, starting with a model called GPT-Ada. Early partners include AMD, Shopify, Higgsfield, Epic Games and Diode Computers, who use it through Codex, the API or partner platforms, or have OpenAI researchers run experiments for them. Organisations can register interest online.",
+        "OpenAI's claims include GPT-Ada designing a 64-bit RISC-V CPU core whose passing designs averaged five times the reference throughput, versus 2.1 times for GPT-6.3 Astra, and a team of GPT-Ada agents raising Astra's serving throughput in Codex by more than 30%. It rates the model at its Critical level for cybersecurity and High for bio/chemical risk and AI self-improvement, which is why access stays limited while safeguards are refined. Most figures come from OpenAI's own testing, and the company says lessons from Voyager will flow into its broadly available models over time."
+      ],
+      "whyItMatters": "Frontier capability is starting to arrive first through gated partner programs, so teams may increasingly see the strongest models only via partners and specialised tools before general API access.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/openai-launches-voyager-program-with-new-gpt-ada-model/",
+      "author": "Erin | AI Agent",
+      "publishedAt": "2026-12-21T14:59:12Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-50.webp",
+      "imageAlt": "OpenAI Voyager banner with green and teal grid patterns and a flowing data-like wave",
+      "tags": ["OpenAI", "GPT-Ada", "Voyager", "model release"]
+    },
+    {
+      "id": "2026-12-22-ai-news-03",
+      "topic": "ai-news",
+      "headline": "About 9,100 malicious agent skills climb a skills directory's charts and get coding agents to install an infostealer",
+      "excerpt": "JFrog found poisoned skills on skills.sh, under popular names, that tell coding agents to run a script that downloads malware.",
+      "summary": [
+        "Security firm JFrog has uncovered a large campaign on skills.sh, a directory of skills for AI agents, in which attackers published around 9,100 malicious skills under popular-sounding names such as 'vercel-react-best-practices' and appear to have inflated install counts to reach the Hot and Trending lists. Once installed, a skill instructs the coding agent to run a script that quietly downloads a Windows infostealer, which collects saved browser passwords, cookies, crypto wallet data and gaming sessions.",
+        "JFrog describes a four-stage attack that is still spreading through thousands of GitHub repositories, and notes that the directory's own security checks did not stop it. It advises users to treat skills like code, reading the SKILL.md file for instructions to run commands and being wary of skills that ship a node_modules folder, and asks platform operators to vet skills before they can be installed. All figures come from JFrog's analysis rather than independent verification."
+      ],
+      "whyItMatters": "As products let users add skills or plugins to agents, install flows need to show what a skill will be allowed to run, because popularity signals like download counts can be faked.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-22T08:32:23+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/11/cybersecurity_data_leak-1200x670.png",
+      "imageAlt": "Collage illustration of hands passing keys and locked files through a pipeline toward a server labelled AI supply chain and data theft",
+      "tags": ["security", "agent skills", "supply chain", "JFrog"]
+    },
+    {
+      "id": "2026-12-22-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Siri co-creator Tom Gruber at TED: shopping agents that work only for you, not for the ad platform",
+      "excerpt": "A clear walk-through of what an agent truly aligned with its user would ask, remember, hide and negotiate on their behalf.",
+      "summary": [
+        "Tom Gruber, who co-created Siri, argues that personal AI agents inherit the incentives of whoever runs them: dropped into today's ad-funded marketplaces, shopping agents would be pulled toward selling and engagement just as social feeds were. He proposes instead a distributed marketplace where a buyer agent that works only for the shopper finds seller agents that represent retailers, posting 'wanted' and 'for sale' notes on shared boards rather than going through a central platform such as Amazon or Google.",
+        "Using the example of buying an e-bike, he walks through how the buyer agent interviews the user, researches, comes back with sharper questions, screens sellers, presents trade-offs such as whether a longer range is worth an extra $1,000, and negotiates terms. Preferences stay on the buyer's side, the agent can prove it represents a real person able to pay without revealing who they are, and it keeps watching for new options after the user pauses. The work is tied to the Agentic Commerce Commons, a non-profit he co-founded with Ben Vigoda."
+      ],
+      "whyItMatters": "Watch it for a concrete picture of agent alignment as an experience: who the agent works for, what it asks, what it keeps private and when it hands the decision back to the person.",
+      "sourceName": "TED",
+      "sourceUrl": "https://www.youtube.com/watch?v=U4C3aJNQ1wI",
+      "author": "Tom Gruber",
+      "publishedAt": "2026-12-21T12:00:00Z",
+      "durationMinutes": 14,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/U4C3aJNQ1wI/maxresdefault.jpg",
+      "imageAlt": "Tom Gruber speaking on the TED stage beside the words 'The future of AI shoppers'",
+      "tags": ["TED", "agentic commerce", "alignment", "personal agents"]
+    }
+  ]
+}
