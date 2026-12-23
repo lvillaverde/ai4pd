@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T07:40:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-23-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Instinct can now browse Amazon over iMessage, but checkout hands you off to Alexa",
+      "excerpt": "Amazon lets the texting assistant Instinct search its catalog, then sends buyers to Alexa for Shopping to pay.",
+      "summary": [
+        "Amazon has signed a deal with Instinct, a startup whose AI assistant lives in iMessage and RCS chats, so it can search Amazon's catalog of hundreds of millions of products and suggest items based on what it already knows about the user. The integration runs on Amazon's Shopping MCP server, launches first for US users on iOS and Android, and does not require logging in or linking an Amazon account. Terms of the deal were not disclosed.",
+        "Instinct cannot complete a purchase itself. When a user is ready to buy or wants to explore related products, the assistant hands over a link to continue in Alexa for Shopping on Amazon's app or site, so the person has to switch agents mid-task. TechCrunch reads the arrangement as lead generation on Amazon's terms; Amazon still has no such deal with Meta, whose Muse agent it blocked in September."
+      ],
+      "whyItMatters": "Handoffs between agents owned by different companies are becoming a real flow, and designers need to make the moment one agent passes the task, and the context, to another feel continuous rather than like a dead end.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "author": "Sarah Perez",
+      "publishedAt": "2026-12-21T14:52:36Z",
+      "featured": true,
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
+      "imageAlt": "Hands holding a phone showing an Instinct message thread with an Amazon product card for Bose earbuds, running shoes in the background",
+      "tags": ["agentic commerce", "Amazon", "Instinct", "MCP", "agent handoff"]
+    },
+    {
+      "id": "2026-12-23-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "Cognition's Devin arrives on iPhone and iPad: start coding sessions, answer its questions and merge PRs from your phone",
+      "excerpt": "The cloud coding agent now pings you when it needs input and lets you review and merge pull requests on mobile.",
+      "summary": [
+        "Cognition has released its AI coding agent Devin as a native app for iPhone and iPad after a waitlisted beta that began on September 28. Developers can kick off a session, receive a push notification when Devin needs input, see pending decisions in a dedicated 'Needs' section with the related pull request attached, and review and merge code without a computer. The app also offers hands-free live voice sessions, and an Android version built by one of Devin's own bots is in open testing.",
+        "Devin keeps running in the cloud after the app is closed, which TechCrunch says keeps it clear of Apple's tougher stance on vibe-coding apps that act as runtimes. The app is free, with in-app subscriptions of $25.99 a month for Pro and $259.99 for Max, slightly more than on the web. Cognition, recently valued at $78 billion, says its annualized revenue grew from nearly $900 million in September to over $1.4 billion."
+      ],
+      "whyItMatters": "A single 'needs your input' queue plus push alerts is emerging as the standard mobile surface for supervising long-running agents, a pattern that fits any product where agents work in the background on team tasks.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "author": "Sarah Perez",
+      "publishedAt": "2026-12-22T16:41:50Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+      "imageAlt": "Cognition founder and CEO Scott Wu",
+      "tags": ["Devin", "Cognition", "coding agents", "mobile", "notifications"]
+    },
+    {
+      "id": "2026-12-23-ai-agents-ux-03",
+      "topic": "ai-agents-ux",
+      "headline": "Friend turns its AI pendant into an errand-running agent and charges $999 a month for it",
+      "excerpt": "The wearable companion can now browse the web and buy things for you, with a $199 web-only tier.",
+      "summary": [
+        "Friend, the AI companion worn as a pendant, is being relaunched as an agent that can browse the web and make purchases for its owner while still texting them about their day. Founder Avi Schiffmann set the price at $999 a month for the pendant plus software, or $199 a month for a web chatbot after 50 free monthly messages. Existing owners get three months free, and the new pendant adds a 40-hour battery, better onboarding and speaker recognition.",
+        "Schiffmann says inference for an active user costs $500 to $900 a month and expects that to fall. Friend has about 5,000 users, only a couple hundred of whom own pendants, and the new hardware was not yet shipping when TechCrunch wrote the story. The report does not say whether users must approve purchases before the agent makes them, or what spending limits apply."
+      ],
+      "whyItMatters": "Pricing an agent near the cost of its inference shows how expensive always-on assistants still are, which makes clear usage meters and spending approvals a core part of the experience, not an afterthought.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "author": "Sarah Perez",
+      "publishedAt": "2026-12-22T21:13:30Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+      "imageAlt": "A woman in headphones walks past a Friend pendant poster defining 'friend' in a New York subway station",
+      "tags": ["Friend", "wearables", "AI companion", "pricing", "agents"]
+    },
+    {
+      "id": "2026-12-23-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Designing AI recommendations people can own: a five-question check of source, assumption, impact, control and rationale",
+      "excerpt": "Victor Yocco offers a diagnostic for giving people enough grounding to stand behind what an AI proposes.",
+      "summary": [
+        "In a long Smashing Magazine piece, UX researcher Victor Yocco argues that once a person must act on an AI recommendation and answer for the result, transparency alone is not enough; the interface has to support ownership. He proposes five questions: can users inspect the evidence tied to each claim, spot and edit the assumption most likely to change the outcome, preview the people and records affected, modify, stop or recover from the action, and record their own reason for accepting or rejecting it.",
+        "He names anti-patterns such as confidence numbers with no practical meaning, dumped process traces, consent that arrives after changes are made, and the same depth of disclosure for trivial and irreversible actions. Support should scale with consequence, reversibility, reach, uncertainty and accountability, and teams can test it with 'Trust Triage', adding one layer at a time. The worked examples, including merging 47 duplicate records and a P1 escalation, are fictional composites."
+      ],
+      "whyItMatters": "Give every consequential agent proposal an editable 'assumption chip' and an impact preview listing who and what will change, and ask for a user rationale only when accountability truly requires it.",
+      "sourceName": "Smashing Magazine",
+      "sourceUrl": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "author": "Victor Yocco",
+      "publishedAt": "2026-12-22T13:00:00Z",
+      "imageUrl": "https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
+      "imageAlt": "Smashing Magazine title card with the article name, a photo of author Victor Yocco and the red Smashing cat mascot",
+      "tags": ["trust", "human-in-the-loop", "explainability", "decision support", "undo"]
+    },
+    {
+      "id": "2026-12-23-ai-news-01",
+      "topic": "ai-news",
+      "headline": "OpenAI's GPT-6.2 Cyber cracked a router from its firmware alone, as Daybreak adds a stronger security model",
+      "excerpt": "OpenAI reports its new cyber model found and patched a wireless takeover flaw with only a goal and a binary.",
+      "summary": [
+        "OpenAI is expanding its Daybreak security program with GPT-6.2 Cyber, which it calls its strongest model for finding exploits, patching bugs and red-teaming its own fixes. In OpenAI's testing it often worked from just a broad goal, sometimes writing its own emulators to run firmware. Given only a router's firmware binary, it found a flaw allowing wireless takeover within Wi-Fi range, then patched the binary and confirmed the fix on the device. On ExploitBench Plus it succeeded 82.7% of the time versus 63.5% for Gemini Titanium.",
+        "The model is limited to select customers in the Daybreak Red tier, including through Amazon Bedrock, and OpenAI is adding restrictions around cryptography attacks with a separate pilot for trusted researchers. It plans to open Daybreak Blue to more defenders in the new year. All benchmark figures come from OpenAI rather than independent evaluators, and the launch lands amid criticism that labs are selling defenses against risks their own models raise."
+      ],
+      "whyItMatters": "Models that need only a goal to act autonomously raise the bar for permission tiers, scoped access and audit trails in any product that lets agents touch real systems.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-22T19:11:10Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+      "imageAlt": "White OpenAI logos repeated on a red background",
+      "tags": ["OpenAI", "cybersecurity", "GPT-6.2 Cyber", "Daybreak"]
+    },
+    {
+      "id": "2026-12-23-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Moonshot's Kimi K3.2 Flash ties its Pro model on the Intelligence Index but uses 3.4 times the tokens",
+      "excerpt": "The cheap, fast model has a 1M-token context and is pitched as a subagent, though it can stray outside its task.",
+      "summary": [
+        "Moonshot has released Kimi K3.2 Flash, its first small model for everyday work, with a one-million-token context window and text, image and video input. It scores 43 on the Artificial Analysis Intelligence Index, tying Kimi K3.1 Pro, and is priced at $0.30 per million input tokens and $1.20 per million output tokens. Moonshot suggests a Pro model plan and check agentic work while parallel Flash instances act as subagents that explore code, make changes or run tests.",
+        "The catch is verbosity: it averages about 277,000 output tokens per task, roughly 3.4 times K3.1 Pro, which can erase much of the savings on hard tasks. Moonshot also warns it may wander into files outside a task's scope and recommends sandboxing, restricted permissions and manual approvals. It is rolling out in Kimi's apps and Kimi Code now, with API access and open weights promised in the coming weeks."
+      ],
+      "whyItMatters": "Cheap subagent models shift cost and scope control onto product design, so orchestration interfaces need visible token budgets and clear boundaries on what each agent may touch.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-22T14:12:59Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/06/kimi_logo.png",
+      "imageAlt": "Lime-green Kimi 'K' logos repeated on a black background",
+      "tags": ["Moonshot", "Kimi", "models", "subagents", "pricing"]
+    },
+    {
+      "id": "2026-12-23-must-watch-01",
+      "topic": "must-watch",
+      "headline": "AI & Design Podcast: should you add AI at all, how to show AI costs in the UI, and is the Double Diamond dead?",
+      "excerpt": "A sharp 41-minute debate on when AI earns its place in a product and how to design for its running costs.",
+      "summary": [
+        "In episode 44 of the AI and Design podcast, hosts Dan Saffer and Nik Martelaro start with Victor Yocco's four-question audit for deciding whether a feature needs AI and his 'break-even line' between benefits and costs to the user, and ask whether knowledge workers need regular practice to avoid skill atrophy, like pilots' manual flying hours. They then discuss SAP design chief Arin Bhowmick's argument that budget anxiety and bill shock are UX failures, and how to make AI costs visible.",
+        "The second half takes on Jeff Humble's claim that AI has made the Double Diamond obsolete; the hosts disagree, arguing it depends on how well a team already knows its users and that shared frameworks keep teams aligned. They close with Anthropic's 'Working with AI' report and Andy Budd's response that designers are being replaced by colleagues who use AI, and ask how long 'good enough' design can last."
+      ],
+      "whyItMatters": "It pairs a practical test for whether a feature should use AI with a concrete discussion of designing usage meters and credits, two decisions every team shipping AI features faces now.",
+      "sourceName": "YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=HiH-YiI4D2I",
+      "author": "Dan Saffer, Nik Martelaro",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "durationMinutes": 41,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/HiH-YiI4D2I/maxresdefault.jpg",
+      "imageAlt": "Illustration of a floating web interface with image cards, a search bar and a color wheel on a soft gradient background",
+      "tags": ["podcast", "AI costs", "design process", "Double Diamond"]
+    }
+  ]
+}
