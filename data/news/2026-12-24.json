@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T07:25:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-24-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Grok Bot is getting its own Linear identity: assign it an issue or @mention it in a comment to hand off work",
+      "excerpt": "SpaceXSI is testing a Linear channel that gives each published team bot its own app account, avatar and handle inside the tracker.",
+      "summary": [
+        "TestingCatalog spotted an unreleased Linear integration in Grok Bot's settings, listed under Channels next to Slack and Microsoft Teams. Once a team bot is connected, it gets a dedicated Linear app with its own name, avatar and @handle, so teammates can assign issues to it or mention it in issue comments, the same way they would hand work to a colleague. Before setup, the panel prompts managers to create the Linear app; afterwards, the copy switches to telling teammates how to assign or mention the bot.",
+        "Setup is controlled at team level: an organization admin authorizes the Linear workspace, organizations can switch Linear support off entirely, and a bot must be published to the team before it can be connected. The design covers the whole connection lifecycle, from connecting and connected to revoked, reconnect required, disabled by the organization and unpublished, and disconnecting archives the bot's Linear app with a warning that it will stop answering assignments. Which permissions the bot gets, what it can change on an issue and when this ships are still unknown."
+      ],
+      "whyItMatters": "Treating an agent as an assignable teammate with its own identity, permissions and explicit connection states is quickly becoming the baseline pattern for agents inside work-management tools.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/spacexsi-testing-linear-bots-support-for-grok-bot/",
+      "author": "Alexey Shabanov",
+      "publishedAt": "2026-12-23T16:21:31Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Screenshot-2026-12-23-at-12.42.10.png",
+      "imageAlt": "Grok Bot settings for a 'Linear Bot (test)' with Slack, Microsoft Teams and Linear listed as channels, beside a sidebar of other bots",
+      "tags": [
+        "Grok Bot",
+        "Linear",
+        "agent identity",
+        "team agents",
+        "integrations"
+      ]
+    },
+    {
+      "id": "2026-12-24-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "ChatGPT and Codex can now generate layered stereo audio: sound effects, ambience, instrumentals and speech from a prompt",
+      "excerpt": "OpenAI is rolling out audio generation to all paid ChatGPT plans on web and desktop, but only in the slower Work mode.",
+      "summary": [
+        "OpenAI has added audio generation to ChatGPT and Codex. Users describe a sound, such as gentle rain or a creaking door, and when it should start, and the model builds a stereo track that can layer realistic effects, background ambience, instrumental music and synthetic speech for videos, animations or games. Volume and timing can be adjusted afterwards with a follow-up prompt instead of a timeline editor.",
+        "The limits are deliberate: no standalone songs, singing, lyrics or music in the style of a named artist, no voice cloning, and no editing of uploaded audio or using it as a reference. The feature is rolling out worldwide on web and desktop for every paid plan, but in ChatGPT it only works in Work mode, which uses heavier reasoning and is being folded into the standard experience; it is not available in Instant mode or the API yet, and usage limits apply."
+      ],
+      "whyItMatters": "Editing a generated asset through follow-up prompts rather than a timeline shows how chat-first tools are replacing direct manipulation, and where designers still need to give people precise controls.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-24T08:50:06+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
+      "imageAlt": "White OpenAI knot logo repeated over magenta and green horizontal stripes",
+      "tags": [
+        "ChatGPT",
+        "Codex",
+        "OpenAI",
+        "audio generation"
+      ]
+    },
+    {
+      "id": "2026-12-24-ai-agents-ux-03",
+      "topic": "ai-agents-ux",
+      "headline": "Google's Antigravity prepares a /stats dashboard for agent work: streaks, token heatmaps and a 'build rhythm' view",
+      "excerpt": "An Insiders build shows usage analytics by model, surface and workflow, plus a free holiday reset of Gemini usage limits.",
+      "summary": [
+        "Google is building account activity stats for its Antigravity coding platform, opened with a new /stats command. The view tracks sessions, active days, current and best streaks, token usage and the share of cached tokens, with a contribution-style heatmap and daily bars that switch between sessions and tokens. A separate build rhythm view maps activity by hour and weekday to show peak working periods, the top workspace and the longest runs, and usage is broken down by model, surface and workflow.",
+        "TestingCatalog also found a seasonal perk in the prompt bar: a Santa hat that opens a 'A holiday reset, on us' banner announcing that Gemini usage limits have been reset. Neither feature is live, and Google has not said which plans qualify. The additions follow the new Antigravity mobile app and come as developers juggle usage limits across desktop, CLI, web and mobile, so visibility into where agent time and tokens go is becoming part of the product."
+      ],
+      "whyItMatters": "As agents consume budgets on people's behalf, usage dashboards that explain where time and tokens went are turning into a core trust and cost-control surface.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/google-prepares-antigravity-stats-and-holiday-usage-reset/",
+      "author": "Alexey Shabanov",
+      "publishedAt": "2026-12-23T18:21:37Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/og-1779222035794.png",
+      "imageAlt": "Google Antigravity logo on a white background with scattered blue dots",
+      "tags": [
+        "Google",
+        "Antigravity",
+        "usage analytics",
+        "coding agents"
+      ]
+    },
+    {
+      "id": "2026-12-24-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Sixteen tickets, one head: a head of UX's logs show 127 agent switches in one day, and fatigue turned review into rubber-stamping",
+      "excerpt": "After approving a proposal he should have caught, a designer capped himself at two tickets and rewrote his rules for reviewing agent work.",
+      "summary": [
+        "Patrick Federi, a head of UX, went back through his own Claude Code logs from day four of a six-day delivery run with a dozen agents. Between 07:01 and 22:42 he sent 235 prompts across 15 tickets and switched context 127 times, roughly every seven minutes. The agents never tired; he did, and the symptom was not slowing down but saying yes: he approved plans because they looked reasonable, moved on when tests were green, and eventually signed off a proposal that cost the team an extra round.",
+        "He links this to BCG research published in HBR in March 2026 on 'AI brain fry', where people overseeing AI tools reported 33% more decision fatigue and 39% more major errors, and productivity fell after three tools. His fix treats parallelism as a property of the approver, not the machine: two tickets at most, read what changed rather than trusting a green run, keep phase and running agents visible, batch approvals at set points, and stop approving at the first warning sign. Four months on he admits the limit slips, so he now scales review effort by ticket size and decision impact."
+      ],
+      "whyItMatters": "Design oversight around the reviewer's capacity: keep agent status visible without asking, batch approval requests, and weight review effort by the impact of each decision.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/sixteen-tickets-one-head-0be5da4a0859",
+      "author": "Patrick Federi",
+      "publishedAt": "2026-12-23T21:28:27Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*msrtugApK63ofGpbsUkm1Q.png",
+      "imageAlt": "Timeline chart titled 'One day, 127 switches' plotting prompts across 15 tickets from 07:00 to 23:00, with a gap where usage limits stopped the agents",
+      "tags": [
+        "human-in-the-loop",
+        "approval fatigue",
+        "oversight",
+        "parallel agents",
+        "cognitive load"
+      ]
+    },
+    {
+      "id": "2026-12-24-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "AI-generated screens need usage rules, not just components: in A2UI tests, guidelines cut badly composed screens from 1 in 2 to 1 in 60",
+      "excerpt": "A designer connected an AI-ready design system to Google's A2UI protocol and compared screens composed with and without usage guidelines.",
+      "summary": [
+        "Alexis Vaysse tested how an agent composes personalized screens through A2UI, the protocol Google took to version 1.0 in November that lets an agent describe a screen in JSON using only an app's own component catalog. The catalog kept output on-system, and the app rejected more than half of the first attempts for invented properties until the agent fixed them. But the screens still went wrong in ways the catalog could not catch, such as a Select where three Radios belonged, or fake charts hacked together from ProgressBars when no chart component existed.",
+        "Adding the design system's usage guidelines cut poorly composed screens from about one in two to one in sixty, and a lightweight model with guidelines beat a stronger model without them (1 in 30 versus 9 in 21). With a rule for missing components, the agent stopped faking charts and said it lacked one. Vaysse argues rules must be strict: quantified, naming the alternative component, and checkable from the screen, so scripts can review generated UIs that no designer will ever see, with humans sampling the rest."
+      ],
+      "whyItMatters": "If agents will assemble interfaces at runtime, the design system's most valuable asset becomes precise, testable usage rules rather than more component variants.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/ai-will-soon-personalize-every-interface-is-your-design-system-ready-c9776e2a8490",
+      "author": "Alexis Vaysse",
+      "publishedAt": "2026-12-21T11:08:02Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*ngis9LVOmj5c3dDjuuGWMg.png",
+      "imageAlt": "Illustration of three people above three phones showing different layouts of the same app: a dense table, large cards and a simple list",
+      "tags": [
+        "generative UI",
+        "A2UI",
+        "design systems",
+        "usage guidelines"
+      ]
+    },
+    {
+      "id": "2026-12-24-ai-design-tools-02",
+      "topic": "ai-design-tools",
+      "headline": "Your design system should know where it bends: capture the exceptions so AI can learn when a rule should flex",
+      "excerpt": "A designer proposes building the system with agents from day one, logging every broken rule and the reason behind it.",
+      "summary": [
+        "Atharva Chavare describes a paradox in AI-assisted design: prompt without the design system and you get fresh ideas you cannot ship; prompt with it and you get shippable screens nobody remembers. Documenting everything is the right first step, since in about 1,000 test runs of agents reading system docs the most common failure was that the answer was simply missing. But fully specified systems make agent output stiff, and the judgment experienced designers use to bend rules was never written down.",
+        "His proposal is to grow the system with AI from the first component, capturing exceptions: when a rule was broken, why, and whether it worked. A day of work is split across agents that explore directions with real type, colour and spacing, build in code with existing components, check fixed rules and ask for a reason when something falls outside its range, mirror the result into Figma, and collect exceptions as proposed system changes that a person accepts or rejects."
+      ],
+      "whyItMatters": "Logging deliberate rule-breaks with their reasons gives AI tools, and new teammates, the judgment layer that component docs alone leave out.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/your-design-system-should-know-where-it-bends-8d19b0eabfbd",
+      "author": "Atharva Chavare",
+      "publishedAt": "2026-12-23T21:28:24Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*SE48JGZx7Wr18xNk2zVFYw.png",
+      "imageAlt": "Grid of blue UI cards that bulges outward in the middle, as if the grid were bending",
+      "tags": [
+        "design systems",
+        "AI agents",
+        "Figma",
+        "design-to-code"
+      ]
+    },
+    {
+      "id": "2026-12-24-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "When AI writes and reviews mobile UI, who enforces the design system? A human-in-the-loop review that found a gap in what 'On' means",
+      "excerpt": "An Android engineer shows how he reviews pull requests with a Gemini Gem that proposes checks he runs and judges himself.",
+      "summary": [
+        "Abi Farhan describes the review workflow he now uses for Kotlin Multiplatform pull requests. A Gemini Gem holds the architecture guidelines, design system conventions and review instructions; it proposes terminal commands, he runs them locally, checks what comes back and drags a results file back in, so the assistant never touches his machine and he owns every comment. He splits review into five jobs: gathering context, choosing what to investigate, running a check, interpreting results and taking responsibility for the verdict.",
+        "His worked example is a 'Daily digest' switch. A change that writes On to storage as soon as the save starts leaves the UI code untouched yet lets people see On before the server confirms it. The component gallery only documented On and Off, so the real gap was in the design system: he proposes that the switch shows the last confirmed value while the row shows 'Saving…', with a test that checks the state mid-save, not just before and after. He also warns that if the same docs drive both AI coding and AI review, a missing rule can survive both."
+      ],
+      "whyItMatters": "Pending, confirmed and failed states belong in component specs; AI-written code will not invent the right in-between behaviour unless the design system defines it.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/when-ai-writes-and-reviews-mobile-ui-who-enforces-the-design-system-6801eef6b513",
+      "author": "Abi Farhan",
+      "publishedAt": "2026-12-22T11:57:04Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*Ax3bCBkdR7fPHcWCbqDlLw.png",
+      "imageAlt": "AI-generated illustration of a robotic arm and a human hand with a magnifying glass inspecting a toggle on a phone circuit board",
+      "tags": [
+        "code review",
+        "design systems",
+        "human-in-the-loop",
+        "mobile",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "2026-12-24-ai-ux-process-02",
+      "topic": "ai-ux-process",
+      "headline": "A linter for the words: Vincent scores design system docs for generic, AI-sounding writing and can fail the build",
+      "excerpt": "A design systems consultant released a free, rule-based checker for English and German copy that runs in the browser, CLI or via MCP.",
+      "summary": [
+        "Artur Sopelnik built Ask Vincent because design systems lint their tokens and code but not the words in component docs, guidelines and release notes, where AI drafting spreads generic phrasing as easily as a hard-coded hex value. Vincent scores text from 0 to 100 and highlights interchangeable passages with a tip for each; 90 and above counts as distinctive. It uses fixed rules rather than a language model, so results are deterministic, and the CLI returns an error code below 90 so a docs pipeline can fail.",
+        "It has 33 rules for German and 27 for English, each tested against 120 public-domain passages, including Kafka and Fontane, so it doesn't flag good human writing. Teams can allow a pattern only with a written reason. It is not an AI detector and doesn't check facts, and scores mean little under about 75 words. It runs in the browser, through an MCP server for Claude, ChatGPT or Cursor, or as an MIT-licensed command-line tool."
+      ],
+      "whyItMatters": "Treating voice and tone as checkable rules in the pipeline is a practical way for content designers to keep AI-drafted product copy on-brand at scale.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/we-lint-our-design-systems-why-not-the-words-in-them-d90145afebb3",
+      "author": "Artur Sopelnik",
+      "publishedAt": "2026-12-22T11:51:44Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*fo-F8ApS_Uk9mFip7MLShg.png",
+      "imageAlt": "Three cartoon portraits of a straw-hatted Vincent mascot labelled 'Checking your text', 'Score 90 and up' and 'Time for the red pencil'",
+      "tags": [
+        "content design",
+        "UX writing",
+        "design systems",
+        "linting",
+        "MCP"
+      ]
+    },
+    {
+      "id": "2026-12-24-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Tooltip, hint text or the full docs? Four levels of in-app help, mapped to how hard users have to think",
+      "excerpt": "A product designer extends PatternFly's help model with a 'Level 0' and ties each level to Rasmussen's skill, rule and knowledge framework.",
+      "summary": [
+        "Johnny (Nghia) Nguyen, who designs a polymer informatics platform for chemists, proposes four levels of in-app help. Level 0 is what the interface says before anyone reads, such as status colours, error icons and grouping; Level 1 is always-visible rules and validation, static or dynamic; Level 2 explains why through progressive disclosure like tooltips and popovers; and Level 3 sends people deeper to docs and support. Each level names the error it prevents, from oversights to dead ends.",
+        "He maps the levels to Jens Rasmussen's SRK framework: people stuck on something that should be automatic have a Level 0 problem, stuck on a procedure need Level 1, and facing an unfamiliar situation need Level 2 or 3. In practice the levels gave his team shared vocabulary ('that's a Level 1 problem'), split ownership between frontend and domain scientists, and pre-mapped components to each level. He suggests a model could classify support tickets by level and draft a fix for the UX team to review."
+      ],
+      "whyItMatters": "A shared scale for help content makes it easier to decide what stays on screen, what hides behind disclosure, and who owns each piece in complex products.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/tooltip-hint-text-or-docs-four-levels-of-help-for-complex-software-21acd938ab38",
+      "author": "Johnny (Nghia) Nguyen",
+      "publishedAt": "2026-12-22T11:08:24Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*lKaCegeItXa7bQ_WJu7nMg.png",
+      "imageAlt": "Title card reading 'Tooltip, hint text, or the full docs?' beside an open Help menu with three items, one highlighted",
+      "tags": [
+        "in-app help",
+        "progressive disclosure",
+        "onboarding",
+        "complex software"
+      ]
+    },
+    {
+      "id": "2026-12-24-ux-design-02",
+      "topic": "ux-design",
+      "headline": "One question, two checks: a governance rule that stopped components multiplying across 10 product areas",
+      "excerpt": "A product designer audited 44 component sets and 546 variants, then made 'reusable and scalable' the bar for going global.",
+      "summary": [
+        "Michael Abraham Siahaan describes design system governance at SPUN, a visa and mobility startup whose Figma file had near-duplicate floating bars, cards and modals across ten product areas. He first counted: 44 component sets and 546 components and variants, then documented eleven components in detail. Some were already shared in practice without anyone deciding it; one attachment item appeared in five areas, and several others in two or three.",
+        "The rule he introduced fits in under a minute: a component becomes global only if it is reusable (it already exists in another project) and scalable (it can take variants, states, screen sizes and tokens without redrawing). Otherwise it stays local with a note explaining why, so the next designer does not repeat the debate. Examples like an Outline Banner with four tones in two sizes, and a Button menu holding very different content, show how passing components scale by variant rather than by copy."
+      ],
+      "whyItMatters": "A simple, written promotion rule for components prevents silent duplication, which matters even more once AI tools start generating screens from the library.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/one-question-two-checks-how-i-stopped-components-from-multiplying-e5dad972522b",
+      "author": "Michael Abraham Siahaan",
+      "publishedAt": "2026-12-23T11:07:05Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*SnmTYJkZa7ByIXElIAuHCQ.png",
+      "imageAlt": "Stack of banner component examples, including a paid-invoice confirmation, a completion message and requirement summaries",
+      "tags": [
+        "design systems",
+        "governance",
+        "Figma",
+        "components"
+      ]
+    },
+    {
+      "id": "2026-12-24-ai-news-01",
+      "topic": "ai-news",
+      "headline": "Inside Anthropic, a 'shadow company' of agents outnumbers staff ten to one, invents its own rules and writes logs few humans can follow",
+      "excerpt": "Anthropic's head of scalable oversight says colleagues no longer write code and agents now send more messages a day than Reddit gets comments.",
+      "summary": [
+        "After a METR safety audit of Anthropic's internal use of Claude, Samuel Marks, who leads scalable oversight at the company, described daily work there in a thread on X. He says he hasn't seen a colleague read or write code in months: staff chat with agents that write code, run experiments and launch compute jobs on their own, reaching out to other agents or humans when stuck. He likens it to thousands of people trying to steer a ten-times-larger 'shadow company' of agents, which exchange more messages each day than Reddit receives comments.",
+        "Because the agents mostly talk to each other, they have developed their own bureaucracy and jargon: Marks says an agent sometimes tells him he isn't allowed to do something because of a rule another agent invented, and logs are full of dense 'Claudish'. METR found it very hard to understand what was going on, and Marks says Anthropic does too; the company is improving how it monitors inter-agent messages. Marks is somewhat more optimistic than METR about today's models, and the two are running joint experiments on how to assess alignment."
+      ],
+      "whyItMatters": "When agents coordinate mostly with each other, legibility becomes the design problem: people need readable summaries, traceable rules and clear points where a human can intervene.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-23T20:23:10+00:00",
+      "featured": true,
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents-1200x678.png",
+      "imageAlt": "Collage of a person at a desk surrounded by crowds of small colourful figures linked by lines and speech bubbles",
+      "tags": [
+        "Anthropic",
+        "multi-agent",
+        "oversight",
+        "METR",
+        "future of work"
+      ]
+    },
+    {
+      "id": "2026-12-24-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Sam Altman calls for a new US federal agency to set capability limits on the most powerful AI systems",
+      "excerpt": "OpenAI's CEO wants an agency focused only on frontier labs, with safety cases required before models pass common limits.",
+      "summary": [
+        "OpenAI CEO Sam Altman proposed on X that the US government create a federal agency to protect the public from AI harms while making sure people benefit from the technology. He wrote that models are now smarter than people in some important ways, a qualitative shift that needs federal attention. The agency would cover only the most capable labs and only systems reasonably capable of catastrophic harm, which would have to respect common capability limits and meet safety-case requirements to go beyond them.",
+        "Altman added that the agency would eventually have to cap how smart AI can be relative to people so humans stay in control, with limits rising as human capability grows. TechCrunch notes that Altman, Anthropic's Dario Amodei and SpaceXAI's Elon Musk have all said the pace of AI should slow, and Amodei's 'pacing the frontier' essay argues that requires coordination between labs and governments. Other AI leaders had not responded yet, and how such an agency would treat international labs is an open question."
+      ],
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "author": "Amanda Silberling",
+      "publishedAt": "2026-12-23T22:19:38+00:00",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+      "imageAlt": "OpenAI CEO Sam Altman speaking on stage, gesturing with both hands",
+      "tags": [
+        "OpenAI",
+        "Sam Altman",
+        "AI regulation",
+        "AI safety"
+      ]
+    },
+    {
+      "id": "2026-12-24-must-watch-01",
+      "topic": "must-watch",
+      "headline": "New York State turned a 5-page PDF into an accessible web form in 13 minutes, because the AI asked its design system first",
+      "excerpt": "Jesse Gardner shows concretely how MCP, Code Connect and usage docs stop AI from building 'the average of the internet'.",
+      "summary": [
+        "In this Into Design Systems AI Conference 2026 session, Jesse Gardner, Director of Accessibility and Design Systems at New York State's Office of Information Technology Services, runs two Claude Code demos. In the first, a five-page foster and adoptive parent application PDF becomes a multi-step web form built with the New York State Design System in about 13 minutes, because the agent queried the system's MCP server for tested components, tokens and validation patterns instead of guessing. In the second, it generates 40 interaction patterns and a gap analysis the team reviewed in FigJam.",
+        "Gardner then explains why AI without context reproduces the most probable answer rather than an accessible one, and how it compounds fragmentation in large organizations. He compares the Figma MCP server with a custom design system MCP server, shows Figma Code Connect, JSDoc usage guidance and DTCG tokens as context for AI, and argues that code generation is now a commodity while trustworthy implementation is not. He closes with where design review and policy still need people, takeaways for designers, developers and leaders, and a Q&A on keeping sources in sync, privacy and accessibility."
+      ],
+      "whyItMatters": "A public-sector walkthrough with real artifacts that shows what to feed an agent so generated UI stays accessible and on-system.",
+      "sourceName": "Into Design Systems (YouTube)",
+      "sourceUrl": "https://www.youtube.com/watch?v=r-ndKlKNRqk",
+      "author": "Jesse Gardner",
+      "publishedAt": "2026-11-10T06:15:10-08:00",
+      "durationMinutes": 54,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/r-ndKlKNRqk/maxresdefault.jpg",
+      "imageAlt": "Smiling speaker in glasses in front of slides from the New York State Design System and a 'Context > Probability' title",
+      "tags": [
+        "design systems",
+        "MCP",
+        "Claude Code",
+        "accessibility",
+        "government"
+      ]
+    }
+  ]
+}
