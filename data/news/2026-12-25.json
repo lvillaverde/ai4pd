@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T07:30:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-25-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "An outreach budget for always-on agents: one unprompted offer a day, a week's silence after no reply, and quiet when in doubt",
+      "excerpt": "LangChain's playbook for agents that live in Slack spells out when a background agent may speak up, what it remembers and who can cancel its check-ins.",
+      "summary": [
+        "LangChain's Nathan Drezner published a set of patterns for persistent agents: assistants that sit in a workspace such as Slack, follow up on long-running work, run on schedules and remember earlier conversations. The patterns are watch mode (the agent reads a channel and replies only to direct asks or when it can add something, otherwise posting a silent marker), goals stored as files with a status and next step, shared skills such as a morning brief, an hourly heartbeat created per user, nightly memory consolidation it calls dreaming, and swarms of subagents behind one lead agent.",
+        "The most design-relevant part is the limit on unsolicited messages. By default the agent may make at most one unprompted offer per 24 hours, only in working hours and only with a clear reason; after an unanswered offer it waits seven days, declined topics stay closed until the person reopens them, and if it cannot confirm when it last reached out, it stays silent. Check-ins set in a channel belong to the agent and anyone there can cancel them, while DM check-ins belong to the person. The examples target LangSmith Managed Agents, which are in beta, and include no measured results."
+      ],
+      "whyItMatters": "Give proactive agents an explicit, visible outreach budget (frequency cap, working hours, cooldown after silence, remembered 'no') and make ownership of scheduled check-ins clear, so helpfulness never turns into notification spam.",
+      "sourceName": "LangChain Blog",
+      "sourceUrl": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+      "author": "Nathan Drezner",
+      "publishedAt": "2026-12-19T16:00:00Z",
+      "featured": true,
+      "imageUrl": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b26b913148ae582fbd4c411_6b26b8f67eff6cfd38452066_persistent-agents-cover-v3-skills.png",
+      "imageAlt": "A 24-hour timeline from 12 AM to 12 AM marking agent patterns: Dreaming, Skills, Watch mode, Goals, Agent swarms and Heartbeat",
+      "tags": ["proactive agents", "notifications", "memory", "scheduling", "Slack", "human-in-the-loop"]
+    },
+    {
+      "id": "2026-12-25-ai-news-01",
+      "topic": "ai-news",
+      "headline": "Cloudflare says incident response calls jumped 3,000% in December as attackers turn autonomous AI tools on weak test sites",
+      "excerpt": "Calls to Cloudflare's breach-response unit have surged since December 1, which the company blames on agentic offensive frameworks.",
+      "summary": [
+        "Cloudflare told TechCrunch that calls to its REACT incident response unit, launched in October 2025 to pair breached organizations with security staff, have risen 3,000% since December 1. The company links the spike to attackers, nation-states among them, using what it calls agentic offensive frameworks: autonomous AI tools that speed up campaigns by cycling through techniques or long credential lists until something works.",
+        "Cloudflare says these tools go for the weakest doors first, such as staging, development, test and QA sites that lack production-grade monitoring, patching and access control. It recommends treating non-production systems like production or putting them behind an identity-gated edge, and keeping an inventory of every public domain, subdomain and API endpoint. The figure covers calls to one vendor only, and Cloudflare did not immediately share more detailed growth data."
+      ],
+      "whyItMatters": "Preview links, staging builds and prototype environments that design teams share freely are now prime targets, so access control on non-production work has become part of shipping responsibly.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "author": "Sarah Perez",
+      "publishedAt": "2026-12-23T16:43:29+00:00",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
+      "imageAlt": "Orange Cloudflare banners hanging on the facade of the company's San Francisco headquarters",
+      "tags": ["security", "AI agents", "Cloudflare", "cyberattacks"]
+    },
+    {
+      "id": "2026-12-25-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Tencent open-sources Hy4.1 flash, a 12B-active model built for computer use at $0.07 per million input tokens",
+      "excerpt": "The successor to Hy4 flash scores 74.9% on OSWorld 2.1 and powers Tencent's WorkBuddy assistant, free to use until January 31.",
+      "summary": [
+        "Tencent released Hy4.1 flash, an open-weight mixture-of-experts model with 220 billion total parameters, 12 billion active per token, text and image input and a context window of up to one million tokens. Tencent reports 74.9% task success on the OSWorld 2.1 computer-use benchmark, 6.8 points above Hy4 flash from November, and says it beats its flagship Hy4 on SVG, 2D animation and visual design tasks. API pricing stays at $0.07 per million input tokens and $0.281 per million output tokens.",
+        "The model runs the automated computer use in WorkBuddy, Tencent's AI work assistant, which was also part of its reinforcement learning training and is free to use through January 31, 2027. Beta users reported roughly 25% faster replies and over 30% fewer tokens than the previous version, though that feedback was voluntary. Weights, including an INT4 build, are on Hugging Face and ModelScope under the Tencent Hy License, and the model is also available through OpenRouter and Tencent Cloud."
+      ],
+      "whyItMatters": "Cheap, open models tuned for operating screens and producing visual assets make in-product computer-use agents affordable to prototype, raising the bar for how such agents show what they are doing.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model/",
+      "publishedAt": "2026-12-24T23:52:30Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/hero.jpg",
+      "imageAlt": "Tencent Hy logo, a blue swirl emblem next to the wordmark, on a light grey background",
+      "tags": ["open models", "Tencent", "computer use", "pricing"]
+    },
+    {
+      "id": "2026-12-25-must-watch-01",
+      "topic": "must-watch",
+      "headline": "AI & Design Podcast season finale: design budgets cut to pay for AI, 2026 predictions graded and the year's top themes",
+      "excerpt": "A 48-minute year-end recap that argues AI gets a product 80% of the way while design delivers the slow, valuable last 20%.",
+      "summary": [
+        "In the last episode of 2026 and of their first season, Nik Martelaro and Dan Saffer discuss Benedict Sheppard's Harvard Business Review article on companies cutting design budgets to fund AI. Sheppard co-wrote McKinsey's 2018 report The Business Value of Design and redid that analysis for 2021 to 2026. The hosts dig into the idea that AI can carry a product most of the way while design is the slow last stretch that creates value, and whether pieces like this persuade executives or just comfort designers.",
+        "They then grade the predictions they made in their first episode in January 2026 and each count down a personal top five themes of the year. The show notes link the material behind the conversation, including a paper on cognitive surrender to AI, Google's A2UI project for agent-driven interfaces, Jenny Wen's essay on the design process being replaced and Creative Boom's survey of 2027 predictions from creative leaders."
+      ],
+      "whyItMatters": "A compact way to catch up on the year's arguments about AI and design, and a ready-made case for defending design investment while teams pour budget into AI.",
+      "sourceName": "YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=IaNMKW_Hv7w",
+      "author": "Dan Saffer, Nik Martelaro",
+      "publishedAt": "2026-12-17T16:01:28Z",
+      "durationMinutes": 48,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/IaNMKW_Hv7w/maxresdefault.jpg",
+      "imageAlt": "Illustration of floating interface cards, a search bar and a colour wheel over pastel waves",
+      "tags": ["podcast", "design value", "year in review", "predictions"]
+    }
+  ]
+}
