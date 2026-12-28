@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T07:25:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-28-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "ChatGPT is reportedly building a Spotify player into the chat itself: full songs, playback controls and Liked Songs",
+      "excerpt": "A leaked screenshot shows a player bar under a ChatGPT reply that plays a full track without leaving the conversation.",
+      "summary": [
+        "OpenAI appears to be working on a Spotify music player that lives inside ChatGPT conversations, according to a screenshot shared on X by app researcher Nima Owji and reported by TestingCatalog. After linking a Spotify account, users would be able to play complete songs in the chat and add or remove tracks from their Liked Songs. In the screenshot, a request for calm late-evening music gets a short reply with a player bar below it showing album art, a progress slider, previous, pause and next buttons, a Spotify logo and an expand control.",
+        "Spotify was one of the first apps available inside ChatGPT in October 2025, but tapping a track then sent people out to the Spotify app; a March 2026 update added previews and full podcast episodes without a login. A built-in player would keep both playback and library actions in the conversation. Neither OpenAI nor Spotify has announced the feature, the screenshot has not been independently verified, and there is no release date."
+      ],
+      "whyItMatters": "Chat assistants are moving from linking out to embedding small, persistent controls in the thread, so plan which actions an AI reply should let people complete in place and which still need the full app.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/",
+      "author": "Erin, Alexey Shabanov",
+      "publishedAt": "2026-12-27T23:00:40Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Screenshot-2026-12-28-at-00.00.09.png",
+      "imageAlt": "ChatGPT conversation with a Spotify card for 'Last Christmas' by Wham!, a speaker picker and a floating mini player bar",
+      "tags": ["ChatGPT", "OpenAI", "Spotify", "in-chat apps", "conversational UI"]
+    },
+    {
+      "id": "2026-12-28-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Human-in-the-loop is not a strategy: only 6% of companies can monitor, detect and recover across most of their AI agents",
+      "excerpt": "CX Today argues that reviewers who can approve an agent's work still miss bad outcomes, and proposes three distinct kinds of human involvement.",
+      "summary": [
+        "Rob Wilkinson writes that as customer-service agents move from drafting replies to taking actions, a human reviewer standing by is no longer enough. He leans on EY's December 2026 report The Agentic AI Paradox: 44% of organizations already use agents for customer-facing tasks but only 23% would let them work independently; 62% have capable reviewers for most agents yet just 23% apply that oversight to every agent; a third say an agent reached or tried to reach data or tools outside its scope; and only 6% have a full chain of monitoring, detection and recovery.",
+        "Instead of one blanket review step, the piece separates approval before action for risky or hard-to-reverse decisions, intervention by exception for lower-risk work flagged by monitoring, and ownership after an incident for repair and root-cause work. Each agent action should be checked against three questions: can you see it happening, can you stop it before harm, and can you fix the result? Where any answer is no, autonomy should wait. EY notes errors took effect less often with connected controls (23% versus 38%), a correlation rather than proof."
+      ],
+      "whyItMatters": "Map every agent action to one of three modes (approve first, intervene on exception, own the cleanup) based on reversibility, and give each mode its own UI rather than one generic confirm dialog.",
+      "sourceName": "CX Today",
+      "sourceUrl": "https://cxtoday.com/human-in-the-loop-is-not-a-cx-strategy-for-2027",
+      "author": "Rob Wilkinson",
+      "publishedAt": "2026-12-24T12:01:00Z",
+      "imageUrl": "https://media.cxtoday.com/article-images/1796732964022-47816050-3688-415a-8213-73dff2c4c406-Human-in-the-Loop-AI-Is-Not-Enough-for-CX-in-2027.png",
+      "imageAlt": "A foot in a yellow canvas sneaker pressing a car pedal next to the brake",
+      "tags": ["human-in-the-loop", "oversight", "reversibility", "autonomy levels", "customer service"]
+    },
+    {
+      "id": "2026-12-28-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "An AI research synthesis can be accurate in every line and still mislead: split it into four jobs and check each one differently",
+      "excerpt": "A UX practitioner shows how AI summaries of interviews can drop minority findings and hide the judgment calls behind product decisions.",
+      "summary": [
+        "Minh N. Ly argues that the speed gains of AI research pipelines are real, citing survey reviews that once took ten researchers a week and now take an afternoon, but that a synthesis made only of true statements can still misrepresent a study. He breaks synthesis into four activities: extracting evidence, finding patterns, interpreting what they mean and deciding which findings should shape the product. Quotes and numbers can be checked against sources; interpretations and recommendations need weighing against context, missing data and alternative explanations.",
+        "He cites a benchmark from PYX Labs where synthesis was the weakest skill across seven frontier models (14% to 57% pass rates), while warning that a later refresh scored much higher, and a 2025 study showing summaries are more faithful to material at the start and end of their input. In an anonymized study of a drinks brand's app, twelve interviewees named four separate barriers; an automated pipeline could easily keep the common ones and drop the two people who flagged limited vending-machine coverage, without inventing anything."
+      ],
+      "whyItMatters": "AI summaries of research or feedback should show their coverage, keep links back to source evidence and flag interpretations separately from extracted facts, so teams can challenge the reasoning before acting on it.",
+      "sourceName": "UX Collective",
+      "sourceUrl": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e",
+      "author": "Minh N. Ly",
+      "publishedAt": "2026-12-27T14:03:39Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*ZmOz5138VC2PlxBnt262qg.png",
+      "imageAlt": "The author's exhibit of the four layers of research synthesis, with the evaluation, AI help and human responsibility for each",
+      "tags": ["research synthesis", "user research", "AI summaries", "evidence", "qualitative research"]
+    },
+    {
+      "id": "2026-12-28-ux-design-01",
+      "topic": "ux-design",
+      "headline": "'Put yourself in the user's shoes' is projection with good intentions: a usability test proved a team's shared hunches wrong",
+      "excerpt": "A designer explains why imagined empathy filters users through your own taste, and what changed once her team actually tested.",
+      "summary": [
+        "Martha Adeleke takes apart one of the most repeated lines in product design. Imagining another person's experience, she argues, really means running it through your own background, preferences and sense of what good looks like, and the more experienced a designer becomes, the stronger that lens gets. Her own team went into a usability test of a product they had worked on for a long time already convinced they knew which clunky areas were the problem.",
+        "The findings pointed elsewhere: participants barely noticed the issues the team had fixated on, and the real friction sat in onboarding and in low confidence on specific tasks linked to retention. The redesign went ahead as planned, but its focus shifted to those areas. Her conclusion is that empathy is a starting attitude, not evidence, and that it has to be paired with listening to and observing real users before deciding where to spend design effort."
+      ],
+      "whyItMatters": "Before a redesign, test even briefly to find where users actually struggle; expert intuition is good at spotting that something is off but poor at ranking what matters most.",
+      "sourceName": "Bootcamp",
+      "sourceUrl": "https://medium.com/design-bootcamp/put-yourself-in-the-users-shoes-is-incomplete-advice-9c2a923c9b2c",
+      "author": "Martha Adeleke",
+      "publishedAt": "2026-12-27T11:46:11Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*BRnVBfnr67KDDkwIhcA4bA.png",
+      "imageAlt": "Header illustration for the article on empathy and listening to users",
+      "tags": ["empathy", "usability testing", "user research", "design practice"]
+    },
+    {
+      "id": "2026-12-28-ux-design-02",
+      "topic": "ux-design",
+      "headline": "Ten rules for screens that show money, from tabular figures and real minus signs to totals that always add up",
+      "excerpt": "A design-system checklist covers alignment, signs, colour, currency labels and confirmation screens for financial interfaces.",
+      "summary": [
+        "Kseniya Savitsyna's checklist starts from how people read financial screens: they scan amounts down a column, check that totals match and look for the sign before the number. Her rules include using tabular figures on every money text style, right-aligning amounts and their headers, giving every change an explicit sign with both the amount and the percentage, reserving green and red for gains and losses only, and keeping the brand accent colour off amounts so they don't look like links.",
+        "The rest covers labelling the currency of every total and separating mixed currencies, keeping one decimal format per column, using the true minus sign (U+2212) so negatives line up with positives, drawing every figure from one dataset so totals match across dashboard, holdings and cash views, and showing the amount, fee and result on a confirmation screen before any money moves, with a button that names the action. The piece ends with a copyable checklist for design reviews and handoff."
+      ],
+      "whyItMatters": "Dashboards full of numbers, such as budgets, metrics or goal progress, gain trust from the same basics: tabular, aligned, signed figures and totals that match everywhere.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/finance-ui-checklist-10-rules-for-money-screens-635bdcdade40",
+      "author": "Kseniya Savitsyna",
+      "publishedAt": "2026-12-25T11:12:10Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*WjFUn63W6oAMCRs0YGpfEw.png",
+      "imageAlt": "Cover graphic titled ten rules for screens that show money",
+      "tags": ["design systems", "data display", "typography", "fintech", "checklist"]
+    },
+    {
+      "id": "2026-12-28-ai-news-01",
+      "topic": "ai-news",
+      "headline": "OpenAI says its AI has proposed a proof of the stronger Birch and Swinnerton-Dyer conjecture, six days after the weaker one",
+      "excerpt": "OpenAI posted the new results on GitHub; along the way its model developed two new mathematical theories, still awaiting review.",
+      "summary": [
+        "OpenAI has published a proposed proof of the stronger form of the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize Problems, The Decoder reports. It came about six days after the company's December 19 proposal for the weaker form. To get there, the internal model reportedly built two new mathematical theories, one of which runs across four long companion papers; mathematician Abhishek Saha estimates each could fill a substantial book if written out in full.",
+        "Saha calls the pace the clearest sign yet of something like recursive self-improvement happening inside OpenAI, though that is his reading. Both proofs still need independent checking, and The Decoder does not detail their technical content. The Clay Mathematics Institute recently said of a separate AI proof claim that it will not award prize money until humans understand the work, which sets the bar these results will face."
+      ],
+      "whyItMatters": "When AI output is too long or novel for people to check quickly, the hard design problem becomes verification: how to show reasoning, sources and review status so people can trust what they act on.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-27T10:45:24Z",
+      "featured": true,
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions-1200x670.png",
+      "imageAlt": "Collage of the OpenAI logo above a mountain made of torn paper strips covered in mathematical formulas",
+      "tags": ["OpenAI", "mathematics", "Millennium Prize", "AI research", "verification"]
+    },
+    {
+      "id": "2026-12-28-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Google DeepMind adds safeguards so Gemini won't help break widely used encryption",
+      "excerpt": "The restrictions roll out on the Carbon and Neon models, and DeepMind admits Gemini may occasionally refuse legitimate requests.",
+      "summary": [
+        "Google DeepMind has started rolling out safeguards on its newest Gemini models, Carbon and Neon, that block help with breaking widely used cryptographic schemes or undermining the mathematical assumptions behind them, and it will update its usage policy to match. DeepMind says some common encryption is not as secure as previously thought against attackers using AI or quantum computers, and that the risk is rising quickly as AI is applied to cryptanalysis.",
+        "Defensive security work, teaching, mathematical proofs and migration to quantum-resistant cryptography remain allowed. DeepMind expects only a limited number of very specific requests to be affected but concedes there will be some false refusals; it has not explained how the filter works. The move follows a joint OpenAI and Anthropic statement this month on stricter cryptanalysis safeguards and US agency calls, including from the NSA and CISA, to speed up the switch to quantum-safe encryption."
+      ],
+      "whyItMatters": "Topic-level refusals are spreading across major models, so AI features need clear refusal states that explain what is blocked and what users can still do.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-27T18:35:03Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
+      "imageAlt": "A glowing four-pointed Gemini star in yellow and blue on a dark purple background",
+      "tags": ["Google DeepMind", "Gemini", "AI safety", "encryption", "refusals"]
+    }
+  ]
+}
