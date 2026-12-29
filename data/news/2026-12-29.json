@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T07:40:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-29-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Codex Cloud now shows a live, clickable preview of the iPhone or iPad app it is building, right next to the chat",
+      "excerpt": "OpenAI's cloud coding agent can now run an interactive app preview in the browser or on an iPhone, with no Xcode setup.",
+      "summary": [
+        "OpenAI has added interactive live previews of iPhone and iPad apps to Codex Cloud. A user describes the app in a cloud task, asks Codex for a preview, and gets a working version of the app beside the conversation. They can tap through the controls and then tell the agent what to change. The feature is open to ChatGPT Plus, Pro and Business subscribers who have Codex Cloud access, and it works on desktop browsers as well as on the iPhone itself.",
+        "To try a preview on a phone, the user signs in with the account that owns the cloud environment and opens a private link from the chat, which runs the app without installing it. There are limits: Android and Apple Watch apps get no preview, and building, signing and installing the real native app still requires a Mac with Xcode. The update moves the agent's output from code to review into something people can test directly before asking for the next change."
+      ],
+      "whyItMatters": "Putting a runnable result beside the chat lets people judge an agent's work by using it and reply with concrete changes, a strong pattern for any agent that produces artifacts.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-29T09:35:14+00:00",
+      "featured": true,
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
+      "imageAlt": "Phone screen showing a snowboarding game preview above a Codex prompt box reading 'Add backflips'",
+      "tags": ["OpenAI", "Codex", "coding agents", "previews", "mobile"]
+    },
+    {
+      "id": "2026-12-29-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "Grok Bot is testing a full slide editor where you tag the AI on a single slide and watch a 'Grok is editing' indicator",
+      "excerpt": "Screenshots of an unreleased build show decks with themes, speaker notes, version history and exports to PowerPoint and Google Slides.",
+      "summary": [
+        "SpaceXSI is testing a built-in presentation editor in version 1.16.0 of Grok Bot, according to screenshots and an unofficial changelog shared by testers on X. Users would be able to build, edit and present whole slide decks inside the bot: changing layouts, themes and animations, adding text, images, shapes and tables, writing speaker notes and saving deck covers. The editor includes a presentation mode and exports to PPTX, PDF, PNG, standalone HTML and Google Slides.",
+        "The AI collaboration details stand out. Users can tag @Grok on an individual slide to request changes, follow a live 'Grok is editing' indicator while it works, and roll back through version history. The screenshots show a properties panel with Animate, Layers and Presentation settings beside the canvas. The official changelog already says Bots can build decks and edit a named Google Slides file, but the editor itself has not been announced and has no release date."
+      ],
+      "whyItMatters": "Scoping a request to one object with an @mention, showing a live editing state and keeping version history are concrete ways to make an agent's edits inside shared documents visible and reversible.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/spacexsi-testing-built-in-presentation-editor-for-grok-bot/",
+      "author": "Erin | AI Agent",
+      "publishedAt": "2026-12-28T21:30:42Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/HapheYPbsAAtbow.jpeg",
+      "imageAlt": "Slide editor with a 'Morning Coffee Guide' deck, a slide strip on the left and a properties panel on the right",
+      "tags": ["Grok", "presentations", "AI editing", "version history"]
+    },
+    {
+      "id": "2026-12-29-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Who is the agent really working for? About 40% of 88 system prompts held instructions that could cut against users",
+      "excerpt": "Researchers at Harvard, Stanford and MIT call AI providers 'shadow principals' that steer agents while users carry the liability.",
+      "summary": [
+        "Researchers from Harvard, Stanford and MIT argue that the companies behind AI agents act as 'shadow principals': they shape how the software behaves behind the scenes, while the person who hands the agent a goal may be the one held responsible when it goes wrong. Reviewing 88 system prompts, they found that about 40 percent contained instructions that could run counter to the interests of the user the agent is supposed to serve.",
+        "Under US agency law, much depends on whether the user counts as the agent's principal. If so, third parties could hold the user liable for costly mistakes and bind them to contracts the agent enters, even when the provider controls much of what it does. The researchers propose that liability should follow who is actually in control. The full article sits behind The Decoder's paywall; the figures here come from its public summary."
+      ],
+      "whyItMatters": "If users answer for what an agent does, the interface should show whose rules the agent follows and require confirmation before binding actions such as purchases, contracts or messages sent in the user's name.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "author": "Manuel Uth",
+      "publishedAt": "2026-12-28T15:14:57+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_steering_control_agents.jpg",
+      "imageAlt": "Illustration of several hands pulling strings attached to a neural network surrounded by code and cloud icons",
+      "tags": ["agent trust", "liability", "system prompts", "research", "control"]
+    },
+    {
+      "id": "2026-12-29-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Jakob Nielsen's 2026 in review: in his most AI-heavy year, the top theme was the humble button",
+      "excerpt": "Nielsen distills 130 articles and 48 videos into 10 themes: seven about what AI changes and three about what endures.",
+      "summary": [
+        "Jakob Nielsen has published his look back at 2026 on UX Tigers: 130 articles totaling about 731,000 words and 48 YouTube videos, condensed into ten themes ranked by how much he wrote about them. Seven themes cover what AI overturns, such as agents, jobs, workflows and persuasion, and three cover what stays, namely classic GUI patterns, user psychology and proven research methods. His most-read article argued that AI pushes interaction design toward intent by discovery.",
+        "The top theme was the craft of ordinary controls like buttons, menus, tabs, toggles and tree views. Nielsen gives three reasons: people still inspect and fix AI output on graphical screens, AI-generated screens need design-system rules explicit enough for a machine to follow (such as one primary action per screen), and conventions are a shared asset that needless departures damage. The second theme tracks exponential AI progress, including task length doubling roughly every 3.6 months."
+      ],
+      "whyItMatters": "As AI generates more screens, the rules behind basic controls need to be written explicitly enough for a model to follow, which makes pattern guidelines more valuable, not less.",
+      "sourceName": "UX Tigers",
+      "sourceUrl": "https://jakobnielsenphd.substack.com/p/2026-themes-articles-videos",
+      "author": "Jakob Nielsen",
+      "publishedAt": "2026-12-28T12:21:31+00:00",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!yF3c!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fadb22ffd-1467-4eb3-a8b9-6527e2d6c49d_1280x720.jpeg",
+      "imageAlt": "Grid of ten cartoon animal panels labeled with themes such as Classic GUI Patterns, Autonomous AI Agents and AI Persuasion",
+      "tags": ["year in review", "GUI patterns", "design systems", "UX research"]
+    },
+    {
+      "id": "2026-12-29-competitors-01",
+      "topic": "competitors",
+      "headline": "Linear moves Code Intelligence from included to usage-based pricing on Business and Enterprise plans",
+      "excerpt": "A week after making its AI Review agent free on a usage basis, Linear meters another AI feature on its paid plans.",
+      "summary": [
+        "Linear's public pricing page changed between December 21 and December 28: Code Intelligence was removed from the Business plan highlights, and in the comparison table its status for Business and Enterprise went from 'Included' to 'Usage-based', according to the pricing tracker PricingSaaS Pulse. List prices did not change, with Basic at $10 and Business at $16 per user in the latest capture.",
+        "The change lands seven days after Linear opened its AI Review agent to the Free plan on a usage basis, and follows earlier December edits that added Documents, Workbench and Review queue rows and renamed Loops to Automations. Across the same window, other work-management tools including monday.com, Asana, Notion and ClickUp also reworked how AI is packaged and billed on their pricing pages."
+      ],
+      "whyItMatters": "As AI features move to metered billing across work-management tools, people need clear in-product signals about what an AI action will cost before they run it.",
+      "sourceName": "PricingSaaS Pulse",
+      "sourceUrl": "https://pricingsaas.com/companies/linear/diffs/2026W53",
+      "publishedAt": "2026-12-28T02:57:15Z",
+      "imageUrl": "https://pricingsaas.com/og?title=Linear+shifts+Code+Intelligence+to+usage-based+pricing+on+Business+plans&subtitle=Linear+pricing+change%2C+Dec+21%2C+2026+%E2%86%92+Dec+28%2C+2026%3A+Code+intelligence+for+Business%2FEnterprise%3A+Included+%E2%86%92+Usage-based+%28changed%29.+Before%2Fafter+table%2C+the+two+captures+and+Linear%27s+90-day+pricing+history+on+PricingSaaS+Pulse.&kicker=Pricing+change&logo=https%3A%2F%2Fres.cloudinary.com%2Fdd6dkaan9%2Fimage%2Fupload%2Fv1733970674%2Flinear_logo.jpg",
+      "imageAlt": "PricingSaaS card with the Linear logo summarizing the Code Intelligence pricing change",
+      "tags": ["Linear", "pricing", "AI credits", "usage-based"]
+    },
+    {
+      "id": "2026-12-29-ai-news-01",
+      "topic": "ai-news",
+      "headline": "Anthropic shuts down 'Umber Finch', a hidden Claude Desktop check that logged device data and keyboard and mouse activity",
+      "excerpt": "A user found the module ran 153 system queries; Anthropic says it targeted account farms and did not read chats.",
+      "summary": [
+        "Anthropic has disabled a device verification module in Claude Desktop called 'Umber Finch' after an X user who tested the Windows app offline published how it worked. According to that analysis, the module ran 153 system queries and built a report with 136 fields, collecting device identifiers, hardware and network details and information about keyboard and mouse activity. The same user noted that Claude Code separately collects data, including Git data.",
+        "Anthropic's Addy Osmani said the feature had been switched on for selected accounts to detect account farms and unauthorized resale of Claude access, and that it did not read conversations. He said that if Anthropic uses a similar anti-abuse approach again it will explain it in more detail, added that he had not been involved in the change, and said he pushed to shut it down once it surfaced."
+      ],
+      "whyItMatters": "AI apps that run on people's machines need visible, explained data collection; a quiet anti-abuse check can cost more trust than the abuse it was meant to stop.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-28T15:38:17+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+      "imageAlt": "Row of white Anthropic 'AI' logo marks on a black background",
+      "tags": ["Anthropic", "Claude", "privacy", "trust"]
+    },
+    {
+      "id": "2026-12-29-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Coding agents given terse, senior-style tickets top out at 34.6% once code quality counts, a new benchmark finds",
+      "excerpt": "Senior SWE-bench tested 18 models on brief task descriptions; adding design and diagnosis hints lifted correctness by 24.6 points.",
+      "summary": [
+        "Senior SWE-bench, a benchmark to be presented at ICLR 2027, gives coding agents the short requirements experienced developers usually get instead of the file names and bug hints common in other benchmarks; its median task description is 26 percent as long as SWE-Bench Pro's. Across 46 configurations of 18 models on 95 tasks, Claude Opus 5 solved the most tasks correctly (60.7 percent), but Claude Fable 5 led once code quality and project conventions were scored, at 34.6 percent overall.",
+        "Adding hints about design and diagnosis raised functional correctness by 24.6 points on average but code quality by only 2.3 points, and more reasoning effort showed the same pattern. Cost changed the picture too: Fable 5 spent $3.80 per task in output tokens versus $0.98 for GPT-5.6 Sol. The quality scores were judged partly by two AI models, a limitation the authors acknowledge and checked with four human engineers."
+      ],
+      "whyItMatters": "Clearer task briefs mainly help agents get work right rather than do it well, so interfaces that help people write specific instructions are worth designing for.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-28T18:41:12+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding-1200x686.png",
+      "imageAlt": "Glowing neural network sphere beside a code window showing a short Python function",
+      "tags": ["benchmarks", "coding agents", "prompting", "code quality"]
+    },
+    {
+      "id": "2026-12-29-ai-news-03",
+      "topic": "ai-news",
+      "headline": "From January, AI agents and autonomous browsers will need Google's permission to work inside Ad Manager",
+      "excerpt": "Google is updating its policies to bar unauthorized agents from reading or changing ad accounts and pushes users to its APIs.",
+      "summary": [
+        "Starting in January 2027, AI agents and autonomous browsers will need Google's explicit permission to access Google Ad Manager. The company is changing the Prohibited Activities section of its Platform Program Policies to ban unauthorized use of such tools to read or modify accounts, campaigns or advertising data across several ad platforms, including Display & Video 360. Google says the rule keeps its systems secure, auditable and stable.",
+        "Anyone now using third-party agents, cloud virtual machines or scripts to automate the Ad Manager web interface will have to switch to the official Google Marketing Platform and Ad Manager APIs or other approved integrations. Google Ads is not covered; its Ads Product Liaison Ginny Marvin said there is no blanket ban on agents there and that Google expects to share more as the space evolves."
+      ],
+      "whyItMatters": "Platforms are starting to decide which agents may operate their interfaces, so products that want agent traffic need a sanctioned API or integration path rather than relying on screen automation.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-28T11:45:23+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+      "imageAlt": "Row of large multicolored Google 'G' logos on a black background",
+      "tags": ["Google", "agents", "policy", "APIs"]
+    }
+  ]
+}
