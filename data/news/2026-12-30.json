@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T07:35:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-30-ai-agents-ux-01",
+      "topic": "ai-agents-ux",
+      "headline": "Google's Antigravity lets you fork a running agent into a second sandbox and use live MCP app interfaces inside the chat",
+      "excerpt": "Four updates add parallel agent forks, interactive tool UIs, synced plugins and rich file previews on desktop.",
+      "summary": [
+        "Google shipped four updates to Antigravity, its Gemini-based agent platform for coding and knowledge work. On the web, a 'Fork in New Sandbox' button copies an in-progress remote session, code and files included, so two agents can pursue different approaches to the same task in parallel. Remote agents on the web also gain interactive MCP Apps, which render live dashboards, previews and tool interfaces in the chat and side panel instead of raw JSON or text.",
+        "The desktop app now shows rich side-panel previews of files produced by remote agents, including HTML, charts, tables, Markdown, notebooks and images, with a toggle between rendered and raw views. Marketplace plugins sync both ways between desktop and web after a single install, although plugins that include hooks pause for a local review before turning on. The updates are live for personal Google accounts; Workspace and Enterprise users get only the file viewer for now."
+      ],
+      "whyItMatters": "Forking a live agent run and rendering tool output as interactive UI are two concrete patterns for letting people compare agent approaches and act on results without leaving the conversation.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity/",
+      "publishedAt": "2026-12-29T22:54:44Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/antigravity-web-desktop-updates.webp",
+      "imageAlt": "Google Antigravity announcement of four updates for web and desktop",
+      "tags": ["Google", "Antigravity", "agents", "MCP", "side panel"]
+    },
+    {
+      "id": "2026-12-30-ai-agents-ux-02",
+      "topic": "ai-agents-ux",
+      "headline": "Tencent's WorkBuddy agent turns messy notes into a fact-checked 7-slide deck and builds a playable 3D game, each in about 12 minutes",
+      "excerpt": "A hands-on test shows the desktop agent checking sources, filling gaps and fixing its own bugs before handing back files.",
+      "summary": [
+        "TestingCatalog tried Tencent WorkBuddy, an AI agent for Mac, Windows and the web that takes a one-sentence task and returns a finished file. Given a rough page of notes on five news stories, one of them nearly empty, the agent opened every source link, filled in the missing story and produced a seven-slide presentation in roughly 12 minutes. Asked for a 3D space shooter in one prompt, it wrote the game, tested it in a browser, found and fixed a bug in the enemy waves, and saved it as a single offline file.",
+        "WorkBuddy ships with more than 100 ready-made 'Experts' such as a contract reviewer, and Expert Teams that split bigger jobs among several agents with a lead agent tracking progress. It connects to GitHub, Notion, Gmail and Google Drive, accepts tasks from Telegram, Slack or Discord, and only opens local folders the user allows. A free plan includes 100 credits a month and Pro costs $10 for 2,000; Tencent says it leads China's productivity agents by daily users."
+      ],
+      "whyItMatters": "Role-based 'expert' templates, team modes with a visible lead agent and folder-level permissions show how a general work agent can be packaged for non-technical users.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/tencent-workbuddy-builds-a-slide-deck-and-a-3d-game/",
+      "publishedAt": "2026-12-29T21:33:28Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/workbuddy-blog-thumbnail.webp",
+      "imageAlt": "WorkBuddy promotional thumbnail",
+      "tags": ["Tencent", "WorkBuddy", "agents", "multi-agent"]
+    },
+    {
+      "id": "2026-12-30-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Agent teams with no boss beat orchestrator-led teams: in Microsoft tests, any agent could recruit, pause or retire teammates",
+      "excerpt": "Leaderless 'self-managing' agent teams scored higher at lower cost, though needed work still went unclaimed at times.",
+      "summary": [
+        "Researchers from Microsoft Research Asia, Huazhong University of Science and Technology and Fudan University describe Self-Managing Agent Teams (SMAT), in which every agent has equal authority: any member can add or remove teammates, pause or resume them and keep shared context up to date. According to the paper, SMAT outperformed independent runs, orchestrator-led teams and fixed-size teams on three coding benchmarks, beating 32-agent teams on ProgramBench by 8.9 points at 43% lower cost.",
+        "The authors also report that a self-organizing team built an SMT solver from scratch in three hours that beat the five SMT-COMP 2026 track winners in their own local evaluation. The Decoder's write-up highlights failures on both sides: while recreating the FFmpeg video tool, a leaderless agent flagged missing video code that nobody volunteered to write, and in a led team the lead agent never assigned the missing audio work even after a teammate raised it."
+      ],
+      "whyItMatters": "When agents hand work to each other, show who owns each open task and surface gaps nobody has claimed, because unassigned work is the failure mode in both leaderless and managed agent teams.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "author": "Jonathan Kemper",
+      "publishedAt": "2026-12-29T10:16:13Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg",
+      "imageAlt": "Research figure from Zhang et al. illustrating self-managing agent teams",
+      "tags": ["multi-agent", "orchestration", "Microsoft Research", "research"]
+    },
+    {
+      "id": "2026-12-30-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "A designer redesigns NASA's Voyager site in 24 hours with Claude Opus 5.6: 21 versions, but spacing and small text stayed a human job",
+      "excerpt": "The model measured the old site and generated looks fast; the core idea, final choice and detail checks came from the designer.",
+      "summary": [
+        "Designer Ksen Panchenko built an unofficial eight-page concept for NASA's Voyager mission in Figma, working with Claude Opus 5.6. The model first measured NASA's pages in a browser and found that the distance table, the answer most visitors want, started 717 px down on a 759 px viewport. The concept's central idea, a 'Say hello' page that shows when Voyager would hear a greeting and when a reply could arrive, came from the designer; the archive ended at 21 versions, from Swiss minimalism to lime green, before returning to NASA blue.",
+        "Opus repeatedly got the big composition right but left mismatched gaps and labels too small to read, and its first version cut off the key distance number on a laptop, the very flaw blamed on NASA. A predictive visual-weight script suggests the menu's share of attention fell from 23% to 1%, but the author stresses no real users have tested it yet and plans a five-person comparison. The advice: let the model measure before drawing, bring your own idea, and check details at real size."
+      ],
+      "whyItMatters": "It is an honest map of where AI speeds up UI work (audits, variations) and where designers still need to own the concept, the stopping point and pixel-level quality.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/i-redesigned-nasas-voyager-website-in-24-hours-with-claude-opus-5-6-9051e9f9e650",
+      "author": "Ksen Panchenko",
+      "publishedAt": "2026-12-29T20:13:30Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*bhLDdWY4hT3qsxF5MnrMOg.jpeg",
+      "imageAlt": "Unofficial Voyager website concept designed in Figma, with NASA space photos",
+      "tags": ["Claude", "Figma", "case study", "redesign"]
+    },
+    {
+      "id": "2026-12-30-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "AI made it faster to ship the wrong thing: a case for putting the time AI saves back into testing with real users",
+      "excerpt": "An essay argues polished AI output feels validated when it isn't, and proposes four habits to keep testing in fast cycles.",
+      "summary": [
+        "Robert 'Joey' Werkmeister argues that AI's biggest benefit to UX teams, compressed research and iteration cycles, is also its main trap. When generating a design costs almost nothing, teams are tempted to ship and try again rather than check, and the fluency of AI output creates a false sense that the work has been validated. He notes AI is good at the inputs to understanding, such as synthesizing data, spotting patterns and drafting hypotheses, but cannot stand in for a tired, distracted real person using the product.",
+        "His remedy is not to slow down but to build validation into the faster process. He suggests spending part of the time AI saves on putting work in front of real people, making testing as quick as production so it stops being the step that gets skipped, and treating polish as a cue to check harder. The starter kit ends with a simple rule: make 'did real people test this?' the last question before anything ships."
+      ],
+      "whyItMatters": "Teams adopting AI prototyping can budget a fixed share of the saved hours for lightweight user checks so validation keeps pace with output.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/speed-without-testing-is-still-a-ux-failure-ai-just-made-it-faster-to-fail-70e4110e30ff",
+      "author": "Robert \"Joey\" Werkmeister",
+      "publishedAt": "2026-12-29T10:26:35Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*pdVFDdP4LfKhAh4Dsm-y2w.jpeg",
+      "imageAlt": "Header illustration for an essay on AI speed and usability testing",
+      "tags": ["usability testing", "validation", "UX process"]
+    },
+    {
+      "id": "2026-12-30-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Your design system is already hiding in your pages: an audit of 77 issues got a redesign to development three weeks early",
+      "excerpt": "Instead of inventing a system, a design lead found, named and picked one version of the patterns a site already used.",
+      "summary": [
+        "Stephan Simorka describes a fall redesign for a real estate brand whose team said firmly that it was not building a design system. He agreed they didn't need to build one, because they already had one spread across their pages. His audit logged 77 issues, 11 of them high priority, and also recorded which patterns were working. Those became the kit: existing buttons, cards and layouts, each named and narrowed to a single version, with the property pages reaching development three weeks ahead of schedule.",
+        "The work collapsed three possible directions into one release, moved plans and availability onto the page with list and map views, and gave corporate pages one entry point per audience fed by a shared content library. Simorka warns that invented systems built in a silo often go unused and get forked. His routine: audit and rank before designing, build from what is there, start with the core experience even if it runs on third-party parts, and write the handoff once."
+      ],
+      "whyItMatters": "Starting a design system from an audit of shipped patterns, with a count of issues stakeholders can see, is a low-ceremony way to gain consistency without a big initiative.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/your-design-system-is-already-hiding-in-your-pages-d98051bc848b",
+      "author": "Stephan Simorka",
+      "publishedAt": "2026-12-29T11:10:39Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*pUYQ2Srk2GqqMRWvu3PaHA.png",
+      "imageAlt": "Header graphic for an article about auditing existing pages to find a design system",
+      "tags": ["design systems", "UX audit", "handoff"]
+    },
+    {
+      "id": "2026-12-30-ux-design-02",
+      "topic": "ux-design",
+      "headline": "'PRD: completed, user interviews: not started': a founder reads his old startup's spreadsheets and finds where discovery broke",
+      "excerpt": "Old task sheets showed requirements finished before any user research, and a supply problem the team kept building around.",
+      "summary": [
+        "Debashis Nayak reopened folders from years of car-repair ventures in Bhubaneswar, India, which went from a hands-on repair service to an 'Airbnb for garages' to a garage discovery portal. A 2023 task sheet listed the market and product requirements documents and competitor analysis as completed, while user interviews, personas and the problem statement were never started. The PRD even still carried 'Physician' and 'Patient' personas from a healthcare template.",
+        "The real bottleneck was supply: across lists of about 2,200 garages, he could not find one that had signed up for the discovery product, and each time recruiting got hard the team added a feature instead. His do-over is a one-month test: 50 verified garages in one area, a single mobile page sorted by true distance, direct call and WhatsApp buttons without collecting the user's number, and a QR sticker left on serviced vehicles, with clear success thresholds after 30 days."
+      ],
+      "whyItMatters": "It is a candid reminder to timebox discovery and define a small, falsifiable test before investing in requirements documents and feature lists.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/we-finished-the-prd-before-we-talked-to-users-dfda17748acf",
+      "author": "Debashis Nayak",
+      "publishedAt": "2026-12-29T20:12:41Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/0*Z9BZxK_sWdepXOxF.jpg",
+      "imageAlt": "Header photo for a startup retrospective about skipping user research",
+      "tags": ["product discovery", "user research", "PRD", "retrospective"]
+    },
+    {
+      "id": "2026-12-30-ai-news-01",
+      "topic": "ai-news",
+      "headline": "OpenRouter's State of AI 2026: agents now send 79% of tokens, with 112 turns per conversation and a tool call in 80% of requests",
+      "excerpt": "A year of traffic shows agentic use overtaking people, open-weight models at 78% of tokens and per-token prices down 84%.",
+      "summary": [
+        "OpenRouter published its State of AI 2026 report, covering 3.13 quadrillion tokens and 209 billion requests from December 2025 to November 2026. Agents first used more tokens than humans on February 6, and by late November agentic API keys sent 8.3 times as many tokens as human ones. In October, agent conversations averaged 112 turns versus 6 for people, called a tool in 80% of requests versus 1%, and carried about 86,200 tokens per request because agents keep re-reading their context.",
+        "Agentic keys accounted for 79% of tokens and 54% of spend in November while making only 21% of requests. The blended price per million paid tokens fell 84%, from $0.88 to $0.17, driven mostly by prompt caching, a shift to open-weight models (from about 22% to 78% of tokens) and input-heavy agent contexts rather than list-price cuts. Paid tokens grew 52-fold but spend only 8.4-fold, and spending stalled for six weeks this autumn, a pattern seen in earlier years before renewed growth."
+      ],
+      "whyItMatters": "Long, tool-heavy agent sessions are now the main way models get used, so products need interfaces built for multi-step runs, visible progress and cost awareness rather than single chat replies.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/openrouter-state-of-ai-2026-shows-agents-now-lead-in-tokens/",
+      "publishedAt": "2026-12-29T22:34:36Z",
+      "featured": true,
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/OpenRouter-AI-Chat-Leaks.webp",
+      "imageAlt": "OpenRouter",
+      "tags": ["OpenRouter", "agents", "usage data", "pricing", "open-weight models"]
+    },
+    {
+      "id": "2026-12-30-ai-news-02",
+      "topic": "ai-news",
+      "headline": "An attacker used an employee's credentials to copy code for Gemini 4 Hydrogen and Carbon from a Google test environment",
+      "excerpt": "Google says no customer data or unreleased models were touched, but did not say whether model weights were taken.",
+      "summary": [
+        "Google disclosed that an attacker exploited a vulnerability involving an employee's credentials to get into a standalone cloud testing environment on December 24 and 25, 2026. Before security teams shut off access, the intruder copied code from versions of two publicly available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google refers only to code and has not said whether any model weights were included.",
+        "The company says it found no signs of model tampering, insider involvement or access to customer, user or training data, or to other models including unreleased ones, and that its products are running normally. Google is working with law enforcement and says it has seen repeated attempts to steal or distill models across the industry, calling for a collective defense. The Decoder notes the breach sharpens worries about how well labs can protect their most capable systems."
+      ],
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-29T17:35:23Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+      "imageAlt": "Illustration of Google Gemini AI agents",
+      "tags": ["Google", "Gemini", "security", "breach"]
+    },
+    {
+      "id": "2026-12-30-ai-news-03",
+      "topic": "ai-news",
+      "headline": "OpenAI makes revenue, not user growth, its top metric ahead of a planned 2027 IPO, and asks staff to use compute more efficiently",
+      "excerpt": "Greg Brockman told employees top-line revenue now comes first, with specialized models, ads and chips as growth bets.",
+      "summary": [
+        "OpenAI is telling employees to use its computing power more efficiently so more capacity can go to revenue-generating work, the Financial Times reports. In a note seen by the FT, President Greg Brockman wrote that top-line revenue would be the company's most important business metric, and that efficiency drives it because saved compute can be sold. OpenAI still aims to go public in the first half of 2027 after confidentially filing in June.",
+        "According to the report, OpenAI is counting on specialized models, advertising, its own chips and more sales through Microsoft, Amazon and Google clouds to grow revenue next year. Some investors told the FT they doubt the IPO and question the company's focus after several executive departures, and its proposed $1.25 trillion valuation has drawn criticism. Anthropic, which listed in late November, faces similar pressure to prove growth."
+      ],
+      "whyItMatters": "A revenue-first OpenAI is likely to push paid tiers, ads and usage-based pricing, which affects the cost and packaging of AI features built on its models.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-29T11:00:10Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/07/openai_logo_large_right.png",
+      "imageAlt": "OpenAI logo",
+      "tags": ["OpenAI", "IPO", "business", "compute"]
+    }
+  ]
+}
