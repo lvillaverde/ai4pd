@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T07:25:00-03:00",
+  "articles": [
+    {
+      "id": "2026-12-31-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Jakob Nielsen scores his 2026 forecasts at 75%: agents arrived on schedule, but the screens for auditing and delegating to them stayed primitive",
+      "excerpt": "Nielsen grades 18 predictions; technical trends hit about 94%, while those needing people or companies to change averaged 57%.",
+      "summary": [
+        "Jakob Nielsen has graded the 18 predictions he published in January and lands at an average of 75%, with only two below the halfway mark. His pattern: forecasts that only needed a steady technical curve scored around 94%, while those that depended on people or organizations changing averaged about 57%. AI agents scored 87%: agents became standard in coding and enterprise work, reached consumers in the autumn, and agent products produced 76% of output tokens among OpenAI's enterprise customers in November, up from 38% six months earlier.",
+        "The misses matter most for designers. More than half of successful four-to-eight-hour agent tasks still needed at least one human intervention, and Nielsen says audit and delegation interfaces remain crude: people read raw tool-call logs or hand over overly broad permissions when they need limits on blast radius, rollback checkpoints and confidence signals. Generative UI scored 74%, since Google's A2UI protocol shipped but no mainstream app swapped a fixed interface for a generated one, and 'UX as a model differentiator' scored 68%."
+      ],
+      "whyItMatters": "Build the missing layer Nielsen names: scoped permissions that cap an agent's blast radius, rollback checkpoints, and confidence signals, so people stop reading raw tool logs to know what an agent did.",
+      "sourceName": "UX Tigers",
+      "sourceUrl": "https://www.uxtigers.com/post/2026-predictions-scored",
+      "author": "Jakob Nielsen",
+      "publishedAt": "2026-12-30T11:00:19.985Z",
+      "imageUrl": "https://static.wixstatic.com/media/d496b6_59215b38bfd143669b4f83d81e944c35~mv2.jpg/v1/fill/w_1280,h_960,al_c/d496b6_59215b38bfd143669b4f83d81e944c35~mv2.jpg",
+      "imageAlt": "Retro comic-book poster reading '2026 Predictions Scored', with a heroine holding a scorecard, 94% and 75% badges and a city exploding behind her",
+      "tags": [
+        "predictions",
+        "ai agents",
+        "delegation",
+        "generative ui",
+        "jakob nielsen"
+      ]
+    },
+    {
+      "id": "2026-12-31-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Alibaba's Qwen-Image-3.5 claims to keep image details intact across more than 100 successive edits, and outputs transparent layers directly",
+      "excerpt": "The new image model takes up to 10 reference images, renders text in dozens of languages and costs up to 60% less than its predecessor.",
+      "summary": [
+        "Alibaba has released Qwen-Image-3.5, an image generation and editing model whose headline claim is stability over long edit chains: the Qwen team says it holds pixel-level precision across more than 100 consecutive edits. Its demos include the Mona Lisa trying on 500 outfits without her pose changing and a handwritten letter that grows over 158 steps with its opening lines untouched. It also accepts up to 10 reference images per request and outputs RGBA images with a real alpha channel, so icons and cut-outs need no separate background removal.",
+        "Text rendering covers dozens of languages and adapts layouts to headline length and reading direction, and an agent mode can look up scene information on the web, though details are thin. The model is available only through QwenCloud and Alibaba Cloud Model Studio, at $0.012 per 1K image and $0.024 per 2K image; the weights are not released. All results come from Alibaba's own announcement, with no independent benchmarks yet."
+      ],
+      "whyItMatters": "Edit stability over many turns is what makes conversational image editing usable for real design work, and native transparency removes a manual step when generating icons and assets.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-30T13:26:54+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/qwen_dogs_image_35-1200x678.png",
+      "imageAlt": "Collage of five puppies in party hats and a crown on a pink torn-paper backdrop over a neon wireframe grid",
+      "tags": [
+        "image editing",
+        "qwen",
+        "alibaba",
+        "generative ai"
+      ]
+    },
+    {
+      "id": "2026-12-31-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "Shared team rules only even out what they name: two AIs agreed on brand rules but picked headings from 24 to 48 pixels until type got its own rule",
+      "excerpt": "The last part of a five-part test shows how one teammate's correction becomes every AI's rule, and why AI 'done' claims still need checking.",
+      "summary": [
+        "In the final part of his series on giving a whole team one shared rules repository for their AI tools, Shubham Chauhan reports what the setup actually changed. With shared brand rules, Claude and ChatGPT both produced square cards, round buttons and the right accent color, but their type still diverged: one used the system font at 24 to 26 pixels, the other Georgia at 44 to 48 pixels, because the rules never mentioned typography. Once the brand-rules owner added a typeface and size rule, all of ChatGPT's test cards and the sizing on all of Claude's came into line.",
+        "He draws three lessons. Specific rules work and vague ones ('clean, modern type') change nothing; two of his five brand rules had no effect because both AIs already followed them; and an AI's own summary is not proof, since Claude declared a card 'matches every brand rule' while it sat on a black page. He validated a small on-screen checker against 48 test cards, and suggests tracking repeat corrections, time for a new teammate to get a correct first answer, and a periodic same-brief test across two AIs."
+      ],
+      "whyItMatters": "Ask your AI to list the decisions no rule covered, turn the recurring ones into specific rules with reasons, and verify output against the rendered screen rather than the AI's own claim.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/shared-rules-only-fix-what-they-name-ebc6467df517",
+      "author": "Shubham Chauhan",
+      "publishedAt": "2026-12-30T11:07:24Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*drASdb59iqnbO8ZlK9sCuQ.png",
+      "imageAlt": "Sketch of a row of identical cards, one held up in orange, while another hand writes a new line into a ring binder",
+      "tags": [
+        "designops",
+        "design systems",
+        "ai workflow",
+        "rules",
+        "quality checks"
+      ]
+    },
+    {
+      "id": "2026-12-31-competitors-01",
+      "topic": "competitors",
+      "headline": "monday.com splits automations and integrations back into separate quotas, doubling Standard and Pro capacity three weeks after merging them",
+      "excerpt": "Standard now gets 250 automation and 250 integration actions a month; Pro gets 25,000 of each, while Basic loses its listed API allowance.",
+      "summary": [
+        "A pricing tracker spotted another change on monday.com's pricing page between December 30 and 31. The combined monthly pool of automation and integration actions on the Standard and Pro plans has been split into two separate quotas at the same rate, so Standard moves from 250 combined actions to 250 of each and Pro from 25,000 combined to 25,000 of each, roughly doubling total capacity. Pro's cap of up to 150 private boards and docs is no longer shown.",
+        "The Basic plan's API calls allowance, previously listed at 1,000 a day, has disappeared from the page, as has the Free plan's 200 a day. No list prices changed in this window. The move reverses a December 10 change that had merged the two pools, and follows a busy month in which monday.com also tied AI credits to seat count. These are page captures by a third party, so the vendor's own pricing page is the final word."
+      ],
+      "whyItMatters": "Usage limits on automations and agents are becoming a product surface in their own right, and how they are pooled and labeled shapes how much teams dare to automate.",
+      "sourceName": "PricingSaaS Pulse",
+      "sourceUrl": "https://pricingsaas.com/companies/monday/diffs/2026D365",
+      "author": "PricingSaaS",
+      "publishedAt": "2026-12-31T06:15:12Z",
+      "imageUrl": "https://pricingsaas.com/og?title=monday.com+splits+automation+%26+integration+action+quotas+%2B+2+more+changes&subtitle=monday.com+pricing+change%2C+Dec+30%2C+2026+%E2%86%92+Dec+31%2C+2026%3A+Basic+limit+removed%3A+API+calls+allowance%3B+Pro+limit+removed%3A+previous+Up+to+150+limit.+Before%2Fafter+table%2C+the+two+captures+and+monday.com%27s+90-day+pricing+history+on+PricingSaaS+Pulse.&kicker=Pricing+change&logo=https%3A%2F%2Fres.cloudinary.com%2Fdd6dkaan9%2Fimage%2Fupload%2Fv1730988129%2Fmonday_logo.jpg",
+      "imageAlt": "PricingSaaS Pulse card with the monday.com logo summarizing the automation and integration quota split",
+      "tags": [
+        "monday.com",
+        "pricing",
+        "automations",
+        "work management"
+      ]
+    },
+    {
+      "id": "2026-12-31-ai-news-01",
+      "topic": "ai-news",
+      "featured": true,
+      "headline": "South Korea lets public-service staff hang up on AI agents that call repeatedly, hog the line or don't say they're AI",
+      "excerpt": "Emergency guidelines respond to helplines swamped by agent calls, as one agent app hit about 1.17 million weekly users.",
+      "summary": [
+        "South Korea's government has issued emergency guidelines for public agencies whose helplines are being tied up by calls from AI agents. Staff may now end a call on their own judgment when an agent calls repeatedly, occupies the line too long, insults them or fails to say it is an AI, and doing so will not count against their performance ratings or caller-satisfaction scores. Requests that need identity verification must be made by the citizen in person, and emergencies involving life or safety are routed immediately without checks.",
+        "The pressure is new and fast: the agent app Pickle alone reached about 1.17 million weekly users by early December, roughly 50 times its late-October level. The government is not banning agent calls, but it is asking providers to announce clearly when an agent is on the line and to filter abusive use. A broader package planned for next year will address the legal status of AI agents and who is liable for their actions."
+      ],
+      "whyItMatters": "Agents that act in the outside world need a clear identity, a way to hand off to the human for verification steps, and limits on retries, or the people on the other end will simply refuse them.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-30T16:38:56+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/south_korea_flag_logo.png",
+      "imageAlt": "Repeating pattern of the South Korean flag's red and blue taegeuk and black trigrams on white",
+      "tags": [
+        "ai agents",
+        "south korea",
+        "regulation",
+        "agent identity",
+        "voice agents"
+      ]
+    },
+    {
+      "id": "2026-12-31-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Anthropic extends 30-day data retention to Claude Opus 5.6, even for businesses with Zero Data Retention agreements",
+      "excerpt": "Prompts and outputs will be kept for 30 days to spot attacks that only show up across many requests; Opus 5.5 stays exempt.",
+      "summary": [
+        "Anthropic now applies its default 30-day retention of prompts and outputs to Claude Opus 5.6, a policy that until now covered only its top frontier models. The change reaches businesses with Zero Data Retention agreements whether they use the API, Claude Code, AWS Bedrock, Google Cloud or Microsoft Foundry; consumer apps are not affected. Anthropic says some attacks, such as Best-of-N jailbreaking with hundreds of slightly varied prompts, state-backed espionage or extortion campaigns, only become visible across many requests.",
+        "Flagged logs are reviewed by a small group of authorized staff, data is deleted after 30 days unless a security alert or legal duty requires longer, and Anthropic says it is not used for training. Affected companies can ask for an exception if Opus 5.6 runs internally or without direct user input, stay on Opus 5.5, or try a beta called Enterprise Frontier Safeguards. The move adds to recent business-customer friction over research restrictions and a hidden data check in Claude's apps."
+      ],
+      "whyItMatters": "Teams embedding frontier models in work products need to recheck their data-handling promises to customers, because retention terms can now differ by model version.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-30T11:21:33+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png",
+      "imageAlt": "Dark asterisk-shaped logo marks repeated on a teal background",
+      "tags": [
+        "anthropic",
+        "claude",
+        "data retention",
+        "privacy",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "2026-12-31-ai-news-03",
+      "topic": "ai-news",
+      "headline": "SpaceX spent more than a year comparing Grok with Claude and sometimes trained on Claude's answers, the New York Times reports",
+      "excerpt": "Hundreds of people were involved, and engineers switched to personal accounts and third-party providers after Anthropic cut access.",
+      "summary": [
+        "According to the New York Times, which spoke to more than a dozen current and former SpaceX employees and saw internal memos, teams working on the Grok chatbot spent over a year benchmarking its answers against Anthropic's models and at times used Claude's responses as training data, which Anthropic's terms prohibit. Hundreds of people worked on these projects, and when Anthropic blocked access, engineers turned to personal accounts and third-party providers.",
+        "After Anthropic executives complained, SpaceX cut off access and shut the projects down. Tesla staff and some SpaceX engineers got access back within days, but the Grok training team was locked out for good, and Anthropic can now audit SpaceX's use of its models. The report suggests the dispute stayed quiet partly because Anthropic expects to pay SpaceX about $3 billion a month for computing power, and it lands amid wider industry efforts to stop distillation of frontier models."
+      ],
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2026-12-30T17:35:15+00:00",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/06/xai_logo_wall-2.png",
+      "imageAlt": "Large white xAI logo letters repeated on a deep blue wall",
+      "tags": [
+        "xai",
+        "grok",
+        "anthropic",
+        "distillation"
+      ]
+    },
+    {
+      "id": "2026-12-31-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Seven tactics for getting AI to generate realistic mock data for prototypes, from NN/g",
+      "excerpt": "A tight six-minute walkthrough on making AI prototypes believable enough that usability tests give you real feedback.",
+      "summary": [
+        "This Nielsen Norman Group video explains why placeholder data weakens prototypes and usability tests, then walks through seven tactics for prompting AI to produce mock data that feels real. The first four are giving the AI business context, defining how much data you need, applying sorting, and supplying specifications for each field.",
+        "The remaining tactics are adjusting how values are distributed so the data is not suspiciously even, customizing the data to each test participant, and checking any numbers with coding tools rather than trusting the model's arithmetic. The chapters make it easy to jump to a single tactic, and it pairs naturally with the many AI prototyping tools that now build working screens from a prompt."
+      ],
+      "whyItMatters": "Prototypes of dashboards, task lists or goal trackers only get honest reactions when the data looks like a real team's, and this gives a repeatable recipe for it.",
+      "sourceName": "YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=qm0_Rdf_UrU",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "durationMinutes": 6,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/qm0_Rdf_UrU/maxresdefault.jpg",
+      "imageAlt": "NN/g presenter in green glasses beside the title 'Mock Data for AI Prototypes' on a lilac panel",
+      "tags": [
+        "prototyping",
+        "mock data",
+        "usability testing",
+        "nn/g",
+        "ai prompting"
+      ]
+    }
+  ]
+}
