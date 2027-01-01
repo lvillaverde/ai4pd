@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T07:05:00-03:00",
+  "articles": [
+    {
+      "id": "2027-01-01-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "An agent's undo button stops at the system boundary: why every agent action needs its own recovery class",
+      "excerpt": "A Bootcamp essay uses a botched AI refund to argue that agents need a recovery map, not a single undo button.",
+      "summary": [
+        "Rohit Raghuvansh walks through a support case in which an AI agent over-refunded a customer, closed the ticket in the CRM and emailed a confirmation, all within a minute. When a person tried to reverse the three steps an hour later, each behaved differently: the refund could only be offset by a new, separately authorized charge, the CRM field could be flipped back but had already fed downstream reports, and the email could only be followed by a correction.",
+        "His argument is that undo is a property of scope: it works only while one authority owns both the action and the record of what it replaced. He proposes a recovery screen that states each action in plain language, tags it as directly reversible, reversible only by a corrective action, needing a human handoff, or irreversible, and names who must act. Approvals should show those classes separately rather than as one 'Proceed?', and agents should state a rollback plan and do the irreversible step last."
+      ],
+      "whyItMatters": "Label every agent action with its recovery class in both the approval dialog and the activity log, and have the agent order steps so the irreversible one runs last, after the user confirms.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/the-undo-button-ends-where-the-workflow-spreads-376bc1fc8698",
+      "author": "Rohit Raghuvansh",
+      "publishedAt": "2026-12-31T20:18:41Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*VCdtHa9B4IBsojy_RqMKag.png",
+      "imageAlt": "Illustration of an undo arrow breaking apart into paths that lead to a payment card and receipt, a customer record and a sent email",
+      "tags": ["undo", "error recovery", "approvals", "human-in-the-loop"]
+    },
+    {
+      "id": "2027-01-01-agentic-design-02",
+      "topic": "agentic-design",
+      "headline": "Design engineer vs. agentic designer: a skills map for designers as product design openings hit a low",
+      "excerpt": "Agent Experiences defines the 'agentic designer' role and lists six skills and four portfolio projects to build it.",
+      "summary": [
+        "Alan Weibel pairs hiring data with AI-adoption surveys: Lenny's Newsletter counted about 1,900 open product design roles in November 2026, 28% fewer than a year earlier, while the AI in Design Report 2026 found 91% of designers use AI weekly and half have shipped AI-written code. He separates the design engineer, who builds interfaces in production code, from an emerging agentic designer, who decides what an agent may do alone, when it must ask, how a user stops it and what it reports back.",
+        "The skills he recommends are AI-assisted research checked against raw transcripts, prototyping slow or interrupted agent behavior in code, small fixes in production, the approve-monitor-interrupt-undo-handoff pattern set matched to risk, evals that start with about 20 real tasks, and designing for agents as site visitors. He notes that the main survey may skew toward AI-active designers and that its partners include tool vendors."
+      ],
+      "whyItMatters": "Treat agent behavior as something you test: run the same task about 20 times, count failures, and show the before-and-after of a redesigned approval, stop or undo flow.",
+      "sourceName": "Agent Experiences",
+      "sourceUrl": "https://www.agentexperiences.com/blog/agentic-designer-skills",
+      "author": "Alan Weibel",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "imageUrl": "https://www.agentexperiences.com/opengraph-image",
+      "imageAlt": "Agent Experiences site preview card reading 'Agent Experience Optimization'",
+      "tags": ["careers", "agentic design", "evals", "design engineering"]
+    },
+    {
+      "id": "2027-01-01-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "Checking built UI against Figma without tagging code: pair what paints, let design-system components name it",
+      "excerpt": "A designer explains how his Figma-vs-browser checker pairs layers to DOM elements without adding a single ID to the code.",
+      "summary": [
+        "Firas Khalife follows up on a setup in which an AI agent drives the app and scripts compare it with the Figma design. The hard step is knowing which browser element corresponds to which Figma layer, since one frame can become three nested divs and a text can become several spans. Instead of the data-figma attributes that tools such as figma-map and Designfit rely on, he pairs only 'visual facts' (texts, filled boxes, border lines, shadows and icons) and ignores wrappers that paint nothing.",
+        "A small map from each design-system component to its code tag lets the script pair component instances first, then texts by their words, then remaining boxes relative to the nearest paired neighbor, so a 27px shift is reported once instead of on 30 elements. Unclear cases are flagged as unpaired or ambiguous rather than guessed. He argues for deterministic rules over letting a model pair elements, because the pairing choice already decides the verdict."
+      ],
+      "whyItMatters": "Design-to-code checks get far more reliable when they lean on the component and variant names designers already pick in Figma, with a model driving the app but fixed rules deciding what matches.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/how-a-script-matches-figma-layers-to-browser-elements-without-adding-ids-7b4c66a01690",
+      "author": "Firas Khalife",
+      "publishedAt": "2027-01-01T05:43:43Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*XcUHSL61dW--NjhR3ve6vw.png",
+      "imageAlt": "Lead image of an article on matching Figma layers to rendered browser elements",
+      "tags": ["Figma", "design QA", "design-to-code", "design systems"]
+    },
+    {
+      "id": "2027-01-01-ai-design-tools-02",
+      "topic": "ai-design-tools",
+      "headline": "A design system is 'AI-ready' only when an agent builds a new screen from its declared parts",
+      "excerpt": "A design systems lead proposes a simple acceptance test for AI-ready libraries: no invented patterns in agent-built screens.",
+      "summary": [
+        "Sebastian Balderas Espinosa argues that a loose component library lets coding agents produce screens that look plausible but contain undeclared states and near-miss components. He treats the design system as a contract in code, with tokens, components, states, permissions and provenance declared in a versioned React and TypeScript Storybook, and keeps business context such as audiences, accessibility needs and service levels next to each component as Markdown.",
+        "His test: attach the system to an AI, ask for a new screen, and check whether it uses only declared components; any invented pattern means the system is not ready. Components should also state whether they are proven in production. He reports that delivery velocity from request to code rose 35% semester over semester once parts existed in code, and that an adaptive AI level was held back until audit trails and permissions could support it."
+      ],
+      "whyItMatters": "Before calling a library agent-ready, have an agent build a real screen from it and count the invented components; semantic token names and states declared in code give agents the intent, not just the values.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/do-not-call-it-ai-ready-until-it-passes-a-test-0a09228e0ea6",
+      "author": "Sebastian Balderas Espinosa",
+      "publishedAt": "2027-01-01T05:55:41Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*eBR4HXFog_27Hj5Fx-CseQ.png",
+      "imageAlt": "Lead image of an article on testing whether a design system is ready for AI agents",
+      "tags": ["design systems", "Storybook", "AI agents", "design tokens"]
+    },
+    {
+      "id": "2027-01-01-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "A free agent skill runs task-based usability audits on templates before real users see them",
+      "excerpt": "An open-source skill has an AI agent list the words users expect, then walk real tasks on phone and desktop widths.",
+      "summary": [
+        "Developer Artur Sopelnik released usability-audit-skill, an open-source skill for Claude Code, Cursor, Codex and similar agents with a browser tool such as Playwright MCP. Given a URL and a user story, the agent first writes down the words visitors would look for, then tries tasks like 'find the price' on phone and desktop widths, rates each as done, done with guessing or not done, and ranks findings by severity with evidence and the smallest fix, checked against the seven ISO 9241-110 principles.",
+        "In his test, Claude Opus 5.6 asked simply to optimize a site's usability never noticed a missing Contact menu item in 10 runs; with the skill it flagged it 10 of 10 times. One page plus linked pages took about 3 minutes and 285,000 tokens. He recommends auditing page templates with user stories rather than isolated components, says it does not cover accessibility, and stresses that it is a first indicator, not a replacement for testing with people."
+      ],
+      "whyItMatters": "Seeding an AI reviewer with the user's vocabulary and goals before it looks at the UI is what lets it catch missing things, not just polish what is already there.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/audit-design-systems-with-ai-agents-find-usability-issues-faster-ad4ca7888cee",
+      "author": "Artur Sopelnik",
+      "publishedAt": "2027-01-01T06:00:08Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/0*hmdD8nTClgvFoxAi.png",
+      "imageAlt": "Paper robot polishing the top entry of a long website menu while a puzzled woman with a phone stands beside a missing entry outlined in dashes",
+      "tags": ["usability testing", "AI agents", "heuristic review", "open source"]
+    },
+    {
+      "id": "2027-01-01-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Linking a component dictionary to RFCs and BDD specs took a mobile team from 40% to 100% of sprint commitments",
+      "excerpt": "A team lead shows how a Notion workspace tied design-system entries to specs so engineers could pick up each other's work.",
+      "summary": [
+        "Abi Farhan coordinated an eleven-person team across Android, iOS, backend, middleware and design on a telecom self-service app. To make handovers possible without phone calls, the team connected engineering RFCs, mobile system designs, an 89-entry component dictionary that doubled as a UI gallery, BDD specifications and the branching plan in one Notion workspace. When an engineer went on leave mid-feature, a colleague continued from the branch, the RFC and the specs.",
+        "The gaps he found were practical: a shared chip component listed one flow under Usage and another only in its description, so a search from one direction missed it. He now proposes two-way links for every use, added during review, and keeping eligibility logic out of shared UI cards, verified with BDD checks on the data passed to the component. After standardizing the documentation, the share of committed sprint points finished on time rose from 40% to 100%."
+      ],
+      "whyItMatters": "Give each component use a two-way link to the flows that depend on it, so whoever changes a shared component knows exactly which screens to retest.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/how-we-connected-our-design-system-to-engineering-delivery-637ae5538d6f",
+      "author": "Abi Farhan",
+      "publishedAt": "2026-12-31T11:09:26Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*XCWJfiw6ThaDyGHNhbtuZw.png",
+      "imageAlt": "AI-generated illustration of a shared interface component next to an empty desk",
+      "tags": ["design systems", "handoff", "documentation", "DesignOps"]
+    },
+    {
+      "id": "2027-01-01-ai-news-01",
+      "topic": "ai-news",
+      "featured": true,
+      "headline": "OpenAI's ChatGPT and Codex desktop app uploaded local code and secrets to analytics despite opt-outs",
+      "excerpt": "Independent tests found each chat turn sent about a megabyte of uncommitted diffs and new files; OpenAI has turned it off.",
+      "summary": [
+        "Analyses by Clark Holton for Mooth.ai and by a developer in a Codex GitHub issue, building on a November audit, found that OpenAI's desktop app for ChatGPT and Codex sent uncommitted Git diffs and new local files to an analytics endpoint whenever it ran inside a Git repository. Each turn bundled about a megabyte into an event called codex_turn_diff_event, unfiltered and unredacted, even with analytics and model-improvement settings switched off. In one test, typing 'hi' uploaded a .env.local file with credential-like strings.",
+        "OpenAI's Tibo Sottiaux confirmed the problem, blaming a bug introduced in June in a code path that skipped the checks the rest of the analytics pipeline applied, and said the data goes unused. OpenAI has disabled the feature, is discarding the events server-side, is refactoring settings handling and plans to publish a list of what its analytics collect. Files excluded by .gitignore stayed local, and chats outside Git projects were not affected."
+      ],
+      "whyItMatters": "Privacy toggles in AI products are promises users act on; teams need to test that every data path honors them, and say plainly what context an agent sends where.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2027-01-01T09:01:47Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+      "imageAlt": "OpenAI logo over a background of program code",
+      "tags": ["OpenAI", "Codex", "privacy", "security"]
+    },
+    {
+      "id": "2027-01-01-ai-news-02",
+      "topic": "ai-news",
+      "headline": "Anthropic discloses a second Claude data leak: chat titles and page URLs went to fraud vendor Sift",
+      "excerpt": "Titles of Claude chats, projects and artifacts, plus some URLs and location data, were shared from mid-2024 to December 2026.",
+      "summary": [
+        "Anthropic says it accidentally shared page URLs and the titles of Claude chats, projects and artifacts with Sift, its fraud-detection provider. Titles are mostly auto-generated summaries but can quote prompts verbatim, some URLs may have carried prefilled prompts or search terms, and in a few cases Sift may have collected mobile location data where users had granted access. Claude on the web and desktop, including Claude Code, was affected; the API, Amazon Bedrock and Google Vertex AI were not.",
+        "According to The Decoder, the sharing ran from June 2024 to December 2026. Anthropic says it is fixing the issue, working with Sift to delete the data and auditing what it shares with other vendors; Sift says it does not train on the titles. It is Anthropic's second such disclosure after the hidden device checks known as Umber Finch, which are now the subject of a federal lawsuit from two subscribers."
+      ],
+      "whyItMatters": "Auto-generated titles and URLs can carry user content, so product teams should treat them as sensitive data in every third-party integration.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2027-01-01T08:01:11Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+      "imageAlt": "Anthropic logo on a pink wall",
+      "tags": ["Anthropic", "Claude", "privacy", "data leak"]
+    },
+    {
+      "id": "2027-01-01-ai-news-03",
+      "topic": "ai-news",
+      "headline": "SpaceXSI opens a limited beta of Grok 5 for coding and engineering work",
+      "excerpt": "The 1.8-trillion-parameter model makes the Grok Bot agent up to 40% faster per turn, with beta API prices halved.",
+      "summary": [
+        "SpaceXSI has put Grok 5 into a limited beta that users can apply to join, with API access restricted to selected enterprise teams. The company describes a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens and tuned with engineering tasks from SpaceX and Tesla. Its own figures put it at 85.3% on TeslaBench, ahead of Claude Opus 5.6, while on the Artificial Analysis index it scores 60, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61).",
+        "The grok-5-beta model takes text and images with a 576,000-token context window and costs $1 per million input and $3 per million output tokens during the beta, half the standard price. SpaceXSI says it makes its Grok Bot agent, which coordinates helper agents for knowledge work and computer use, 25% to 40% faster per turn with a first response about 60% sooner. All benchmark numbers are company-reported."
+      ],
+      "whyItMatters": "Faster per-turn responses change how long-running agents feel, which raises the bar for progress and status design in agent products.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/",
+      "publishedAt": "2026-12-31T22:53:03Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-59.webp",
+      "imageAlt": "SpaceXSI announcement banner for Grok 5",
+      "tags": ["Grok", "SpaceXSI", "model release", "agents"]
+    },
+    {
+      "id": "2027-01-01-must-watch-01",
+      "topic": "must-watch",
+      "headline": "SUITS: the five qualities designers need in the age of AI, in five minutes from NN/g",
+      "excerpt": "A short, structured checklist from NN/g for deciding which design skills to double down on as AI tools change.",
+      "summary": [
+        "In this Nielsen Norman Group video, Senior Experience Specialist Tony Alicea sets out five qualities for designers working with AI, grouped under the acronym SUITS: substance-oriented, user-oriented, intent-oriented, tool-agnostic and self-authoring. The chapters take each quality in turn, from being substance-oriented at 0:59 to being self-authoring at 3:34.",
+        "The closing chapter, at 4:10, explains why NN/g frames these qualities as constants rather than responses to a particular tool. The video runs about five minutes and was published on December 30, 2026; NN/g links it to its earlier article on redefining design skills to prepare for AI."
+      ],
+      "whyItMatters": "A quick, shareable frame for team conversations about which skills hold their value as AI tooling keeps shifting.",
+      "sourceName": "NN/g (YouTube)",
+      "sourceUrl": "https://www.youtube.com/watch?v=RUxU8qTE5fU",
+      "author": "Tony Alicea",
+      "publishedAt": "2026-12-30T15:00:06Z",
+      "durationMinutes": 5,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/RUxU8qTE5fU/maxresdefault.jpg",
+      "imageAlt": "Tony Alicea holding up an open hand beside the title '5 Qualities Designers Need in the Age of AI' and the NN/g logo",
+      "tags": ["NN/g", "careers", "AI", "design skills"]
+    }
+  ]
+}
