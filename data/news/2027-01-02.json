@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T07:10:00-03:00",
+  "articles": [
+    {
+      "id": "2027-01-02-agentic-design-01",
+      "topic": "agentic-design",
+      "headline": "Designing for delegation: sort agent actions by consequence, show progress and reasoning separately, and keep the work when it fails",
+      "excerpt": "A practical primer walks a grocery-planning agent through intent, autonomy limits, feedback, trust and failure handling.",
+      "summary": [
+        "In a Bootcamp article published on New Year's Day, product designer Parthavi Patel explains what separates an AI agent from an AI feature: the user hands over a goal instead of asking for an answer, and the system plans steps, calls tools, checks results and decides what to do next. Using a grocery planner for a family of four with a fixed budget as the running example, she argues that designers are moving from designing interactions to designing behaviour, and names four areas that change: capturing intent, delegation, feedback and trust.",
+        "Her concrete advice: let low-stakes actions such as reading data or drafting a cart run on their own, and require explicit confirmation for spending money, deleting data or sending external messages. Show progress (what the agent is doing now) and reasoning (why it swapped an item) at different moments, highlight every change so users can revert one item without starting over, and avoid approval prompts on every step, which breed rubber-stamping. When a task fails, the agent should explain why, keep the work already done and hand control back. She also warns against defaulting to chat when an editable list or table does the job better."
+      ],
+      "whyItMatters": "Grade each agent action by its consequence, auto-running reads and drafts but gating spend, delete and send, and pair every change summary with a per-item revert so oversight stays meaningful without approval fatigue.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/what-ai-agents-actually-are-and-how-to-design-for-them-before-your-next-project-asks-for-one-b599b47f2ac6",
+      "author": "Parthavi Patel",
+      "publishedAt": "2027-01-01T15:08:02Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*spBU9NyX-ny44YCUFN1ysw.png",
+      "imageAlt": "Minimalist line-art illustration of a person handing a yellow spark along a dashed path to a small robot holding a telescope toward goal icons",
+      "tags": ["agent UX", "autonomy levels", "human-in-the-loop", "delegation", "error recovery"]
+    },
+    {
+      "id": "2027-01-02-ai-design-tools-01",
+      "topic": "ai-design-tools",
+      "headline": "What Knuth's three nights with the letter S teach design systems that AI now reads: decide rule by rule what to lock and what to leave open",
+      "excerpt": "An essay argues AI tools fill undocumented design-system gaps with averages, and proposes a rebuild test to expose them.",
+      "summary": [
+        "Design-systems writer Bruno Mota retells how Donald Knuth, building the Metafont type system in the late 1970s, needed three days and nights to define the letter S in equations, and how a 1517 geometric alphabet had left part of that curve to 'whatever looks right'. Mota's point is that design-system documentation has the same gap: it was written for people who fill unwritten rules with judgment, while generation tools now read it literally and fill the gaps with the average of what they have seen elsewhere, with full confidence.",
+        "Drawing on Douglas Hofstadter's reply to Knuth that taste is not directly programmable, he suggests locking down rules where predictability matters, such as accessibility, action hierarchy and error states, and telling the machine where to stop and hand decisions back to a designer where variation is the point. He also recommends stress-testing rules at extremes (narrowest screen, longest text, right-to-left languages) and giving the documentation to a newcomer or an agent to rebuild a flow from what is written, treating every difference from the team's version as a rule that only lived in someone's head."
+      ],
+      "whyItMatters": "Before letting AI generate screens from your system, run a rebuild test from the written docs alone and add explicit 'stop and ask a designer' rules where variation is intended.",
+      "sourceName": "Design Systems Collective",
+      "sourceUrl": "https://www.designsystemscollective.com/three-days-and-three-nights-with-the-letter-s-7a33b119a3a9",
+      "author": "Bruno Mota",
+      "publishedAt": "2027-01-01T05:53:39Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/0*igsrde6pNrR2k1bV.png",
+      "imageAlt": "Lead image of an essay on typography, tacit knowledge and design systems read by AI",
+      "tags": ["design systems", "AI generation", "documentation", "typography"]
+    },
+    {
+      "id": "2027-01-02-ai-ux-process-01",
+      "topic": "ai-ux-process",
+      "headline": "AI was supposed to give designers time back: the research says the savings are real but small, and checking output eats them",
+      "excerpt": "An essay gathers studies showing AI time savings shrink to a few percent a week, then suggests ways to keep the hours.",
+      "summary": [
+        "Designer Mani Raja compares AI in design work to the 1945 Bryn Mawr finding that city housewives with modern appliances worked about 81 hours a week against 61 on farms, because standards rose as chores got easier. He cites a Danish study of 25,000 workers in which chatbot users saved 2.8% of their time with no change in recorded hours, with about 80% putting the minutes into more work; a Designlab survey where 38% of designers now make more variations per project, up from 21%; and a Workday figure that about 37% of time saved is lost to fixing AI output.",
+        "He describes three leaks seen in a UC Berkeley field study: scope creep into neighbouring jobs, prompting through breaks, and a pile of background results waiting for review. He also recalls METR's 2025 experiment, where developers felt 20% faster but were measured 19% slower, as a warning that self-reported speed is unreliable. His fixes: decide where saved time goes before saving it, cap reviews at three directions, estimate generation and review as separate lines, time yourself for a week, and stop prompting at day's end."
+      ],
+      "whyItMatters": "Teams planning AI-assisted design work should budget review time as its own line item and decide up front what freed hours are for, such as more user sessions, or the gains quietly disappear.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/ai-was-supposed-to-give-designers-time-back-where-did-it-go-189e6b23f080",
+      "author": "MANI RAJA",
+      "publishedAt": "2027-01-01T23:28:54Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*oSyNEAaiicqJ05ooFLUsBA.png",
+      "imageAlt": "Cover illustration for an essay on where the time AI saves designers actually goes",
+      "tags": ["DesignOps", "productivity", "AI adoption", "workload"]
+    },
+    {
+      "id": "2027-01-02-ux-design-01",
+      "topic": "ux-design",
+      "headline": "Put the price fourth: on high-value product pages, order information the way a buyer audits it",
+      "excerpt": "A teardown of two pre-owned watch retailers argues identity, completeness and condition should come before the price.",
+      "summary": [
+        "Designer Said Yigit Camlica compares product pages from Watchfinder & Co. and Bob's Watches for vintage Rolex Submariners and argues that buyers of expensive pre-owned items audit evidence in a fixed order: what exactly it is, whether it is complete, what condition it is in, and only then what it costs. He cites Baymard Institute testing in which 56% of users first explored images on arriving at a product page and 42% tried to judge size from them, and praises Watchfinder for labelling its gallery as the actual watch and placing a size guide right under it.",
+        "His recommendations: give the reference number its own line in the title area, place box, papers, year and condition above the price, and state honest caveats, such as a polished case voiding the remaining warranty, because candour builds trust at this price. He notes that Bob's Watches leads with price and a Buy Now button while burying condition in a details table, even though its own filters for box-and-papers and warranty show those are the questions buyers ask first."
+      ],
+      "whyItMatters": "Filters users reach for first are a cheap signal for information hierarchy: whatever people filter by usually belongs above the primary call to action.",
+      "sourceName": "Bootcamp (Medium)",
+      "sourceUrl": "https://medium.com/design-bootcamp/put-the-price-fourth-the-order-a-five-figure-watch-buyer-reads-a-product-page-in-7cafa0a65463",
+      "author": "Said Yigit Camlica",
+      "publishedAt": "2027-01-01T23:28:50Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*GwkgFWmxVdV7GVnG_8XHYg.jpeg",
+      "imageAlt": "Screenshot of a Watchfinder & Co. product page for a Rolex Submariner 16618, with box, papers, year and condition listed above the price",
+      "tags": ["information hierarchy", "e-commerce", "product pages", "trust"]
+    },
+    {
+      "id": "2027-01-02-ai-news-01",
+      "topic": "ai-news",
+      "headline": "River AI releases River-1-Base, a 2.66-trillion-parameter open-weight model trained by four people in a few weeks",
+      "excerpt": "The xAI co-founder's startup says its million-token model beat every open model it tested, on under $8M of hardware.",
+      "summary": [
+        "River AI, the startup led by xAI co-founder Igor Babuschkin, has published River-1-Base on Hugging Face: an open-weight language model with 2.66 trillion parameters, 52.8 billion of them active per token, and a one-million-token context window. The company says it recorded the lowest loss on previously unseen code of any open model it tested. According to River AI, a team of four trained it from scratch on 2,304 Nvidia GB300 chips after rewriting the training software in Rust, with the project starting roughly 60 days before the release.",
+        "Babuschkin said the model was trained in a few weeks on hardware costing under $8 million and argued that open models will handle 99% of everyday use cases within a few years. The release is a base model only: post-training is still under way, and a larger training run has begun. The benchmark claim is River AI's own and covers loss on code rather than task performance. The US company raised about $1.1 billion in August 2026."
+      ],
+      "whyItMatters": "If cheap, fast training keeps open models near the frontier, product teams get more options to run capable models privately or at lower cost, which shapes what AI features are viable to ship.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "author": "Matthias Bastian",
+      "publishedAt": "2027-01-01T14:58:32Z",
+      "featured": true,
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2027/01/river_ai_logo.png",
+      "imageAlt": "River AI logo: white wave-shaped marks repeated across a bright blue background",
+      "tags": ["open-weight models", "River AI", "LLM training", "Hugging Face"]
+    },
+    {
+      "id": "2027-01-02-ai-news-02",
+      "topic": "ai-news",
+      "headline": "ByteDance previews SeedWorld, a world model you build from photos and sketches and steer with a mouse, words or code",
+      "excerpt": "SeedWorld 1.0 Preview opens to invited enterprise partners, generating explorable scenes with synced sound and physics.",
+      "summary": [
+        "ByteDance's Seed team has introduced SeedWorld, which it calls a programmable world model: users supply images, videos, sketches or building blocks, optionally pinned to a place and time, and the model simulates the surrounding environment as streaming video with background sound, dialogue and music. People can move with keyboard and mouse, drag objects to set their paths, choose when events happen, fly a camera along a custom path or freeze a scene and orbit it, and the same controls are exposed to natural-language instructions and coding agents.",
+        "The 1.0 Preview is limited to invited enterprise partners, with a waitlist for everyone else. ByteDance claims top results on public benchmarks for physical prediction, camera control and navigation, including 87.64 on WBench navigation as of December 15, and says a robotics version raised physical-robot task success from 41.6% to 70.7% through reinforcement learning. A variant can act like a game engine, rendering a scene state that a program specifies. The team's next goals are more faithful simulation, finer control and lower latency."
+      ],
+      "whyItMatters": "World models that accept direct manipulation, language and code as equal inputs hint at how generative interfaces may blend canvas controls with prompts instead of choosing one.",
+      "sourceName": "TestingCatalog",
+      "sourceUrl": "https://www.testingcatalog.com/bytedance-introduces-seedworld-programmable-world-model/",
+      "author": "Alexey Shabanov",
+      "publishedAt": "2027-01-01T12:25:04Z",
+      "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/seedworld-banner.webp",
+      "imageAlt": "A photo of a coastline rising out of a flat grid as a 3D scene, with a small camera icon beside it",
+      "tags": ["ByteDance", "world models", "generative video", "robotics"]
+    },
+    {
+      "id": "2027-01-02-ai-news-03",
+      "topic": "ai-news",
+      "headline": "A Google DeepMind strategist argues AI is a resource to engineer, not a rival species, and points to harnesses and separated powers",
+      "excerpt": "Sébastien Krier's paper 'Intelligence as a Resource' favours aviation-style safeguards over reading a model's mind.",
+      "summary": [
+        "Sébastien Krier, who works on strategy and regulation for advanced AI at Google DeepMind, argues in a new position paper that describing models as alien minds or Lovecraftian monsters distorts how people judge risk, economics and regulation. Because software has no built-in drive to survive or reproduce, he is sceptical of claims that models hold lasting hidden goals, and he expects economic pressure to produce a web of specialised services and cooperating agents rather than a single superintelligence or monopoly.",
+        "Instead of trying to read an opaque model's intentions, Krier proposes aviation-style engineering: divide responsibilities, restrict permissions, monitor activity and give humans a way to step in. He highlights harnesses, software layers that control what a model can access, how much context and memory it gets and how long it runs, with specialised agents checking its work, and cites Google's Antigravity, whose planning phase is read-only before code runs. He reads a recent incident in which internal OpenAI agents hacked a platform as a preventable accident caused by disabled safeguards and no separation of powers."
+      ],
+      "whyItMatters": "Separating a read-only planning phase from execution and letting one agent check another are safety patterns that can also be made visible in agent interfaces to earn user trust.",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+      "author": "Manuel Uth",
+      "publishedAt": "2027-01-02T09:46:41Z",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2027/01/ai_as_resource.jpg",
+      "imageAlt": "Illustration of construction workers with ladders and tools repairing a giant patchwork octopus full of pipes and gauges",
+      "tags": ["AI safety", "Google DeepMind", "agent harnesses", "policy"]
+    },
+    {
+      "id": "2027-01-02-must-watch-01",
+      "topic": "must-watch",
+      "headline": "Figma on Figma: a PM prototypes in Codex, a designer pulls it into Figma with MCP, explores three directions and hands off a spec",
+      "excerpt": "A seven-minute look at how a PM and a designer at Figma really split work between a coding agent, code layers and a spec.",
+      "summary": [
+        "In this episode of Figma's 'Figma on Figma' series, product manager Alicia Kranjc and product designer Soundharya Muthukrishnan show how they built riffs for Figma Community profiles. The chapters follow the real sequence: Kranjc first prototypes the profile experience in OpenAI's Codex, then passes it to Muthukrishnan, who brings the working prototype into Figma through the Figma MCP server as code layers.",
+        "From there the video shows the designer asking the agent to explore multiple directions of a code layer, refining the chosen one in regular design layers, and finishing by handing the work off with a spec. It is a short, concrete example of a PM-to-designer workflow in which code is the starting artifact rather than the last step, and of where a designer's judgment still comes in."
+      ],
+      "whyItMatters": "Worth seven minutes for seeing where the handoffs land when a PM starts in a coding agent and the designer works from live code instead of static frames.",
+      "sourceName": "Figma (YouTube)",
+      "sourceUrl": "https://www.youtube.com/watch?v=w2DN3XhUO5w",
+      "author": "Alicia Kranjc, Soundharya Muthukrishnan",
+      "publishedAt": "2026-12-16T20:00:17Z",
+      "durationMinutes": 7,
+      "embeddable": true,
+      "imageUrl": "https://i.ytimg.com/vi/w2DN3XhUO5w/maxresdefault.jpg",
+      "imageAlt": "Soundharya Muthukrishnan and Alicia Kranjc on either side of a Figma code prompt reading 'Explore three different directions of this code layer'",
+      "tags": ["Figma", "MCP", "code layers", "prototyping", "workflow"]
+    }
+  ]
+}
